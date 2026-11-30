@@ -1,55 +1,55 @@
-# Catalogue coverage (2026-11-29)
+# Catalogue coverage (2026-11-30)
 
-11335 products from 113 brands. Rejected: 135.
+11279 products from 113 brands. Rejected: 135.
 
 | Piece | Women L/M/B | Men L/M/B |
 |---|---|---|
 | Sports bra | 5 / 38 / 23 | 0 / 0 / 0 |
-| Bra | 56 / 58 / 38 | 0 / 0 / 0 |
-| Swimwear | 38 / 50 / 38 | 37 / 26 / 22 |
-| Underwear | 68 / 47 / 22 | 106 / 31 / 9 |
-| Socks | 136 / 105 / 23 | 143 / 79 / 16 |
-| Sleepwear | 82 / 68 / 34 | 92 / 40 / 18 |
-| Thermal base layer top | 22 / 11 / 11 | 13 / 23 / 14 |
-| Thermal leggings | 12 / 7 / 8 | 6 / 10 / 4 |
-| Rain jacket | 22 / 29 / 14 | 34 / 33 / 13 |
-| Warm coat | 63 / 117 / 69 | 61 / 69 / 54 |
+| Bra | 54 / 57 / 39 | 0 / 0 / 0 |
+| Swimwear | 39 / 50 / 38 | 37 / 26 / 22 |
+| Underwear | 66 / 50 / 22 | 104 / 31 / 9 |
+| Socks | 131 / 109 / 22 | 139 / 81 / 14 |
+| Sleepwear | 82 / 68 / 34 | 93 / 39 / 18 |
+| Thermal base layer top | 22 / 10 / 11 | 13 / 21 / 14 |
+| Thermal leggings | 12 / 6 / 8 | 6 / 10 / 4 |
+| Rain jacket | 22 / 29 / 14 | 33 / 33 / 13 |
+| Warm coat | 63 / 114 / 69 | 61 / 67 / 56 |
 | Blazer | 41 / 11 / 20 | 35 / 19 / 2 |
-| Light jacket | 147 / 144 / 71 | 131 / 156 / 54 |
-| Dress | 112 / 117 / 73 | 8 / 8 / 0 |
-| Workout top | 15 / 36 / 22 | 9 / 26 / 16 |
-| Workout leggings or shorts | 51 / 71 / 55 | 32 / 29 / 20 |
-| Linen shirt | 17 / 24 / 16 | 25 / 41 / 20 |
-| Button-up shirt | 117 / 92 / 68 | 115 / 110 / 53 |
-| Warm sweater | 115 / 237 / 70 | 105 / 197 / 80 |
-| Light knit | 150 / 192 / 68 | 106 / 153 / 48 |
-| Long-sleeve top | 144 / 79 / 28 | 135 / 69 / 17 |
-| T-shirt | 219 / 191 / 45 | 193 / 170 / 61 |
-| Jeans | 68 / 50 / 48 | 63 / 43 / 24 |
-| Shorts | 117 / 124 / 55 | 97 / 119 / 35 |
-| Skirt | 112 / 93 / 52 | 9 / 5 / 0 |
-| Lightweight trousers | 37 / 27 / 19 | 27 / 18 / 3 |
-| Warm trousers | 40 / 38 / 27 | 49 / 43 / 24 |
-| Everyday trousers | 172 / 184 / 58 | 144 / 155 / 38 |
+| Light jacket | 146 / 144 / 71 | 130 / 158 / 52 |
+| Dress | 110 / 117 / 73 | 8 / 8 / 0 |
+| Workout top | 15 / 36 / 22 | 9 / 26 / 17 |
+| Workout leggings or shorts | 51 / 70 / 55 | 33 / 27 / 21 |
+| Linen shirt | 16 / 25 / 16 | 26 / 39 / 18 |
+| Button-up shirt | 117 / 91 / 67 | 117 / 112 / 49 |
+| Warm sweater | 116 / 238 / 67 | 105 / 198 / 79 |
+| Light knit | 143 / 200 / 65 | 104 / 154 / 49 |
+| Long-sleeve top | 145 / 77 / 28 | 135 / 67 / 18 |
+| T-shirt | 218 / 190 / 45 | 190 / 171 / 61 |
+| Jeans | 68 / 50 / 48 | 61 / 41 / 28 |
+| Shorts | 118 / 124 / 55 | 96 / 121 / 35 |
+| Skirt | 114 / 90 / 53 | 9 / 5 / 0 |
+| Lightweight trousers | 37 / 26 / 18 | 27 / 17 / 3 |
+| Warm trousers | 39 / 39 / 27 | 51 / 43 / 24 |
+| Everyday trousers | 171 / 185 / 58 | 144 / 156 / 37 |
 | Hiking or trail shoes | 15 / 6 / 6 | 14 / 7 / 7 |
-| Boots | 85 / 47 / 22 | 29 / 44 / 18 |
-| Sandals | 75 / 25 / 23 | 31 / 18 / 12 |
-| Evening shoes | 57 / 34 / 15 | 33 / 17 / 8 |
-| Walking sneakers | 102 / 64 / 19 | 89 / 52 / 18 |
-| Daypack | 41 / 40 / 6 | 27 / 29 / 5 |
-| Day bag | 80 / 137 / 49 | 21 / 79 / 30 |
-| Sunglasses | 34 / 38 / 34 | 30 / 42 / 18 |
+| Boots | 84 / 48 / 22 | 29 / 44 / 18 |
+| Sandals | 76 / 23 / 23 | 32 / 17 / 11 |
+| Evening shoes | 55 / 36 / 15 | 33 / 17 / 8 |
+| Walking sneakers | 95 / 70 / 19 | 83 / 55 / 18 |
+| Daypack | 40 / 40 / 6 | 27 / 29 / 5 |
+| Day bag | 77 / 135 / 47 | 22 / 79 / 30 |
+| Sunglasses | 34 / 40 / 32 | 30 / 43 / 17 |
 | Umbrella | 11 / 3 / 14 | 11 / 2 / 11 |
-| Sun hat or cap | 54 / 81 / 69 | 28 / 78 / 56 |
-| Beanie | 32 / 89 / 43 | 35 / 74 / 37 |
-| Gloves | 13 / 36 / 13 | 13 / 21 / 12 |
-| Warm scarf | 52 / 90 / 23 | 20 / 43 / 15 |
-| Light scarf or wrap | 21 / 31 / 9 | 7 / 6 / 3 |
-| Belt | 49 / 16 / 10 | 28 / 19 / 5 |
+| Sun hat or cap | 53 / 79 / 67 | 27 / 76 / 55 |
+| Beanie | 32 / 87 / 41 | 34 / 72 / 36 |
+| Gloves | 13 / 36 / 13 | 13 / 20 / 12 |
+| Warm scarf | 52 / 89 / 24 | 20 / 43 / 15 |
+| Light scarf or wrap | 20 / 31 / 9 | 7 / 5 / 3 |
+| Belt | 49 / 16 / 10 | 27 / 19 / 4 |
 
 ## Reliability
 
-Hidden if unconfirmed for: 10 days (9691 products), 30 days (1644 products).
+Hidden if unconfirmed for: 10 days (9635 products), 30 days (1644 products).
 Daily sweep: not active.
 Sold out and hidden: 0.
 Feeds that failed today (yesterday's products kept): www.summersalt.com, www.meriwool.com, bombas.com, wearpact.com, www.meundies.com, www.chubbiesshorts.com, vuoriclothing.com, www.rhone.com, www.gymshark.com, www.rainbowsandals.com (199 products).
@@ -58,76 +58,76 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 - LEMAIRE: 427
 - H&M: 362
-- Alo: 316
-- Faherty: 293
-- FRAME: 284
-- Everlane: 271
-- Bluenotes: 268
-- Kotn: 266
+- Alo: 308
+- Faherty: 288
+- FRAME: 287
+- Kotn: 268
+- Everlane: 266
 - SKIMS: 265
 - UNIQLO: 260
-- Woolx: 256
-- tentree: 249
-- Kit and Ace: 243
-- Oak + Fort: 232
-- Sunspel: 227
-- Outerknown: 222
+- Bluenotes: 256
+- Woolx: 253
+- tentree: 245
+- Kit and Ace: 242
+- Oak + Fort: 230
+- Outerknown: 223
+- Sunspel: 223
 - Nike: 213
 - Summersalt: 199
+- Brixton: 185
 - STAUD: 185
-- Brixton: 184
 - Beyond Yoga: 183
 - Organic Basics: 182
 - Cotopaxi: 171
 - Knix: 165
 - Rains: 152
-- AGOLDE: 152
 - Reigning Champ: 151
 - Citizens of Humanity: 151
+- AGOLDE: 151
 - Shan: 149
-- DUER: 143
+- DUER: 142
 - Tommy John: 138
 - Andie: 138
 - Onia: 137
 - ZARA: 130
 - MOTHER: 128
-- CDLP: 123
-- Taylor Stitch: 121
-- Mack Weldon: 120
+- CDLP: 122
+- Taylor Stitch: 120
 - Topo Designs: 120
-- Frankies Bikinis: 119
-- Outdoor Voices: 118
-- Faithfull the Brand: 112
-- Lisa Says Gah: 111
+- Mack Weldon: 119
+- Frankies Bikinis: 118
+- Outdoor Voices: 117
+- Lisa Says Gah: 112
+- Faithfull the Brand: 111
 - Naadam: 106
 - The North Face: 102
-- Eberjey: 101
+- Eberjey: 100
 - Herschel: 98
 - Columbia: 97
+- Lunya: 96
 - Rouje: 96
-- Cuyana: 96
-- Lunya: 95
+- Cuyana: 92
 - Canada Goose: 91
-- Larroudé: 88
-- Ridge Merino: 88
+- Ridge Merino: 87
 - Moose Knuckles: 86
+- Larroudé: 84
 - Pajar: 84
-- Minus33: 84
 - Frank And Oak: 84
-- Stance: 82
+- Minus33: 83
 - Rothy's: 80
+- Stance: 80
 - adidas: 78
-- Vessi: 68
+- Vessi: 69
 - OluKai: 62
 - Girlfriend Collective: 56
 - Ten Thousand: 56
 - GUESS: 56
-- Rudsak: 55
+- Rudsak: 54
 - BY FAR: 48
 - Allbirds: 47
-- Duckworth: 46
+- Duckworth: 47
 - Banana Republic: 43
-- totes: 42
+- totes: 41
 - ThirdLove: 39
 - Dagne Dover: 37
 - Le Specs: 35
@@ -172,13 +172,12 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 ## Category audit
 
-20 products whose name names a different kind of garment than their piece.
+24 products whose name names a different kind of garment than their piece.
 
 - bag: Faherty — Cuyana for Faherty Suede Camina Bucket - Chocolate Brown
 - dress-shoes: OluKai — Kahakai - Trench Blue / Trench Blue
 - dress-shoes: OluKai — Moku Pae - Ash / Trench Blue
 - dress-shoes: OluKai — Moku Pae - Trench Blue / Off White
-- sandals: OluKai — Ulele - Trench Blue / Trench Blue
 - sleepwear: SKIMS — COTTON RIB LACE CAMI AND BOXER SET | CHERRY BLOSSOM KITTEN BELLS
 - sleepwear: SKIMS — COTTON RIB LACE CAMI AND BOXER SET | LIGHT HEATHER GREY
 - sleepwear: SKIMS — COTTON RIB LACE CAMI AND BOXER SET | WISTERIA
@@ -186,6 +185,7 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - sunglasses: Quay — ALL CAPS PRX — GOLD/RX
 - underwear: Eberjey — Pima Cotton Bikini
 - underwear: Eberjey — Pima Cotton Bikini
+- underwear: Everlane — The Cotton High-Rise Bikini | Heathered Grey
 - underwear: Lunya — Seamless Modal Bikini — Hushed Tan
 - underwear: Lunya — Seamless Modal Bikini — Sincere White
 - underwear: SKIMS — INVISIBLE BIKINI | CLAY
@@ -194,10 +194,14 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - underwear: SKIMS — INVISIBLE BIKINI | SIENNA
 - underwear: ThirdLove — ComfortStretch Bikini — air
 - underwear: ThirdLove — ComfortStretch Bikini — storm
+- walking-shoes: Vessi — Men's Classic Chelsea - Peacoat Blue
+- walking-shoes: Vessi — Men's Weekend Classic - Peacoat Blue
+- walking-shoes: Vessi — Women's Classic Chelsea - Peacoat Blue
+- walking-shoes: Vessi — Women's Weekend Classic - Peacoat Blue
 
 ## Photo check
 
-11260 photos checked: 3 gone (products removed), 1945 could not be checked (left as is).
+11203 photos checked: 3 gone (products removed), 132 could not be checked (left as is).
 - UNIQLO — HEATTECH Lined Gloves Faux Suede
 - UNIQLO — Super Non Iron Stretch Slim Fit Shirt
 - UNIQLO — PEACE FOR ALL Graphic T-Shirt
