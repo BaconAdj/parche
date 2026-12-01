@@ -1,111 +1,112 @@
-# Catalogue coverage (2026-11-30)
+# Catalogue coverage (2026-12-01)
 
-11279 products from 113 brands. Rejected: 135.
+11488 products from 113 brands. Rejected: 162.
 
 | Piece | Women L/M/B | Men L/M/B |
 |---|---|---|
-| Sports bra | 5 / 38 / 23 | 0 / 0 / 0 |
-| Bra | 54 / 57 / 39 | 0 / 0 / 0 |
-| Swimwear | 39 / 50 / 38 | 37 / 26 / 22 |
-| Underwear | 66 / 50 / 22 | 104 / 31 / 9 |
-| Socks | 131 / 109 / 22 | 139 / 81 / 14 |
-| Sleepwear | 82 / 68 / 34 | 93 / 39 / 18 |
-| Thermal base layer top | 22 / 10 / 11 | 13 / 21 / 14 |
-| Thermal leggings | 12 / 6 / 8 | 6 / 10 / 4 |
-| Rain jacket | 22 / 29 / 14 | 33 / 33 / 13 |
-| Warm coat | 63 / 114 / 69 | 61 / 67 / 56 |
-| Blazer | 41 / 11 / 20 | 35 / 19 / 2 |
-| Light jacket | 146 / 144 / 71 | 130 / 158 / 52 |
-| Dress | 110 / 117 / 73 | 8 / 8 / 0 |
-| Workout top | 15 / 36 / 22 | 9 / 26 / 17 |
-| Workout leggings or shorts | 51 / 70 / 55 | 33 / 27 / 21 |
-| Linen shirt | 16 / 25 / 16 | 26 / 39 / 18 |
-| Button-up shirt | 117 / 91 / 67 | 117 / 112 / 49 |
-| Warm sweater | 116 / 238 / 67 | 105 / 198 / 79 |
-| Light knit | 143 / 200 / 65 | 104 / 154 / 49 |
-| Long-sleeve top | 145 / 77 / 28 | 135 / 67 / 18 |
-| T-shirt | 218 / 190 / 45 | 190 / 171 / 61 |
-| Jeans | 68 / 50 / 48 | 61 / 41 / 28 |
-| Shorts | 118 / 124 / 55 | 96 / 121 / 35 |
-| Skirt | 114 / 90 / 53 | 9 / 5 / 0 |
-| Lightweight trousers | 37 / 26 / 18 | 27 / 17 / 3 |
-| Warm trousers | 39 / 39 / 27 | 51 / 43 / 24 |
-| Everyday trousers | 171 / 185 / 58 | 144 / 156 / 37 |
-| Hiking or trail shoes | 15 / 6 / 6 | 14 / 7 / 7 |
-| Boots | 84 / 48 / 22 | 29 / 44 / 18 |
-| Sandals | 76 / 23 / 23 | 32 / 17 / 11 |
-| Evening shoes | 55 / 36 / 15 | 33 / 17 / 8 |
-| Walking sneakers | 95 / 70 / 19 | 83 / 55 / 18 |
-| Daypack | 40 / 40 / 6 | 27 / 29 / 5 |
-| Day bag | 77 / 135 / 47 | 22 / 79 / 30 |
-| Sunglasses | 34 / 40 / 32 | 30 / 43 / 17 |
+| Sports bra | 4 / 40 / 22 | 0 / 0 / 0 |
+| Bra | 58 / 58 / 39 | 0 / 0 / 0 |
+| Swimwear | 44 / 45 / 40 | 41 / 26 / 22 |
+| Underwear | 80 / 44 / 19 | 114 / 25 / 9 |
+| Socks | 136 / 107 / 21 | 145 / 78 / 13 |
+| Sleepwear | 84 / 69 / 33 | 99 / 36 / 18 |
+| Thermal base layer top | 21 / 10 / 11 | 13 / 19 / 16 |
+| Thermal leggings | 12 / 8 / 8 | 6 / 9 / 6 |
+| Rain jacket | 27 / 24 / 14 | 43 / 30 / 14 |
+| Warm coat | 64 / 122 / 67 | 62 / 66 / 54 |
+| Blazer | 43 / 11 / 21 | 38 / 19 / 2 |
+| Light jacket | 147 / 144 / 67 | 142 / 154 / 55 |
+| Dress | 104 / 126 / 69 | 8 / 8 / 0 |
+| Workout top | 21 / 38 / 19 | 25 / 22 / 18 |
+| Workout leggings or shorts | 62 / 66 / 56 | 34 / 26 / 20 |
+| Linen shirt | 20 / 25 / 16 | 41 / 31 / 18 |
+| Button-up shirt | 122 / 82 / 66 | 126 / 108 / 48 |
+| Warm sweater | 118 / 246 / 65 | 115 / 196 / 77 |
+| Light knit | 146 / 196 / 66 | 120 / 142 / 50 |
+| Long-sleeve top | 156 / 75 / 28 | 137 / 66 / 18 |
+| T-shirt | 214 / 196 / 47 | 202 / 160 / 64 |
+| Jeans | 69 / 49 / 47 | 59 / 43 / 27 |
+| Shorts | 123 / 127 / 54 | 113 / 109 / 35 |
+| Skirt | 113 / 96 / 51 | 11 / 3 / 0 |
+| Lightweight trousers | 39 / 27 / 18 | 34 / 11 / 3 |
+| Warm trousers | 38 / 41 / 27 | 52 / 45 / 26 |
+| Everyday trousers | 179 / 181 / 55 | 165 / 143 / 36 |
+| Hiking or trail shoes | 13 / 8 / 6 | 13 / 8 / 7 |
+| Boots | 93 / 53 / 19 | 34 / 53 / 14 |
+| Sandals | 76 / 23 / 22 | 32 / 17 / 11 |
+| Evening shoes | 59 / 32 / 15 | 42 / 11 / 8 |
+| Walking sneakers | 109 / 53 / 22 | 90 / 47 / 20 |
+| Daypack | 39 / 40 / 7 | 26 / 29 / 6 |
+| Day bag | 83 / 134 / 46 | 23 / 83 / 29 |
+| Sunglasses | 36 / 42 / 29 | 32 / 44 / 16 |
 | Umbrella | 11 / 3 / 14 | 11 / 2 / 11 |
-| Sun hat or cap | 53 / 79 / 67 | 27 / 76 / 55 |
-| Beanie | 32 / 87 / 41 | 34 / 72 / 36 |
-| Gloves | 13 / 36 / 13 | 13 / 20 / 12 |
-| Warm scarf | 52 / 89 / 24 | 20 / 43 / 15 |
-| Light scarf or wrap | 20 / 31 / 9 | 7 / 5 / 3 |
-| Belt | 49 / 16 / 10 | 27 / 19 / 4 |
+| Sun hat or cap | 60 / 77 / 68 | 33 / 78 / 55 |
+| Beanie | 37 / 87 / 41 | 40 / 73 / 36 |
+| Gloves | 16 / 38 / 13 | 16 / 21 / 12 |
+| Warm scarf | 58 / 86 / 22 | 34 / 43 / 14 |
+| Light scarf or wrap | 22 / 30 / 9 | 7 / 5 / 3 |
+| Belt | 49 / 16 / 10 | 32 / 17 / 4 |
 
 ## Reliability
 
-Hidden if unconfirmed for: 10 days (9635 products), 30 days (1644 products).
+Hidden if unconfirmed for: 10 days (9658 products), 30 days (1830 products).
 Daily sweep: not active.
 Sold out and hidden: 0.
 Feeds that failed today (yesterday's products kept): www.summersalt.com, www.meriwool.com, bombas.com, wearpact.com, www.meundies.com, www.chubbiesshorts.com, vuoriclothing.com, www.rhone.com, www.gymshark.com, www.rainbowsandals.com (199 products).
 
 ## Brands
 
-- LEMAIRE: 427
-- H&M: 362
-- Alo: 308
+- LEMAIRE: 426
+- H&M: 370
+- Alo: 316
 - Faherty: 288
 - FRAME: 287
-- Kotn: 268
-- Everlane: 266
-- SKIMS: 265
-- UNIQLO: 260
-- Bluenotes: 256
-- Woolx: 253
+- Kotn: 265
+- Everlane: 263
+- UNIQLO: 263
+- SKIMS: 262
+- Woolx: 257
+- Bluenotes: 250
+- Nike: 249
+- Shan: 248
 - tentree: 245
+- Sunspel: 245
 - Kit and Ace: 242
 - Oak + Fort: 230
 - Outerknown: 223
-- Sunspel: 223
-- Nike: 213
 - Summersalt: 199
-- Brixton: 185
 - STAUD: 185
 - Beyond Yoga: 183
+- Brixton: 183
 - Organic Basics: 182
-- Cotopaxi: 171
+- Cotopaxi: 170
 - Knix: 165
 - Rains: 152
-- Reigning Champ: 151
 - Citizens of Humanity: 151
 - AGOLDE: 151
-- Shan: 149
+- Reigning Champ: 149
 - DUER: 142
-- Tommy John: 138
 - Andie: 138
+- Tommy John: 137
 - Onia: 137
 - ZARA: 130
-- MOTHER: 128
+- MOTHER: 127
 - CDLP: 122
 - Taylor Stitch: 120
-- Topo Designs: 120
 - Mack Weldon: 119
-- Frankies Bikinis: 118
+- Topo Designs: 119
 - Outdoor Voices: 117
-- Lisa Says Gah: 112
+- Frankies Bikinis: 117
+- The North Face: 111
 - Faithfull the Brand: 111
+- Lisa Says Gah: 110
+- adidas: 106
 - Naadam: 106
-- The North Face: 102
 - Eberjey: 100
 - Herschel: 98
+- Rouje: 98
 - Columbia: 97
 - Lunya: 96
-- Rouje: 96
 - Cuyana: 92
 - Canada Goose: 91
 - Ridge Merino: 87
@@ -113,55 +114,54 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - Larroudé: 84
 - Pajar: 84
 - Frank And Oak: 84
+- Vessi: 83
 - Minus33: 83
 - Rothy's: 80
 - Stance: 80
-- adidas: 78
-- Vessi: 69
 - OluKai: 62
 - Girlfriend Collective: 56
 - Ten Thousand: 56
-- GUESS: 56
+- GUESS: 55
 - Rudsak: 54
 - BY FAR: 48
 - Allbirds: 47
-- Duckworth: 47
+- Duckworth: 46
 - Banana Republic: 43
 - totes: 41
 - ThirdLove: 39
 - Dagne Dover: 37
-- Le Specs: 35
+- Le Specs: 34
 - Margaux: 31
 - KREWE: 30
 - Blundstone: 28
-- Lack of Color: 26
 - Feetures: 25
 - SAXX: 25
 - Sunski: 25
+- Tommy Hilfiger: 25
+- Lack of Color: 24
 - Koio: 24
 - Darn Tough: 24
 - Quay: 24
-- Tommy Hilfiger: 23
 - Parker Clay: 21
+- Xero Shoes: 20
 - Massimo Dutti: 19
 - Kamik: 18
 - Victoria's Secret: 18
 - Mackage: 17
 - Thousand Fell: 17
-- Xero Shoes: 16
 - Davek: 15
 - Roots: 15
 - Knockaround: 15
 - Burberry: 14
 - Aritzia: 11
 - ASKET: 10
+- Mango: 10
 - goodr: 10
 - Astral: 10
 - Calvin Klein: 10
 - Ralph Lauren: 9
 - Parade: 9
 - Hanes: 9
-- Mango: 8
 - Blunt: 8
 - ShedRain: 4
 - Fjällräven: 1
@@ -172,7 +172,7 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 ## Category audit
 
-24 products whose name names a different kind of garment than their piece.
+22 products whose name names a different kind of garment than their piece.
 
 - bag: Faherty — Cuyana for Faherty Suede Camina Bucket - Chocolate Brown
 - dress-shoes: OluKai — Kahakai - Trench Blue / Trench Blue
@@ -194,14 +194,12 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - underwear: SKIMS — INVISIBLE BIKINI | SIENNA
 - underwear: ThirdLove — ComfortStretch Bikini — air
 - underwear: ThirdLove — ComfortStretch Bikini — storm
-- walking-shoes: Vessi — Men's Classic Chelsea - Peacoat Blue
 - walking-shoes: Vessi — Men's Weekend Classic - Peacoat Blue
-- walking-shoes: Vessi — Women's Classic Chelsea - Peacoat Blue
 - walking-shoes: Vessi — Women's Weekend Classic - Peacoat Blue
 
 ## Photo check
 
-11203 photos checked: 3 gone (products removed), 132 could not be checked (left as is).
+11410 photos checked: 3 gone (products removed), 502 could not be checked (left as is).
 - UNIQLO — HEATTECH Lined Gloves Faux Suede
 - UNIQLO — Super Non Iron Stretch Slim Fit Shirt
 - UNIQLO — PEACE FOR ALL Graphic T-Shirt
