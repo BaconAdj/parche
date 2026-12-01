@@ -39,7 +39,7 @@
   "productUrl": "https://www.asket.com/en-ca/womens-t-shirt-white",
   "imageUrl": "https://images.asket.com/products/images/440_YTE-WS-WHI-slideshow_1-original.jpg",
   "details": "Organic cotton with a straight, relaxed fit.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold",
    "mild",
@@ -328,7 +328,7 @@
   "productUrl": "https://us.organicbasics.com/products/core-casual-cap-sandstone",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0677/0340/6886/files/dg_ob-unisex-organic_cotton-core-casual-cap-sandstone-packshot-1.jpg?v=1751370694",
   "details": "Check the exact fit, fabric and available sizes on the product page.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "hot",
    "mild",
@@ -507,7 +507,7 @@
   "productUrl": "https://www.asket.com/en-ca/womens-wool-trousers-charcoal-melange",
   "imageUrl": "https://images.asket.com/products/images/302_WTR-WR-CLM-slideshow_6-original.jpg",
   "details": "Merino wool trousers with a high waist and loose fit.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold",
    "mild"
@@ -557,7 +557,7 @@
   "productUrl": "https://www.asket.com/en-ca/mens-heavy-wool-sweater-charcoal-melange",
   "imageUrl": "https://images.asket.com/products/images/131_HWS-MA-CLM-slideshow_1-original.jpg",
   "details": "A chunky wool-blend crewneck for layering.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold"
   ],
@@ -607,7 +607,7 @@
   "productUrl": "https://www.asket.com/en-ca/mens-loose-twill-chino-dark-navy",
   "imageUrl": "https://images.asket.com/products/images/237_TC4-MK-DKN-slideshow_1-original.jpg",
   "details": "Sturdy organic cotton twill with a loose, straight leg.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "mild",
    "unknown"
@@ -676,7 +676,7 @@
   "productUrl": "https://us.sunspel.com/products/womens-linen-shirt-in-hazelwood-wsht2055-brgt",
   "imageUrl": "https://us.sunspel.com/cdn/shop/files/wsht2055-brgt-1.jpg?v=1773852893&width=800",
   "details": "Relaxed linen shirt with a curved hem.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-01",
   "climates": [
    "hot",
    "mild",
@@ -1748,7 +1748,7 @@
   "productUrl": "https://us.rains.com/products/long-jacket-female?variant=50305181024496",
   "imageUrl": "https://us.rains.com/cdn/shop/files/rains_long_jacket_w3_black_rainwear_pack_1_4d09b956-ab98-4ac2-b970-1010c9d29778.jpg?width=900",
   "details": "Waterproof unisex rain jacket in a matte Danish design.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold",
    "mild",
@@ -1776,7 +1776,7 @@
   "productUrl": "https://www.veja-store.com/en_us/p/campo-leather-white-natural-CP0502429.html",
   "imageUrl": "https://media.veja-store.com/images/t_sfcc-pdp-desktop-v2/c_limit,w_1200/v1781690726/VEJA/PACKSHOTS/CP0502429_1/CP0502429_1.jpg",
   "details": "Clean leather sneaker that goes from sightseeing to dinner.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold",
    "mild",
@@ -1805,7 +1805,7 @@
   "productUrl": "https://www.birkenstock.com/ca/arizona-birko-flor/arizona-core-birkoflor-0-eva-u_1.html",
   "imageUrl": "https://www.birkenstock.com/dw/image/v2/BLZD_PRD/on/demandware.static/-/Sites-master-catalog-amer/default/dwb3d5222b/51791/51791.jpg?sw=900&sh=900&sm=fit&q=75",
   "details": "Contoured cork-latex footbed with adjustable straps.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-01",
   "climates": [
    "hot",
    "mild"
@@ -1826,12 +1826,12 @@
   "name": "Kånken Backpack",
   "gender": "unisex",
   "kind": "daypack",
-  "price": 115,
+  "price": 92,
   "currency": "CAD",
   "productUrl": "https://www.fjallraven.com/ca/en-ca/bags-gear/kanken/kanken-bags/kanken/",
   "imageUrl": "https://www.fjallraven.com/4a853d/globalassets/catalogs/fjallraven/f2/f235/f23510/f294/kanken_23510-294_a_main2.jpg?width=800&height=800&rmode=BoxPad&bgcolor=fff&quality=90",
   "details": "Water-resistant Vinylon daypack; colour shown may vary on the product page.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-01",
   "climates": [
    "cold",
    "mild",

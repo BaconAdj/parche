@@ -67,7 +67,7 @@ const NOUNS = [
   N('dress', 'dress|dresses|sundress|shirtdress|gowns?|kaftans?|caftans?|jumpsuits?|rompers?|playsuits?|boiler ?suits?', c => has(SWIM, c.title) ? 'swim' : has(SLEEP, c.ctx) || SLEEP_BRANDS.has(c.brand) && /\b(slip|night|shirt ?dress)\b/i.test(c.ctx) ? 'sleepwear' : 'dress'),
   // Footwear
   N('foot', 'sneakers?|trainers?|running shoes?|shoes?|slip-?ons?|runners?|walking shoes?|high[- ]tops?|low[- ]tops?|mid[- ]tops?', c => shoes(c)),
-  N('foot', 'boots?|booties|chelsea boots?|wellies', c => has(TRAIL, c.ctx) ? 'trail-shoes' : 'boots'),
+  N('foot', 'boots?|booties|chelsea boots?|chelseas?|wellies', c => has(TRAIL, c.ctx) ? 'trail-shoes' : 'boots'),
   N('foot', 'hikers?|trail runners?', () => 'trail-shoes'),
   N('foot', 'sandals?|slides?|flip[- ]?flops?|thong sandals?|espadrilles?|jellies', () => 'sandals'),
   N('foot', 'mules?|clogs?', c => has(HEELED, c.ctx) ? 'dress-shoes' : 'sandals'),

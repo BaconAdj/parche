@@ -2,21 +2,6 @@
  {
   "source": "seed:guess",
   "brand": "GUESS",
-  "id": "GUESS-herbie-ribbed-washed-sweater-blue-M5YR05Z3OD0-S76J.html",
-  "name": "Herbie Ribbed Washed Sweater — blue",
-  "title": "Herbie Ribbed Washed Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 48.5,
-  "currency": "USD",
-  "productUrl": "https://www.guess.com/en-us/guess/men/clothing/knitwear/herbie-ribbed-washed-sweater-blue/M5YR05Z3OD0-S76J.html",
-  "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/M5YR05Z3OD0-S76J",
-  "text": "Herbie Ribbed Washed Sweater blue https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:guess",
-  "brand": "GUESS",
   "id": "GUESS-printed-logo-sweatshirt-white-M6YQ06K3992-F0I6.html",
   "name": "Printed logo sweatshirt — white",
   "title": "Printed logo sweatshirt",
@@ -57,7 +42,7 @@
   "productUrl": "https://www.guess.com/en-us/guess-jeans/men/clothing/tops-and-t-shirts/american-tradition-tee-black/M4YI42K8FQ4-JBLK.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/M4YI42K8FQ4-JBLK",
   "text": "American Tradition Tee black https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-10-23"
+  "checkedAt": "2026-12-01"
  },
  {
   "source": "seed:guess",
@@ -72,7 +57,7 @@
   "productUrl": "https://www.guess.com/en-us/guess/women/clothing/swimwear/bikini-bottoms/eco-string-brief-bikini-bottoms-pink/E5GO21KCRL2-P6FA.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/E5GO21KCRL2-P6FA",
   "text": "Eco String Brief Bikini Bottoms pink https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-10-23"
+  "checkedAt": "2026-12-01"
  },
  {
   "source": "seed:guess",
@@ -117,7 +102,7 @@
   "productUrl": "https://www.guess.com/en-us/guess/women/clothing/bottoms/chino-straight-pant-black/W6BB40W5204-JBLK.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/W6BB40W5204-JBLK-ALTGHOST",
   "text": "Chino straight pant black https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-10-23"
+  "checkedAt": "2026-12-01"
  },
  {
   "source": "seed:guess",

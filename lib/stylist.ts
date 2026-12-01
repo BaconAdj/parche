@@ -296,12 +296,13 @@ const the = (p: Product) => `the ${describe(p)}`
 // The look's note reads like a stylist talking you through it: the statement first, then what goes with it and why.
 function lookNote(look: { id: string; pieces: LookPiece[] }, seed: string): string {
   const [hero, ...rest] = look.pieces
+  // Starts with the brand, written exactly as the brand writes itself (adidas, not Adidas), even at the start of a sentence.
   const h = `${possessive(hero.product.brand)} ${describe(hero.product)}`
   const open = look.id === 'evening'
-    ? pick([`Tonight is about ${h}.`, `Dinner starts with ${h}.`, `${h[0].toUpperCase()}${h.slice(1)} does the dressing up for you.`], seed)
+    ? pick([`Tonight is about ${h}.`, `Dinner starts with ${h}.`, `${h} does the dressing up for you.`], seed)
     : look.id === 'water' ? pick([`By the water, ${h} is all the statement you need.`, `Start with ${h}; everything else is for the walk back.`], seed)
     : look.id === 'active' ? pick([`On the move, ${h} is the piece that earns its place.`, `Built around ${h}: technical, but never gym kit.`], seed)
-    : pick([`Build the day around ${h}.`, `Everything here answers to ${h}.`, `${h[0].toUpperCase()}${h.slice(1)} is the reason this outfit works.`], seed)
+    : pick([`Build the day around ${h}.`, `Everything here answers to ${h}.`, `${h} is the reason this outfit works.`], seed)
   const layer = rest.find(p => p.role === 'The layer')
   const bases = rest.filter(p => p.role === 'The base').map(p => the(p.product))
   const shoe = rest.find(p => p.role === 'The shoe')

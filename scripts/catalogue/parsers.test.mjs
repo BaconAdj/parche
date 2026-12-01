@@ -94,3 +94,11 @@ test('a footwear label’s toque is filed as a beanie, its boots stay boots', as
   assert.equal(classify('Blundstone 585 Chelsea Boot - Rustic Brown', '', 'Blundstone'), 'boots')
   assert.equal(classify('Original 500 - Stout Brown', '', 'Blundstone'), 'boots')
 })
+
+test('a "Chelsea" named on its own is a boot, but a Chelsea dress or tee keeps its garment', async () => {
+  const { classify } = await import('./classify.mjs')
+  assert.equal(classify("Men's Classic Chelsea - Peacoat Blue", 'Shoes', 'Vessi'), 'boots')
+  assert.equal(classify("Women's Weekend Classic - Peacoat Blue", 'Shoes', 'Vessi'), 'walking-shoes')
+  assert.equal(classify('Chelsea Midi Dress', 'Dresses', 'Faithfull the Brand'), 'dress')
+  assert.equal(classify('Chelsea Tee', 'T-Shirts', 'Kotn'), 'tee')
+})
