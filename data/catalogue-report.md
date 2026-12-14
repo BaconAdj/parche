@@ -1,55 +1,55 @@
-# Catalogue coverage (2026-12-13)
+# Catalogue coverage (2026-12-14)
 
-11447 products from 113 brands. Rejected: 162.
+11402 products from 113 brands. Rejected: 162.
 
 | Piece | Women L/M/B | Men L/M/B |
 |---|---|---|
 | Sports bra | 6 / 39 / 21 | 0 / 0 / 0 |
-| Bra | 58 / 63 / 33 | 0 / 0 / 0 |
-| Swimwear | 57 / 38 / 31 | 40 / 21 / 23 |
-| Underwear | 95 / 32 / 22 | 120 / 28 / 7 |
-| Socks | 147 / 95 / 15 | 160 / 62 / 9 |
-| Sleepwear | 94 / 63 / 29 | 101 / 37 / 16 |
+| Bra | 57 / 64 / 33 | 0 / 0 / 0 |
+| Swimwear | 57 / 38 / 31 | 40 / 23 / 21 |
+| Underwear | 94 / 32 / 23 | 120 / 27 / 2 |
+| Socks | 150 / 93 / 15 | 160 / 62 / 9 |
+| Sleepwear | 94 / 62 / 28 | 102 / 37 / 16 |
 | Thermal base layer top | 21 / 10 / 11 | 11 / 21 / 16 |
 | Thermal leggings | 12 / 9 / 8 | 6 / 9 / 6 |
 | Rain jacket | 27 / 23 / 13 | 37 / 32 / 12 |
-| Warm coat | 70 / 138 / 56 | 67 / 86 / 43 |
-| Blazer | 40 / 16 / 20 | 40 / 18 / 2 |
-| Light jacket | 158 / 138 / 66 | 157 / 131 / 61 |
-| Dress | 122 / 107 / 61 | 16 / 0 / 0 |
-| Workout top | 25 / 36 / 19 | 28 / 19 / 18 |
-| Workout leggings or shorts | 67 / 68 / 53 | 34 / 28 / 12 |
-| Linen shirt | 23 / 24 / 17 | 53 / 25 / 14 |
-| Button-up shirt | 146 / 67 / 66 | 140 / 83 / 56 |
-| Warm sweater | 140 / 243 / 51 | 129 / 192 / 64 |
-| Light knit | 178 / 170 / 60 | 129 / 126 / 50 |
-| Long-sleeve top | 166 / 71 / 24 | 138 / 65 / 17 |
-| T-shirt | 234 / 181 / 41 | 210 / 157 / 63 |
-| Jeans | 78 / 45 / 37 | 63 / 35 / 29 |
-| Shorts | 132 / 112 / 49 | 102 / 103 / 30 |
-| Skirt | 113 / 92 / 41 | 12 / 2 / 0 |
-| Lightweight trousers | 41 / 26 / 19 | 33 / 10 / 3 |
-| Warm trousers | 38 / 49 / 20 | 52 / 45 / 24 |
-| Everyday trousers | 225 / 134 / 52 | 183 / 129 / 35 |
+| Warm coat | 69 / 140 / 53 | 67 / 86 / 43 |
+| Blazer | 39 / 17 / 20 | 40 / 18 / 2 |
+| Light jacket | 152 / 141 / 66 | 156 / 131 / 61 |
+| Dress | 118 / 108 / 61 | 16 / 0 / 0 |
+| Workout top | 25 / 36 / 19 | 28 / 19 / 17 |
+| Workout leggings or shorts | 68 / 67 / 53 | 34 / 28 / 10 |
+| Linen shirt | 23 / 25 / 17 | 53 / 25 / 14 |
+| Button-up shirt | 145 / 67 / 66 | 140 / 83 / 56 |
+| Warm sweater | 139 / 242 / 52 | 131 / 190 / 64 |
+| Light knit | 176 / 172 / 60 | 127 / 127 / 50 |
+| Long-sleeve top | 164 / 72 / 24 | 136 / 63 / 17 |
+| T-shirt | 229 / 180 / 41 | 211 / 154 / 64 |
+| Jeans | 78 / 46 / 36 | 63 / 36 / 28 |
+| Shorts | 130 / 113 / 49 | 103 / 102 / 30 |
+| Skirt | 111 / 94 / 41 | 12 / 2 / 0 |
+| Lightweight trousers | 41 / 27 / 19 | 33 / 10 / 3 |
+| Warm trousers | 37 / 50 / 19 | 52 / 45 / 24 |
+| Everyday trousers | 223 / 134 / 51 | 186 / 126 / 35 |
 | Hiking or trail shoes | 14 / 8 / 7 | 13 / 8 / 8 |
-| Boots | 91 / 57 / 18 | 34 / 53 / 14 |
+| Boots | 91 / 56 / 18 | 34 / 53 / 14 |
 | Sandals | 73 / 23 / 21 | 30 / 14 / 10 |
-| Evening shoes | 64 / 28 / 15 | 37 / 14 / 8 |
-| Walking sneakers | 109 / 46 / 30 | 96 / 46 / 26 |
-| Daypack | 40 / 43 / 5 | 27 / 31 / 4 |
-| Day bag | 83 / 137 / 49 | 28 / 77 / 28 |
-| Sunglasses | 29 / 54 / 27 | 26 / 48 / 17 |
+| Evening shoes | 63 / 28 / 15 | 36 / 14 / 8 |
+| Walking sneakers | 109 / 45 / 29 | 96 / 46 / 25 |
+| Daypack | 41 / 42 / 5 | 27 / 31 / 4 |
+| Day bag | 83 / 137 / 48 | 28 / 77 / 28 |
+| Sunglasses | 29 / 47 / 34 | 26 / 47 / 18 |
 | Umbrella | 11 / 5 / 12 | 11 / 3 / 10 |
-| Sun hat or cap | 63 / 93 / 49 | 31 / 96 / 39 |
-| Beanie | 41 / 102 / 24 | 37 / 81 / 25 |
+| Sun hat or cap | 62 / 94 / 48 | 30 / 98 / 38 |
+| Beanie | 41 / 102 / 24 | 37 / 81 / 24 |
 | Gloves | 25 / 36 / 10 | 20 / 24 / 10 |
-| Warm scarf | 61 / 88 / 21 | 38 / 47 / 12 |
-| Light scarf or wrap | 31 / 29 / 7 | 9 / 3 / 3 |
+| Warm scarf | 61 / 86 / 21 | 37 / 46 / 12 |
+| Light scarf or wrap | 29 / 29 / 7 | 9 / 3 / 3 |
 | Belt | 51 / 16 / 9 | 33 / 20 / 3 |
 
 ## Reliability
 
-Hidden if unconfirmed for: 10 days (9617 products), 30 days (1830 products).
+Hidden if unconfirmed for: 10 days (9572 products), 30 days (1830 products).
 Daily sweep: not active.
 Sold out and hidden: 0.
 Feeds that failed today (yesterday's products kept): www.summersalt.com, www.meriwool.com, bombas.com, wearpact.com, www.meundies.com, www.chubbiesshorts.com, vuoriclothing.com, www.rhone.com, www.gymshark.com, www.rainbowsandals.com (199 products).
@@ -57,25 +57,25 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 ## Brands
 
 - H&M: 370
-- Alo: 339
+- Alo: 336
 - LEMAIRE: 334
 - FRAME: 290
-- SKIMS: 290
 - Faherty: 289
-- Everlane: 277
-- Kotn: 270
+- SKIMS: 287
+- Everlane: 276
+- Kotn: 269
 - UNIQLO: 263
-- Woolx: 258
-- Bluenotes: 249
+- Woolx: 259
 - Nike: 249
 - Shan: 248
 - Kit and Ace: 247
 - Sunspel: 244
+- Bluenotes: 241
 - tentree: 241
 - Oak + Fort: 226
 - Outerknown: 220
 - Summersalt: 199
-- STAUD: 190
+- STAUD: 189
 - Organic Basics: 182
 - Beyond Yoga: 180
 - Brixton: 180
@@ -88,19 +88,19 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - Reigning Champ: 147
 - DUER: 138
 - Onia: 133
-- Tommy John: 132
+- Tommy John: 131
 - ZARA: 130
-- MOTHER: 126
 - Taylor Stitch: 126
+- MOTHER: 125
 - Outdoor Voices: 120
 - Frankies Bikinis: 119
-- Topo Designs: 119
 - Lisa Says Gah: 118
 - Mack Weldon: 117
+- Topo Designs: 117
 - Faithfull the Brand: 112
 - The North Face: 111
-- Naadam: 107
 - adidas: 106
+- Naadam: 106
 - Lunya: 104
 - Eberjey: 100
 - Herschel: 97
@@ -112,18 +112,18 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - Larroudé: 89
 - Moose Knuckles: 86
 - Canada Goose: 84
-- Pajar: 84
+- Pajar: 83
 - Rothy's: 79
 - Vessi: 79
 - Frank And Oak: 75
-- Allbirds: 74
-- Cuyana: 72
+- Allbirds: 70
 - Ten Thousand: 62
 - OluKai: 62
 - Rouje: 61
 - Girlfriend Collective: 56
 - GUESS: 55
 - Rudsak: 55
+- Cuyana: 53
 - BY FAR: 48
 - Banana Republic: 43
 - Duckworth: 43
@@ -204,7 +204,7 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 ## Photo check
 
-11367 photos checked: 4 gone (products removed), 2681 could not be checked (left as is).
+11322 photos checked: 4 gone (products removed), 1152 could not be checked (left as is).
 - Nike — NikeSKIMS Filled Puffer Half-Zip Coaches Jacket — NSKM Obsidian
 - UNIQLO — HEATTECH Lined Gloves Faux Suede
 - UNIQLO — Super Non Iron Stretch Slim Fit Shirt
