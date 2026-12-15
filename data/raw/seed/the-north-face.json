@@ -33,16 +33,16 @@
   "source": "seed:the north face",
   "brand": "The North Face",
   "id": "The North Face-womens-insulated-and-down-299277-womens-nuketo-synthetic-insulated-jacket-NF0A8J44",
-  "name": "Women’s Nuketo Synthetic Insulated Jacket — White Dune",
-  "title": "Women’s Nuketo Synthetic Insulated Jacket",
-  "type": "",
+  "name": "Women's Nuketo Synthetic Insulated Jacket",
+  "title": "Women's Nuketo Synthetic Insulated Jacket",
+  "type": "Women's Insulated & Down",
   "gender": "women",
   "price": 220,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-insulated-and-down-299277/womens-nuketo-synthetic-insulated-jacket-NF0A8J44?color=0SO",
-  "imageUrl": "https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1780702240/NF0A8J440SO-HERO/Womens-Nuketo-Synthetic-Insulated-Jacket-TNF-HERO.png",
-  "text": "Women’s Nuketo Synthetic Insulated Jacket White Dune/Desert Stone/Metal Pink/Endless Dusk/TNF Black https://www.thenorthface.com/en-ca/c/womens/womens-jackets-and-vests-211719",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780702240/NF0A8J440SO-HERO/Womens-Nuketo-Synthetic-Insulated-Jacket-TNF-HERO.png",
+  "text": "Women's Nuketo Synthetic Insulated Jacket Women's Insulated & Down",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -348,16 +348,16 @@
   "source": "seed:the north face",
   "brand": "The North Face",
   "id": "The North Face-womens-parkas-327273-womens-arctic-parka-NF0A84J2",
-  "name": "Women’s Arctic Parka — TNF Black",
-  "title": "Women’s Arctic Parka",
-  "type": "",
+  "name": "Women's Arctic Parka",
+  "title": "Women's Arctic Parka",
+  "type": "Women's Parkas",
   "gender": "women",
   "price": 480,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-parkas-327273/womens-arctic-parka-NF0A84J2?color=N7J",
-  "imageUrl": "https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1780942811/NF0A84J2N7J-HERO/Womens-Arctic-Parka-TNF-HERO.png",
-  "text": "Women’s Arctic Parka TNF Black/Forest Green https://www.thenorthface.com/en-ca/c/womens/womens-jackets-and-vests-211719",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780942811/NF0A84J2N7J-HERO/Womens-Arctic-Parka-TNF-HERO.png",
+  "text": "Women's Arctic Parka Women's Parkas",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -378,16 +378,16 @@
   "source": "seed:the north face",
   "brand": "The North Face",
   "id": "The North Face-mens-parkas-300775-mens-mcmurdo-parka-NF0A5GJF",
-  "name": "Men’s McMurdo Parka — Dark Chestnut",
-  "title": "Men’s McMurdo Parka",
-  "type": "",
+  "name": "Men's McMurdo Parka",
+  "title": "Men's McMurdo Parka",
+  "type": "Men's Parkas",
   "gender": "men",
   "price": 540,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-parkas-300775/mens-mcmurdo-parka-NF0A5GJF?color=NMF",
-  "imageUrl": "https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1781115641/NF0A5GJFNMF-HERO/Mens-McMurdo-Parka-TNF-HERO.png",
-  "text": "Men’s McMurdo Parka Dark Chestnut https://www.thenorthface.com/en-ca/c/mens/mens-jackets-and-vests-211702",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781115641/NF0A5GJFNMF-HERO/Mens-McMurdo-Parka-TNF-HERO.png",
+  "text": "Men's McMurdo Parka Men's Parkas",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -412,12 +412,12 @@
   "title": "Men's Yumiori Full Zip",
   "type": "Men's Fleece Full Zip",
   "gender": "men",
-  "price": 105,
+  "price": 140,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-fleece/mens-fleece-full-zip-829791/mens-yumiori-full-zip-NF0A883R?color=P48",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778869240/NF0A883RP48-HERO/Mens-Yumiori-Full-Zip-TNF-HERO.png",
   "text": "Men's Yumiori Full Zip Men's Fleece Full Zip",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -522,7 +522,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens-211701/mens-summit-nuptse-jacket-NF0A8H3D?color=QW5",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780659901/NF0A8H3DQW5-HERO/Mens-Summit-Nuptse-Jacket-TNF-HERO.png",
   "text": "Men's Summit Nuptse Jacket Men's",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -552,7 +552,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-1996-retro-nuptse-vest-NF0A3JQQ?color=RM0",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778196020/NF0A3JQQRM0-HERO/Mens-1996-Retro-Nuptse-Vest-TNF-HERO.png",
   "text": "Men's 1996 Retro Nuptse Vest Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -802,12 +802,12 @@
   "title": "Men's Hydrenalite Down Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 232.5,
+  "price": 310,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-hydrenalite-down-jacket-NF0A88XU?color=N4J",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778196095/NF0A88XUN4J-HERO/Mens-Hydrenalite-Down-Jacket-TNF-HERO.png",
   "text": "Men's Hydrenalite Down Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -897,7 +897,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/hot-shot-se-NF0A3KYJ?color=Y24",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1775154014/NF0A3KYJY24-HERO/Hot-Shot-SE-TNF-HERO.png",
   "text": "Hot Shot SE Men's Backpacks",
-  "checkedAt": "2026-11-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1042,12 +1042,12 @@
   "title": "Men's Antora Jacket",
   "type": "Men's Rainwear",
   "gender": "men",
-  "price": 112.5,
+  "price": 150,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-rainwear-299284/mens-antora-jacket-NF0A7QEY?color=P48",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1782256809/NF0A7QEYP48-HERO/Mens-Antora-Jacket-TNF-HERO.png",
   "text": "Men's Antora Jacket Men's Rainwear",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1072,12 +1072,12 @@
   "title": "Men's THERMOBALL Hooded Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 232.5,
+  "price": 310,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-thermoball-hooded-jacket-NF0A8D1N?color=NLV",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780442723/NF0A8D1NNLV-HERO/Mens-THERMOBALL-Hooded-Jacket-TNF-HERO.png",
   "text": "Men's THERMOBALL Hooded Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1092,7 +1092,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/glenclyffe-mid-insulated-waterproof-boots-NF0A8AB4?color=SP8",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776114604/NF0A8AB4SP8-HERO/Glenclyffe-Mid-Insulated-Waterproof-Boots-TNF-HERO.png",
   "text": "Glenclyffe Mid Insulated Waterproof Boots Women's Winter Boots",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1147,12 +1147,12 @@
   "title": "Men's Nuketo Synthetic Insulated Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 165,
+  "price": 220,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-nuketo-synthetic-insulated-jacket-NF0A8J3W?color=RL2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780702231/NF0A8J3WRL2-HERO/Mens-Nuketo-Synthetic-Insulated-Jacket-TNF-HERO.png",
   "text": "Men's Nuketo Synthetic Insulated Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1167,7 +1167,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/nuptse-traction-chukkas-NF0A8DAA?color=KX7",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1753296223/NF0A8DAAKX7-HERO/Nuptse-Traction-Chukkas-TNF-HERO.png",
   "text": "Nuptse Traction Chukkas Women's Winter Boots",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1407,7 +1407,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/bags/mini-backpacks-and-slings-829875/borealis-sling-NF0A52UP?color=XCJ",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1775154035/NF0A52UPXCJ-HERO/Borealis-Sling-TNF-HERO.png",
   "text": "Borealis Sling Mini Backpacks & Slings",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1467,7 +1467,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/the-base-camp-shop/lifestyle-829906/base-camp-daypack-NF0A8BK4?color=BIA",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1735943984/NF0A8BK4BIA-HERO/Base-Camp-Daypack-TNF-HERO.png",
   "text": "Base Camp Daypack Lifestyle",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1722,7 +1722,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-snow-299293/mens-freedom-insulated-jacket-NF0A8H2D?color=RF2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535108/NF0A8H2DRF2-HERO/Mens-Freedom-Insulated-Jacket-TNF-HERO.png",
   "text": "Men's Freedom Insulated Jacket Men's Snow",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1737,7 +1737,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-bottoms/mens-snow-pants-213197/mens-freedom-bib-NF0A8H27?color=NLV",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535048/NF0A8H27NLV-HERO/Mens-Freedom-Bib-TNF-HERO.png",
   "text": "Men's Freedom Bib Men's Snow Pants",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1852,12 +1852,12 @@
   "title": "Men's Apex Insulated Etip Gloves",
   "type": "Men's Gloves",
   "gender": "men",
-  "price": 60,
+  "price": 80,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-accessories/mens-gloves-213238/mens-apex-insulated-etip-gloves-NF0A89RB?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723164937/NF0A89RBJK3-HERO/Mens-Apex-Insulated-Etip-Gloves-TNF-HERO.png",
   "text": "Men's Apex Insulated Etip Gloves Men's Gloves",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1867,12 +1867,12 @@
   "title": "Men's Aconcagua Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 202.5,
+  "price": 270,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-aconcagua-jacket-NF0A8H0M?color=8K2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1779924106/NF0A8H0M8K2-HERO/Mens-Aconcagua-Jacket-TNF-HERO.png",
   "text": "Men's Aconcagua Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1917,7 +1917,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-footwear/mens-winter-boots-213273/mens-chilkat-v-lace-waterproof-boots-NF0A5LW3?color=YW2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723265422/NF0A5LW3YW2-HERO/Mens-Chilkat-V-Lace-Waterproof-Boots-TNF-Utility-BrownTNF-Black-HERO.png",
   "text": "Men's Chilkat V Lace Waterproof Boots Men's Winter Boots",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1962,7 +1962,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/shop-all/accessories/beanies-829866/salty-lined-beanie-NF0A8CGZ?color=DYY",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1751400387/NF0A8CGZDYY-HERO/Salty-Lined-Beanie-TNF-HERO.png",
   "text": "Salty Lined Beanie Beanies",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -1977,7 +1977,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-bottoms/mens-snow-pants-213197/mens-freedom-insulated-pant-NF0A8H2B?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535080/NF0A8H2BJK3-HERO/Mens-Freedom-Insulated-Pant-TNF-HERO.png",
   "text": "Men's Freedom Insulated Pant Men's Snow Pants",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2022,7 +2022,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/shop-all/accessories/gloves-730284/montana-gloves-NF0A8GDA?color=N4J",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785522179/NF0A8GDAN4J-HERO/Montana-Gloves-TNF-HERO.png",
   "text": "Montana Gloves Gloves",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2032,12 +2032,12 @@
   "title": "Men's Hydrenalite Down Vest",
   "type": "Men's Vests",
   "gender": "men",
-  "price": 176.25,
+  "price": 235,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-vests-299291/mens-hydrenalite-down-vest-NF0A8D24?color=8K2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1751562317/NF0A8D248K2-HERO/Mens-Hydrenalite-Down-Vest-TNF-HERO.png",
   "text": "Men's Hydrenalite Down Vest Men's Vests",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2052,7 +2052,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-thermoball-snow-triclimate-jacket-NF0A7WYE?color=RF2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781115662/NF0A7WYERF2-HERO/Mens-THERMOBALL-Snow-Triclimate-Jacket-TNF-HERO.png",
   "text": "Men's THERMOBALL Snow Triclimate Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2082,7 +2082,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-accessories/womens-gloves-213446/womens-montana-gloves-NF0A8GDC?color=QLI",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785954045/NF0A8GDCQLI-HERO/Womens-Montana-Gloves-TNF-HERO.png",
   "text": "Women's Montana Gloves Women's Gloves",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2127,7 +2127,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-snow-299293/mens-chakal-jacket-NF0A8H24?color=V7B",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535025/NF0A8H24V7B-HERO/Mens-Chakal-Jacket-TNF-HERO.png",
   "text": "Men's Chakal Jacket Men's Snow",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2142,7 +2142,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-bottoms/mens-snow-pants-213197/mens-chakal-pant-NF0A8H25?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535040/NF0A8H25JK3-HERO/Mens-Chakal-Pant-TNF-HERO.png",
   "text": "Men's Chakal Pant Men's Snow Pants",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2232,7 +2232,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-hydrenalite-down-hoodie-NF0A5GIE?color=NM7",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778196039/NF0A5GIENM7-HERO/Mens-Hydrenalite-Down-Hoodie-TNF-HERO.png",
   "text": "Men's Hydrenalite Down Hoodie Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2247,7 +2247,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-aconcagua-hooded-jacket-NF0A8H0K?color=NM7",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780701868/NF0A8H0KNM7-HERO/Mens-Aconcagua-Hooded-Jacket-TNF-HERO.png",
   "text": "Men's Aconcagua Hooded Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2272,12 +2272,12 @@
   "title": "Men's Larimer Mid Waterproof Boots",
   "type": "Men's Winter Boots",
   "gender": "men",
-  "price": 142.5,
+  "price": 190,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-footwear/mens-winter-boots-213273/mens-larimer-mid-waterproof-boots-NF0A52RM?color=QK8",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723428229/NF0A52RMQK8-HERO/Mens-Larimer-Mid-Waterproof-Boots-TNF-HERO.png",
   "text": "Men's Larimer Mid Waterproof Boots Men's Winter Boots",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2287,12 +2287,12 @@
   "title": "Men's Bergen Leather Waterproof Boots",
   "type": "Men's Winter Boots",
   "gender": "men",
-  "price": 165,
+  "price": 220,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-footwear/mens-winter-boots-213273/mens-bergen-leather-waterproof-boots-NF0A8A9M?color=ZN3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1753295597/NF0A8A9MZN3-HERO/Mens-Bergen-Leather-Waterproof-Boots-TNF-HERO.png",
   "text": "Men's Bergen Leather Waterproof Boots Men's Winter Boots",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2302,12 +2302,12 @@
   "title": "Salty Lined SE Beanie",
   "type": "Beanies",
   "gender": "unisex",
-  "price": 33.75,
+  "price": 45,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/shop-all/accessories/beanies-829866/salty-lined-se-beanie-NF0A8HMN?color=BTO",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785522340/NF0A8HMNBTO-HERO/Salty-Lined-SE-Beanie-TNF-HERO.png",
   "text": "Salty Lined SE Beanie Beanies",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2322,7 +2322,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-lone-peak-triclimate-2-jacket-NF0A833R?color=4H0",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1731005910/NF0A833R4H0-HERO/Mens-Lone-Peak-Triclimate-2-Jacket-TNF-TNF-Black-HERO.png",
   "text": "Men's Lone Peak Triclimate 2 Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2337,7 +2337,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-frost-fall-jacket-NF0A8DNY?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1750347882/NF0A8DNYJK3-HERO/Mens-Frost-Fall-Jacket-TNF-HERO.png",
   "text": "Men's Frost Fall Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2347,12 +2347,12 @@
   "title": "Men's Minoqua Down Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 180,
+  "price": 280,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-minoqua-down-jacket-NF0A8KNS?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1795633927/NF0A8KNSJK3-HERO/Mens-Minoqua-Down-Jacket-TNF-HERO.png",
   "text": "Men's Minoqua Down Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2362,12 +2362,12 @@
   "title": "Men's Carto Mono Triclimate Hooded Jacket",
   "type": "Men's Triclimates",
   "gender": "men",
-  "price": 315,
+  "price": 420,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-triclimates-299292/mens-carto-mono-triclimate-hooded-jacket-NF0A8D1S?color=JK3",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1752164939/NF0A8D1SJK3-HERO/Mens-Carto-Mono-Triclimate-Hooded-Jacket-TNF-HERO.png",
   "text": "Men's Carto Mono Triclimate Hooded Jacket Men's Triclimates",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2377,12 +2377,12 @@
   "title": "Men's Mountain Light Triclimate GORE-TEX Jacket",
   "type": "Men's Triclimates",
   "gender": "men",
-  "price": 472.5,
+  "price": 630,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-triclimates-299292/mens-mountain-light-triclimate-gore-tex-jacket-NF0A84FC?color=RF2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781115665/NF0A84FCRF2-HERO/Mens-Mountain-Light-Triclimate-GORETEX-Jacket-TNF-HERO.png",
   "text": "Men's Mountain Light Triclimate GORE-TEX Jacket Men's Triclimates",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2392,12 +2392,12 @@
   "title": "Men's Gordon Lyons Full-Zip Jacket",
   "type": "Men's Fleece Full Zip",
   "gender": "men",
-  "price": 112.5,
+  "price": 150,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-fleece/mens-fleece-full-zip-829791/mens-gordon-lyons-full-zip-jacket-NF0A8EX1?color=KS7",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1750954336/NF0A8EX1KS7-HERO/Mens-Gordon-Lyons-FullZip-Jacket-TNF-HERO.png",
   "text": "Men's Gordon Lyons Full-Zip Jacket Men's Fleece Full Zip",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2422,12 +2422,12 @@
   "title": "Men's Kalix Down Hoodie",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 375,
+  "price": 500,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-kalix-down-hoodie-NF0A88SK?color=RF2",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781115673/NF0A88SKRF2-HERO/Mens-Kalix-Down-Hoodie-TNF-HERO.png",
   "text": "Men's Kalix Down Hoodie Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2437,12 +2437,12 @@
   "title": "Men's Terra Peak Jacket",
   "type": "Men's Insulated & Down",
   "gender": "men",
-  "price": 232.5,
+  "price": 310,
   "currency": "CAD",
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-terra-peak-jacket-NF0A88U2?color=S7H",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778196086/NF0A88U2S7H-HERO/Mens-Terra-Peak-Jacket-TNF-HERO.png",
   "text": "Men's Terra Peak Jacket Men's Insulated & Down",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2457,7 +2457,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-fleece/mens-fleece-full-zip-829791/mens-cragmont-snap-front-jacket-NF0A5A7A?color=NM7",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781824813/NF0A5A7ANM7-HERO/Mens-Cragmont-SnapFront-Jacket-TNF-HERO.png",
   "text": "Men's Cragmont Snap-Front Jacket Men's Fleece Full Zip",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2487,7 +2487,7 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-bottoms/mens-snow-pants-213197/mens-freedom-pant-NF0A8H28?color=2MB",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535060/NF0A8H282MB-HERO/Mens-Freedom-Pant-TNF-HERO.png",
   "text": "Men's Freedom Pant Men's Snow Pants",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:the north face",
@@ -2502,6 +2502,936 @@
   "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-accessories/womens-gloves-213446/womens-montana-mitts-NF0A8GDD?color=MVO",
   "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785540026/NF0A8GDDMVO-HERO/Womens-Montana-Mitts-TNF-HERO.png",
   "text": "Women's Montana Mitts Women's Gloves",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3C8D-RH1",
+  "name": "Men's 1996 Retro Nuptse Jacket",
+  "title": "Men's 1996 Retro Nuptse Jacket",
+  "type": "Men's Insulated & Down",
+  "gender": "men",
+  "price": 460,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-1996-retro-nuptse-jacket-NF0A3C8D?color=RH1",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781306417/NF0A3C8DRH1-HERO/Mens-1996-Retro-Nuptse-Jacket-TNF-HERO.png",
+  "text": "Men's 1996 Retro Nuptse Jacket Men's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3MKH-Y71",
+  "name": "Men's THERMOBALL Traction Bootie",
+  "title": "Men's THERMOBALL Traction Bootie",
+  "type": "Men's Slippers",
+  "gender": "men",
+  "price": 100,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-footwear/mens-slippers-695279/mens-thermoball-traction-bootie-NF0A3MKH?color=Y71",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776114804/NF0A3MKHY71-HERO/Mens-THERMOBALL-Traction-Bootie-TNF-HERO.png",
+  "text": "Men's THERMOBALL Traction Bootie Men's Slippers",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A88XH-051",
+  "name": "Men's Retro Denali Jacket",
+  "title": "Men's Retro Denali Jacket",
+  "type": "Men's Fleece Full Zip",
+  "gender": "men",
+  "price": 250,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-fleece/mens-fleece-full-zip-829791/mens-retro-denali-jacket-NF0A88XH?color=051",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781306464/NF0A88XH051-HERO/Mens-Retro-Denali-Jacket-TNF-HERO.png",
+  "text": "Men's Retro Denali Jacket Men's Fleece Full Zip",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8DNX-NM7",
+  "name": "Men's Explore Farther Parka",
+  "title": "Men's Explore Farther Parka",
+  "type": "Men's Parkas",
+  "gender": "men",
+  "price": 215,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-parkas-300775/mens-explore-farther-parka-NF0A8DNX?color=NM7",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1781824833/NF0A8DNXNM7-HERO/Mens-Explore-Farther-Parka-TNF-HERO.png",
+  "text": "Men's Explore Farther Parka Men's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A89BK-JK3",
+  "name": "Men's Frost Fall Hooded Jacket",
+  "title": "Men's Frost Fall Hooded Jacket",
+  "type": "Men's Insulated & Down",
+  "gender": "men",
+  "price": 180,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-frost-fall-hooded-jacket-NF0A89BK?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723273105/NF0A89BKJK3-HERO/Mens-Frost-Fall-Hooded-Jacket-TNF-HERO.png",
+  "text": "Men's Frost Fall Hooded Jacket Men's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A5GD9-KX7",
+  "name": "Men's McMurdo Bomber",
+  "title": "Men's McMurdo Bomber",
+  "type": "Men's Parkas",
+  "gender": "men",
+  "price": 480,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-parkas-300775/mens-mcmurdo-bomber-NF0A5GD9?color=KX7",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1751560739/NF0A5GD9KX7-HERO/Mens-McMurdo-Bomber-TNF-HERO.png",
+  "text": "Men's McMurdo Bomber Men's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A7RJ7-NMF",
+  "name": "Men's Sierra Etip Gloves",
+  "title": "Men's Sierra Etip Gloves",
+  "type": "Men's Gloves",
+  "gender": "men",
+  "price": 50,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-accessories/mens-gloves-213238/mens-sierra-etip-gloves-NF0A7RJ7?color=NMF",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1777659623/NF0A7RJ7NMF-HERO/Mens-Sierra-Etip-Gloves-TNF-HERO.png",
+  "text": "Men's Sierra Etip Gloves Men's Gloves",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A4QYX-RM1",
+  "name": "Men's HMLYN Down Parka",
+  "title": "Men's HMLYN Down Parka",
+  "type": "Men's Parkas",
+  "gender": "men",
+  "price": 540,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-parkas-300775/mens-hmlyn-down-parka-NF0A4QYX?color=RM1",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1782343210/NF0A4QYXRM1-HERO/Mens-HMLYN-Down-Parka-TNF-HERO.png",
+  "text": "Men's HMLYN Down Parka Men's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8HYS-EF1",
+  "name": "Men's Pertex Nuptse Reversible Jacket",
+  "title": "Men's Pertex Nuptse Reversible Jacket",
+  "type": "Men's Insulated & Down",
+  "gender": "men",
+  "price": 540,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/mens/mens-jackets-and-vests/mens-insulated-and-down-300771/mens-pertex-nuptse-reversible-jacket-NF0A8HYS?color=EF1",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780702129/NF0A8HYSEF1-HERO/Mens-Pertex-Nuptse-Reversible-Jacket-TNF-HERO.png",
+  "text": "Men's Pertex Nuptse Reversible Jacket Men's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8JRG-186",
+  "name": "Borealis Pro Backpack",
+  "title": "Borealis Pro Backpack",
+  "type": "Backpacks",
+  "gender": "unisex",
+  "price": 170,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks-224451/borealis-pro-backpack-NF0A8JRG?color=186",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785954058/NF0A8JRG186-HERO/Borealis-Pro-Backpack-TNF-HERO.png",
+  "text": "Borealis Pro Backpack Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8EEX-NO4",
+  "name": "Hot Shot Base Camp",
+  "title": "Hot Shot Base Camp",
+  "type": "Men's Backpacks",
+  "gender": "men",
+  "price": 220,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/hot-shot-base-camp-NF0A8EEX?color=NO4",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1775154061/NF0A8EEXNO4-HERO/Hot-Shot-Base-Camp-TNF-HERO.png",
+  "text": "Hot Shot Base Camp Men's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8JDR-21L",
+  "name": "Jester Select",
+  "title": "Jester Select",
+  "type": "Men's Backpacks",
+  "gender": "men",
+  "price": 115,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/jester-select-NF0A8JDR?color=21L",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1773502442/NF0A8JDR21L-HERO/Jester-Select-TNF-HERO.png",
+  "text": "Jester Select Men's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A52SJ-4HF",
+  "name": "Women's Surge Backpack",
+  "title": "Women's Surge Backpack",
+  "type": "Women's Backpacks",
+  "gender": "women",
+  "price": 190,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/womens-backpacks-268801/womens-surge-backpack-NF0A52SJ?color=4HF",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723442250/NF0A52SJ4HF-HERO/Womens-Surge-Backpack-TNF-HERO.png",
+  "text": "Women's Surge Backpack Women's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8KE9-0E8",
+  "name": "Women's Borealis Patch",
+  "title": "Women's Borealis Patch",
+  "type": "Women's Backpacks",
+  "gender": "women",
+  "price": 145,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/womens-backpacks-268801/womens-borealis-patch-NF0A8KE9?color=0E8",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1774635685/NF0A8KE90E8-HERO/Womens-Borealis-Patch-TNF-HERO.png",
+  "text": "Women's Borealis Patch Women's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8GJA-WUO",
+  "name": "Base Camp Voyager Pro Lightweight Pack",
+  "title": "Base Camp Voyager Pro Lightweight Pack",
+  "type": "Backpacks",
+  "gender": "unisex",
+  "price": 100,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks-224451/base-camp-voyager-pro-lightweight-pack-NF0A8GJA?color=WUO",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1763054048/NF0A8GJAWUO-HERO/Base-Camp-Voyager-Pro-Lightweight-Pack-TNF-HERO.png",
+  "text": "Base Camp Voyager Pro Lightweight Pack Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3KVR-4WP",
+  "name": "Base Camp Fusebox",
+  "title": "Base Camp Fusebox",
+  "type": "Travel",
+  "gender": "unisex",
+  "price": 180,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/the-base-camp-shop/travel-829905/base-camp-fusebox-NF0A3KVR?color=4WP",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1754068253/NF0A3KVR4WP-HERO/Base-Camp-Fusebox-TNF-HERO.png",
+  "text": "Base Camp Fusebox Travel",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8KEA-WC9",
+  "name": "Hot Shot SE Patch Backpack - 30L",
+  "title": "Hot Shot SE Patch Backpack - 30L",
+  "type": "Men's Backpacks",
+  "gender": "men",
+  "price": 180,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/hot-shot-se-patch-backpack-30l-NF0A8KEA?color=WC9",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1775154093/NF0A8KEAWC9-HERO/Hot-Shot-SE-Patch-Backpack-30L-TNF-HERO.png",
+  "text": "Hot Shot SE Patch Backpack - 30L Men's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A52SW-4HF",
+  "name": "Borealis Mini Backpack",
+  "title": "Borealis Mini Backpack",
+  "type": "Women's Backpacks",
+  "gender": "women",
+  "price": 85,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/womens-backpacks-268801/borealis-mini-backpack-NF0A52SW?color=4HF",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723175007/NF0A52SW4HF-HERO/Borealis-Mini-Backpack-TNF-HERO.png",
+  "text": "Borealis Mini Backpack Women's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8BK8-KX7",
+  "name": "Kaban LTE Backpack",
+  "title": "Kaban LTE Backpack",
+  "type": "Men's Backpacks",
+  "gender": "men",
+  "price": 220,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/kaban-lte-backpack-NF0A8BK8?color=KX7",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1737068841/NF0A8BK8KX7-HERO/Kaban-LTE-Backpack-TNF-HERO.png",
+  "text": "Kaban LTE Backpack Men's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8GJE-WUO",
+  "name": "Clyffe Daypack",
+  "title": "Clyffe Daypack",
+  "type": "Backpacks",
+  "gender": "unisex",
+  "price": 155,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks-224451/clyffe-daypack-NF0A8GJE?color=WUO",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1763054643/NF0A8GJEWUO-HERO/Clyffe-Daypack-TNF-HERO.png",
+  "text": "Clyffe Daypack Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3VY2-4H0",
+  "name": "Vault Backpack",
+  "title": "Vault Backpack",
+  "type": "Backpacks",
+  "gender": "unisex",
+  "price": 95,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks-224451/vault-backpack-NF0A3VY2?color=4H0",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1758813269/NF0A3VY24H0-HERO/Vault-Backpack-TNF-HERO.png",
+  "text": "Vault Backpack Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8JDT-186",
+  "name": "Jester Pro Backpack",
+  "title": "Jester Pro Backpack",
+  "type": "Men's Backpacks",
+  "gender": "men",
+  "price": 135,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/mens-backpacks-298772/jester-pro-backpack-NF0A8JDT?color=186",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1774999485/NF0A8JDT186-HERO/Jester-Pro-Backpack-TNF-HERO.png",
+  "text": "Jester Pro Backpack Men's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A52SV-4HF",
+  "name": "Borealis Tote",
+  "title": "Borealis Tote",
+  "type": "Fanny Packs & Totes",
+  "gender": "unisex",
+  "price": 110,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/fanny-packs-and-totes-591785/borealis-tote-NF0A52SV?color=4HF",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723447149/NF0A52SV4HF-HERO/Borealis-Tote-TNF-HERO.png",
+  "text": "Borealis Tote Fanny Packs & Totes",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8GJ9-BQW",
+  "name": "Base Camp Voyager Pro Travel Pack",
+  "title": "Base Camp Voyager Pro Travel Pack",
+  "type": "Backpacks",
+  "gender": "unisex",
+  "price": 340,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks-224451/base-camp-voyager-pro-travel-pack-NF0A8GJ9?color=BQW",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1761156224/NF0A8GJ9BQW-HERO/Base-Camp-Voyager-Pro-Travel-Pack-TNF-HERO.png",
+  "text": "Base Camp Voyager Pro Travel Pack Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8GJJ-LA9",
+  "name": "Hot Shot Mini Backpack",
+  "title": "Hot Shot Mini Backpack",
+  "type": "Women's Backpacks",
+  "gender": "women",
+  "price": 100,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/bags-and-gear/backpacks/womens-backpacks-268801/hot-shot-mini-backpack-NF0A8GJJ?color=LA9",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1795566109/NF0A8GJJLA9-HERO/Hot-Shot-Mini-Backpack-TNF-HERO.png",
+  "text": "Hot Shot Mini Backpack Women's Backpacks",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3XEO-051",
+  "name": "Women's 1996 Retro Nuptse Jacket",
+  "title": "Women's 1996 Retro Nuptse Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 460,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-1996-retro-nuptse-jacket-NF0A3XEO?color=051",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783725614/NF0A3XEO051-HERO/Womens-1996-Retro-Nuptse-Jacket-TNF-HERO.png",
+  "text": "Women's 1996 Retro Nuptse Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A5GGG-JK3",
+  "name": "Women's Hydrenalite Down Hoodie",
+  "title": "Women's Hydrenalite Down Hoodie",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 320,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-hydrenalite-down-hoodie-NF0A5GGG?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1793118709/NF0A5GGGJK3-HERO/Womens-Hydrenalite-Down-Hoodie-TNF-TNF-Black-HERO.jpg",
+  "text": "Women's Hydrenalite Down Hoodie Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8CHE-8K2",
+  "name": "TNF Logo Box Cuffed Beanie",
+  "title": "TNF Logo Box Cuffed Beanie",
+  "type": "Beanies",
+  "gender": "unisex",
+  "price": 40,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/shop-all/accessories/beanies-829866/tnf-logo-box-cuffed-beanie-NF0A8CHE?color=8K2",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1750967019/NF0A8CHE8K2-HERO/TNF-Logo-Box-Cuffed-Beanie-TNF-HERO.png",
+  "text": "TNF Logo Box Cuffed Beanie Beanies",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A89KY-GOL",
+  "name": "Women's Explore Farther Parka",
+  "title": "Women's Explore Farther Parka",
+  "type": "Women's Parkas",
+  "gender": "women",
+  "price": 215,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-parkas-327273/womens-explore-farther-parka-NF0A89KY?color=GOL",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1752758807/NF0A89KYGOL-HERO/Womens-Explore-Farther-Parka-TNF-HERO.png",
+  "text": "Women's Explore Farther Parka Women's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A3V1H-Y71",
+  "name": "Women's THERMOBALL Traction Mule V",
+  "title": "Women's THERMOBALL Traction Mule V",
+  "type": "Women's Slippers",
+  "gender": "women",
+  "price": 95,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-slippers-695281/womens-thermoball-traction-mule-v-NF0A3V1H?color=Y71",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115121/NF0A3V1HY71-HERO/Womens-THERMOBALL-Traction-Mule-V-TNF-HERO.png",
+  "text": "Women's THERMOBALL Traction Mule V Women's Slippers",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H1B-JK3",
+  "name": "Women's Aconcagua Hooded Jacket",
+  "title": "Women's Aconcagua Hooded Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 300,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-aconcagua-hooded-jacket-NF0A8H1B?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780701935/NF0A8H1BJK3-HERO/Womens-Aconcagua-Hooded-Jacket-TNF-HERO.png",
+  "text": "Women's Aconcagua Hooded Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A331H-F0I",
+  "name": "Women's THERMOBALL Traction Bootie",
+  "title": "Women's THERMOBALL Traction Bootie",
+  "type": "Women's Slippers",
+  "gender": "women",
+  "price": 100,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-slippers-695281/womens-thermoball-traction-bootie-NF0A331H?color=F0I",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115301/NF0A331HF0I-HERO/Womens-THERMOBALL-Traction-Bootie-TNF-HERO.png",
+  "text": "Women's THERMOBALL Traction Bootie Women's Slippers",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A88Z1-JK3",
+  "name": "Women's Hydrenalite Down Jacket",
+  "title": "Women's Hydrenalite Down Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 270,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-hydrenalite-down-jacket-NF0A88Z1?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1793119177/NF0A88Z1JK3-HERO/Womens-Hydrenalite-Down-Jacket-TNF-TNF-Black-HERO.jpg",
+  "text": "Women's Hydrenalite Down Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H1C-JK3",
+  "name": "Women's Aconcagua Jacket",
+  "title": "Women's Aconcagua Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 270,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-aconcagua-jacket-NF0A8H1C?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780659843/NF0A8H1CJK3-HERO/Womens-Aconcagua-Jacket-TNF-HERO.png",
+  "text": "Women's Aconcagua Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H2Y-JK3",
+  "name": "Women's Freedom Insulated Pant",
+  "title": "Women's Freedom Insulated Pant",
+  "type": "Women's Snow Bottoms",
+  "gender": "women",
+  "price": 290,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-bottoms/womens-snow-bottoms-213401/womens-freedom-insulated-pant-NF0A8H2Y?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535242/NF0A8H2YJK3-HERO/Womens-Freedom-Insulated-Pant-TNF-HERO.png",
+  "text": "Women's Freedom Insulated Pant Women's Snow Bottoms",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H2P-JK3",
+  "name": "Women's Freedom Insulated Jacket",
+  "title": "Women's Freedom Insulated Jacket",
+  "type": "Women's Ski & Snowboarding Jackets",
+  "gender": "women",
+  "price": 430,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-ski-and-snowboarding-jackets-299283/womens-freedom-insulated-jacket-NF0A8H2P?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783535184/NF0A8H2PJK3-HERO/Womens-Freedom-Insulated-Jacket-TNF-HERO.png",
+  "text": "Women's Freedom Insulated Jacket Women's Ski & Snowboarding Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8D3S-MVO",
+  "name": "Women's THERMOBALL Jacket",
+  "title": "Women's THERMOBALL Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 280,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-thermoball-jacket-NF0A8D3S?color=MVO",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780442796/NF0A8D3SMVO-HERO/Womens-THERMOBALL-Jacket-TNF-HERO.png",
+  "text": "Women's THERMOBALL Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8D3K-QLI",
+  "name": "Women's Hydrenalite City Down Hooded Parka",
+  "title": "Women's Hydrenalite City Down Hooded Parka",
+  "type": "Women's Parkas",
+  "gender": "women",
+  "price": 430,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-parkas-327273/womens-hydrenalite-city-down-hooded-parka-NF0A8D3K?color=QLI",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1756999716/NF0A8D3KQLI-HERO/Womens-Hydrenalite-City-Down-Hooded-Parka-TNF-HERO.png",
+  "text": "Women's Hydrenalite City Down Hooded Parka Women's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A84IY-4H0",
+  "name": "Women's Arctic Bomber",
+  "title": "Women's Arctic Bomber",
+  "type": "Women's Insulated & Down",
+  "gender": "women",
+  "price": 430,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-insulated-and-down-299277/womens-arctic-bomber-NF0A84IY?color=4H0",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723431106/NF0A84IY4H0-HERO/Womens-Arctic-Bomber-TNF-HERO.png",
+  "text": "Women's Arctic Bomber Women's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8D3J-QLI",
+  "name": "Women's Hydrenalite City Down Hooded Jacket",
+  "title": "Women's Hydrenalite City Down Hooded Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 390,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-hydrenalite-city-down-hooded-jacket-NF0A8D3J?color=QLI",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1755184063/NF0A8D3JQLI-HERO/Womens-Hydrenalite-City-Down-Hooded-Jacket-TNF-HERO.png",
+  "text": "Women's Hydrenalite City Down Hooded Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A88YQ-ROU",
+  "name": "Women's Retro Denali Hoodie",
+  "title": "Women's Retro Denali Hoodie",
+  "type": "Women's Fleece",
+  "gender": "women",
+  "price": 280,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece-299271/womens-retro-denali-hoodie-NF0A88YQ?color=ROU",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1790810478/NF0A88YQROU-HERO/Womens-Retro-Denali-Hoodie-TNF-White-DuneTNF-Black-HERO.png",
+  "text": "Women's Retro Denali Hoodie Women's Fleece",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8DP1-S1B",
+  "name": "Women's Frost Fall Vest",
+  "title": "Women's Frost Fall Vest",
+  "type": "Women's Vests",
+  "gender": "women",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-vests-299280/womens-frost-fall-vest-NF0A8DP1?color=S1B",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1783725699/NF0A8DP1S1B-HERO/Womens-Frost-Fall-Vest-TNF-HERO.png",
+  "text": "Women's Frost Fall Vest Women's Vests",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H7S-JK3",
+  "name": "Women's Osito Evolve Full Zip Jacket",
+  "title": "Women's Osito Evolve Full Zip Jacket",
+  "type": "Women's Fleece Full Zip",
+  "gender": "women",
+  "price": 200,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece/womens-fleece-full-zip-829792/womens-osito-evolve-full-zip-jacket-NF0A8H7S?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780702061/NF0A8H7SJK3-HERO/Womens-Osito-Evolve-Full-Zip-Jacket-TNF-HERO.png",
+  "text": "Women's Osito Evolve Full Zip Jacket Women's Fleece Full Zip",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H1G-QLI",
+  "name": "Women's Osito Evolve ½ Zip Jacket",
+  "title": "Women's Osito Evolve ½ Zip Jacket",
+  "type": "Women's Fleece Pullover",
+  "gender": "women",
+  "price": 190,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece/womens-fleece-pullover-829793/womens-osito-evolve-1-2-zip-jacket-NF0A8H1G?color=QLI",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1778196195/NF0A8H1GQLI-HERO/Womens-Osito-Evolve-Zip-Jacket-TNF-HERO.png",
+  "text": "Women's Osito Evolve ½ Zip Jacket Women's Fleece Pullover",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8EV0-QLI",
+  "name": "Women's Yumiori Off Peak ½ Zip Jacket",
+  "title": "Women's Yumiori Off Peak ½ Zip Jacket",
+  "type": "Women's Fleece Pullover",
+  "gender": "women",
+  "price": 170,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece/womens-fleece-pullover-829793/womens-yumiori-off-peak-1-2-zip-jacket-NF0A8EV0?color=QLI",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1752166764/NF0A8EV0QLI-HERO/Womens-Yumiori-Off-Peak-Zip-Jacket-TNF-HERO.png",
+  "text": "Women's Yumiori Off Peak ½ Zip Jacket Women's Fleece Pullover",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8KNU-JK3",
+  "name": "Women's Minoqua Down Jacket",
+  "title": "Women's Minoqua Down Jacket",
+  "type": "Women's Insulated & Down",
+  "gender": "women",
+  "price": 280,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-insulated-and-down-299277/womens-minoqua-down-jacket-NF0A8KNU?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1795633971/NF0A8KNUJK3-HERO/Womens-Minoqua-Down-Jacket-TNF-HERO.png",
+  "text": "Women's Minoqua Down Jacket Women's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A7UQJ-4H0",
+  "name": "Women's Osito Jacket",
+  "title": "Women's Osito Jacket",
+  "type": "Women's Fleece Full Zip",
+  "gender": "women",
+  "price": 145,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece/womens-fleece-full-zip-829792/womens-osito-jacket-NF0A7UQJ?color=4H0",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723173497/NF0A7UQJ4H0-HERO/Womens-Osito-Jacket-TNF-HERO.png",
+  "text": "Women's Osito Jacket Women's Fleece Full Zip",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8DP0-JK3",
+  "name": "Women's Frost Fall Hooded Jacket",
+  "title": "Women's Frost Fall Hooded Jacket",
+  "type": "Women's Insulated & Down",
+  "gender": "women",
+  "price": 180,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-insulated-and-down-299277/womens-frost-fall-hooded-jacket-NF0A8DP0?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1750347267/NF0A8DP0JK3-HERO/Womens-Frost-Fall-Hooded-Jacket-TNF-HERO.png",
+  "text": "Women's Frost Fall Hooded Jacket Women's Insulated & Down",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H1A-JK3",
+  "name": "Women's Aconcagua Hooded Parka",
+  "title": "Women's Aconcagua Hooded Parka",
+  "type": "Women's Parkas",
+  "gender": "women",
+  "price": 340,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-parkas-327273/womens-aconcagua-hooded-parka-NF0A8H1A?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780659816/NF0A8H1AJK3-HERO/Womens-Aconcagua-Hooded-Parka-TNF-HERO.png",
+  "text": "Women's Aconcagua Hooded Parka Women's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A888Q-JK3",
+  "name": "Women's Osito Etip Gloves",
+  "title": "Women's Osito Etip Gloves",
+  "type": "Women's Gloves",
+  "gender": "women",
+  "price": 50,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-accessories/womens-gloves-213446/womens-osito-etip-gloves-NF0A888Q?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1723427286/NF0A888QJK3-HERO/Womens-Osito-Etip-Gloves-TNF-HERO.png",
+  "text": "Women's Osito Etip Gloves Women's Gloves",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8880-NNK",
+  "name": "Women's Oh Mega Fur Pom Beanie",
+  "title": "Women's Oh Mega Fur Pom Beanie",
+  "type": "Women's Beanies",
+  "gender": "women",
+  "price": 60,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-accessories/womens-beanies-213439/womens-oh-mega-fur-pom-beanie-NF0A8880?color=NNK",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785522103/NF0A8880NNK-HERO/Womens-Oh-Mega-Fur-Pom-Beanie-TNF-HERO.png",
+  "text": "Women's Oh Mega Fur Pom Beanie Women's Beanies",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8D3R-KX7",
+  "name": "Women's THERMOBALL Hooded Jacket",
+  "title": "Women's THERMOBALL Hooded Jacket",
+  "type": "Women's Puffer Jackets",
+  "gender": "women",
+  "price": 310,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-thermoball-hooded-jacket-NF0A8D3R?color=KX7",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780442786/NF0A8D3RKX7-HERO/Womens-THERMOBALL-Hooded-Jacket-TNF-HERO.png",
+  "text": "Women's THERMOBALL Hooded Jacket Women's Puffer Jackets",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8DBC-SN4",
+  "name": "Women's Shellista VI Mid Waterproof Boots",
+  "title": "Women's Shellista VI Mid Waterproof Boots",
+  "type": "Women's Winter Boots",
+  "gender": "women",
+  "price": 230,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/womens-shellista-vi-mid-waterproof-boots-NF0A8DBC?color=SN4",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115266/NF0A8DBCSN4-HERO/Womens-Shellista-VI-Mid-Waterproof-Boots-TNF-HERO.png",
+  "text": "Women's Shellista VI Mid Waterproof Boots Women's Winter Boots",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A817W-TSN",
+  "name": "Women's THERMOBALL Lace Up Luxe Waterproof Boots",
+  "title": "Women's THERMOBALL Lace Up Luxe Waterproof Boots",
+  "type": "Women's Winter Boots",
+  "gender": "women",
+  "price": 210,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/womens-thermoball-lace-up-luxe-waterproof-boots-NF0A817W?color=TSN",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115391/NF0A817WTSN-HERO/Womens-THERMOBALL-Lace-Up-Luxe-Waterproof-Boots-TNF-HERO.png",
+  "text": "Women's THERMOBALL Lace Up Luxe Waterproof Boots Women's Winter Boots",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8D3N-JK3",
+  "name": "Women's Hydrenalite City Long Down Hooded Parka",
+  "title": "Women's Hydrenalite City Long Down Hooded Parka",
+  "type": "Women's Parkas",
+  "gender": "women",
+  "price": 500,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-parkas-327273/womens-hydrenalite-city-long-down-hooded-parka-NF0A8D3N?color=JK3",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1759429032/NF0A8D3NJK3-HERO/Womens-Hydrenalite-City-Long-Down-Hooded-Parka-TNF-HERO.png",
+  "text": "Women's Hydrenalite City Long Down Hooded Parka Women's Parkas",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8DZZ-TGV",
+  "name": "Women's Suzanne Triclimate 2.0",
+  "title": "Women's Suzanne Triclimate 2.0",
+  "type": "Women's Triclimates",
+  "gender": "women",
+  "price": 600,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-triclimates-299282/womens-suzanne-triclimate-20-NF0A8DZZ?color=TGV",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1782256844/NF0A8DZZTGV-HERO/Womens-Suzanne-Triclimate-20-TNF-HERO.png",
+  "text": "Women's Suzanne Triclimate 2.0 Women's Triclimates",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A5LWD-DTA",
+  "name": "Women's THERMOBALL Lace Up Waterproof Boots",
+  "title": "Women's THERMOBALL Lace Up Waterproof Boots",
+  "type": "Women's Winter Boots",
+  "gender": "women",
+  "price": 190,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/womens-thermoball-lace-up-waterproof-boots-NF0A5LWD?color=DTA",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115131/NF0A5LWDDTA-HERO/Womens-THERMOBALL-Lace-Up-Waterproof-Boots-TNF-HERO.png",
+  "text": "Women's THERMOBALL Lace Up Waterproof Boots Women's Winter Boots",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8E87-KX7",
+  "name": "Women's Yumiori Reversible Jacket",
+  "title": "Women's Yumiori Reversible Jacket",
+  "type": "Women's Fleece Full Zip",
+  "gender": "women",
+  "price": 250,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-fleece/womens-fleece-full-zip-829792/womens-yumiori-reversible-jacket-NF0A8E87?color=KX7",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1786472900/NF0A8E87KX7-HERO/Womens-Yumiori-Reversible-Jacket-TNF-HERO.jpg",
+  "text": "Women's Yumiori Reversible Jacket Women's Fleece Full Zip",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8G5D-SP8",
+  "name": "Women's Thermoball Leather Lace Up Waterproof",
+  "title": "Women's Thermoball Leather Lace Up Waterproof",
+  "type": "Women's Winter Boots",
+  "gender": "women",
+  "price": 200,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/womens-thermoball-leather-lace-up-waterproof-NF0A8G5D?color=SP8",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115294/NF0A8G5DSP8-HERO/Womens-Thermoball-Leather-Lace-Up-Waterproof-TNF-HERO.png",
+  "text": "Women's Thermoball Leather Lace Up Waterproof Women's Winter Boots",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A5LWF-S45",
+  "name": "Women's THERMOBALL Progressive Zip II Waterproof Boots",
+  "title": "Women's THERMOBALL Progressive Zip II Waterproof Boots",
+  "type": "Women's Winter Boots",
+  "gender": "women",
+  "price": 180,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-footwear/womens-winter-boots-213481/womens-thermoball-progressive-zip-ii-waterproof-boots-NF0A5LWF?color=S45",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1776115153/NF0A5LWFS45-HERO/Womens-THERMOBALL-Progressive-Zip-II-Waterproof-Boots-TNF-HERO.png",
+  "text": "Women's THERMOBALL Progressive Zip II Waterproof Boots Women's Winter Boots",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A8H1D-QLI",
+  "name": "Women's Aconcagua Vest",
+  "title": "Women's Aconcagua Vest",
+  "type": "Women's Vests",
+  "gender": "women",
+  "price": 210,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-jackets-and-vests/womens-vests-299280/womens-aconcagua-vest-NF0A8H1D?color=QLI",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1780763736/NF0A8H1DQLI-HERO/Womens-Aconcagua-Vest-TNF-HERO.png",
+  "text": "Women's Aconcagua Vest Women's Vests",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:the north face",
+  "brand": "The North Face",
+  "id": "tnf-NF0A888R-NNK",
+  "name": "Women's Shelbe Raschel Etip Gloves",
+  "title": "Women's Shelbe Raschel Etip Gloves",
+  "type": "Women's Gloves",
+  "gender": "women",
+  "price": 65,
+  "currency": "CAD",
+  "productUrl": "https://www.thenorthface.com/en-ca/p/womens/womens-accessories/womens-gloves-213446/womens-shelbe-raschel-etip-gloves-NF0A888R?color=NNK",
+  "imageUrl": "https://assets.thenorthface.com/images/t_Thumbnail/v1785522111/NF0A888RNNK-HERO/Womens-Shelbe-Raschel-Etip-Gloves-TNF-HERO.png",
+  "text": "Women's Shelbe Raschel Etip Gloves Women's Gloves",
+  "checkedAt": "2026-12-15"
  }
 ]

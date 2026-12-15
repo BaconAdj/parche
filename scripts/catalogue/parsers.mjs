@@ -195,15 +195,42 @@ listingParsers.mango = html => {
     const url = (t.match(new RegExp(`href="(https://shop\\.mango\\.com/ca/en/p/(women|men)/[a-z0-9/-]+/${code}/${col}/00)"`)) || [])
     const img = (t.match(new RegExp(`content="(https://media\\.mango\\.com/is/image/punto/${code}-${col}-\\d+)"`)) || [])[1]
     const prices = [...new Set(t.replace(/<[^>]+>/g, '~').split('~').map(x => x.trim()).filter(x => /^\$ [\d,.]+$/.test(x)))]
-    if (!lab || !url[1] || !img || prices.length !== 1) continue
+    // On sale, the tile labels both prices ("Initial price struck through [$ 349.99 ]", "Current price [$ 199.99 ]"): only the current one counts.
+    const current = [...new Set([...t.matchAll(/Current price \[\$ ([\d,.]+)\s*\]/g)].map(x => `$ ${x[1]}`))]
+    const listed = current.length ? current : prices
+    if (!lab || !url[1] || !img || listed.length !== 1) continue
     const name = decode(lab[1]), colour = decode(lab[2])
     out.push({ source: 'seed:mango', brand: 'Mango', id: `Mango-${code}-${col}`, name: `${name} — ${colour}`, title: name, type: '', gender: url[2],
-      price: +prices[0].replace(/[^\d.]/g, ''), currency: 'CAD', productUrl: url[1], imageUrl: `${img}?wid=2048&hei=2867&fit=crop`, text: `${name} ${colour}` })
+      price: +listed[0].replace(/[^\d.]/g, ''), currency: 'CAD', productUrl: url[1], imageUrl: `${img}?wid=2048&hei=2867&fit=crop`, text: `${name} ${colour}` })
   }
   return out
 }
 
-const NIKE_SKIP =/basketball|skate|football|soccer|cleat|golf|spike|weightlift|boxing|wrestling/i
+// Patagonia CA tiles (<product-tile-simple>): style number in the link, colour name and code in the tile's alt text, and the
+// photo's filename must be exactly <style>_<colour>. Price ranges (colours at different prices) are refused.
+listingParsers.patagonia = html => {
+  const out = new Map()
+  for (const s of html.split(/<product-tile-simple /).slice(1)) {
+    const t = s.slice(0, 60000), attr = k => decode((t.match(new RegExp(`(?:^|\\s)${k}="([^"]*)"`)) || [])[1] || '')
+    const url = attr('url'), style = (url.match(/^https:\/\/www\.patagonia\.ca\/product\/[a-z0-9-]+\/([A-Z0-9]+)\.html$/) || [])[1]
+    const alt = attr('alt').match(/^(.+) - (.+?) \(([A-Z0-9]+)\)$/)
+    const img = attr('image').split('?')[0]
+    const pr = (t.match(/<product-tile-pricing [^>]*>/) || [])[0] || ''
+    const pa = k => (pr.match(new RegExp(`\\s${k}="([^"]*)"`)) || [])[1] || ''
+    if (!style || !alt || !img.startsWith('https://dis.patagonia.ca/') || !img.endsWith(`/${style}_${alt[3]}.jpg`)) continue
+    if (pa('currency') !== 'CAD' || !(+pa('sale-price') > 0) || pa('sale-price-min') || pa('sale-price-max') || !/itemprop="availability" content="InStock"/.test(t)) continue
+    const raw = alt[1].replace(/[™®]/g, ''), colour = alt[2], cat = decode(pa('primary-category')).replace(/ & Jeans$/, '')
+    if (KIDS.test(`${raw} ${cat}`) || /^(K|Baby)'?s? /.test(raw) || /\/(kids|baby|boys|girls|infant|toddler)-/.test(url)) continue
+    const gender = /^M's /.test(raw) ? 'men' : /^W's /.test(raw) ? 'women' : 'unisex'
+    const name = raw.replace(/^[MW]'s /, '')
+    out.set(`${style}-${alt[3]}`, { source: 'seed:patagonia', brand: 'Patagonia', id: `patagonia-${style}-${alt[3]}`, name: `${name} — ${colour}`, title: name, type: cat, gender,
+      price: +pa('sale-price'), currency: 'CAD', productUrl: url, imageUrl: `${img}?sw=1024&sh=1024&sfrm=png&q=90&bgcolor=f3f4ef`, text: `${name} ${cat} ${colour}` })
+  }
+  return [...out.values()]
+}
+
+// Single-sport gear and licensed team merchandise don't answer any packing-list piece.
+const NIKE_SKIP = /basketball|baseball|volleyball|hockey|racing|skate|football|soccer|cleat|golf|spike|weightlift|boxing|wrestling|\b(MLB|NFL|NBA|WNBA|NHL|college|hardwood classics)\b/i
 // One Nike record, from a row of the Nike search provider's data (or the manual TSV format).
 export function nikeRecord({ url, title, subtitle = '', color = '', price, img }) {
   if (!url || !img || !(+price > 0)) return null
@@ -228,7 +255,7 @@ export function nikeFromSearch(data) {
 }
 
 // Which listing parser and product verifier a seed record belongs to.
-export const brandMode = brand => ({ 'H&M': 'hm', UNIQLO: 'uniqlo', ZARA: 'zara', 'The North Face': 'tnf', Columbia: 'columbia', adidas: 'adidas', Nike: 'nike', 'Calvin Klein': 'calvinklein', 'Tommy Hilfiger': 'tommy', Mango: 'mango' })[brand] || 'generic'
+export const brandMode = brand => ({ 'H&M': 'hm', UNIQLO: 'uniqlo', ZARA: 'zara', 'The North Face': 'tnf', Columbia: 'columbia', adidas: 'adidas', Nike: 'nike', 'Calvin Klein': 'calvinklein', 'Tommy Hilfiger': 'tommy', Mango: 'mango', Patagonia: 'patagonia' })[brand] || 'generic'
 
 // Which offers on a product page belong to this record's exact colour.
 function variantMatcher(record) {

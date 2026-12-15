@@ -6,13 +6,13 @@
   "name": "Cotton Linen Shirt",
   "title": "Cotton Linen Shirt",
   "type": "",
-  "gender": "unisex",
+  "gender": "men",
   "price": 19.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E477181-000/00?colorDisplayCode=14",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477181/item/cagoods_14_477181_3x4.jpg?width=600",
-  "text": "Cotton Linen Shirt  https://www.uniqlo.com/ca/en/search?q=men%20linen%20shirt",
-  "checkedAt": "2026-10-23"
+  "text": "Cotton Linen Shirt MEN, S-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -21,13 +21,15 @@
   "name": "Premium Linen Shirt",
   "title": "Premium Linen Shirt",
   "type": "",
-  "gender": "unisex",
+  "gender": "men",
   "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E455957-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/455957/item/cagoods_34_455957_3x4.jpg?width=600",
-  "text": "Premium Linen Shirt  https://www.uniqlo.com/ca/en/search?q=men%20linen%20shirt",
-  "checkedAt": "2026-10-23"
+  "text": "Premium Linen Shirt MEN, XS-XXL",
+  "checkedAt": "2026-12-15",
+  "unavailableSince": "2026-12-15",
+  "lastCheckAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -37,12 +39,12 @@
   "title": "Sweat Wide Pants",
   "type": "",
   "gender": "men",
-  "price": 39.9,
+  "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E471809-000/00?colorDisplayCode=59",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/471809/item/cagoods_59_471809_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E471809-000/00?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/471809/item/cagoods_34_471809_3x4.jpg?width=600",
   "text": "Sweat Wide Pants MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -87,7 +89,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E475344-000/00?colorDisplayCode=31",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475344/item/cagoods_31_475344_3x4.jpg?width=600",
   "text": "Jersey Barrel Pants WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -142,12 +144,12 @@
   "title": "Sweat Wide Pants | Tall",
   "type": "",
   "gender": "men",
-  "price": 39.9,
+  "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E473715-000/00?colorDisplayCode=08",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/473715/item/cagoods_08_473715_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E473715-000/00?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/473715/item/cagoods_34_473715_3x4.jpg?width=600",
   "text": "Sweat Wide Pants | Tall MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -309,10 +311,10 @@
   "gender": "men",
   "price": 29.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E491268-000/00?colorDisplayCode=08",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491268/item/cagoods_08_491268_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491268-000/00?colorDisplayCode=54",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491268/item/cagoods_54_491268_3x4.jpg?width=600",
   "text": "Fleece Jogger Pants MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -337,27 +339,12 @@
   "title": "Padded Shirt Coat",
   "type": "",
   "gender": "women",
-  "price": 129.9,
+  "price": 89.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E491190-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491190/item/cagoods_09_491190_3x4.jpg?width=600",
-  "text": "Padded Shirt Coat  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E487595-000-00",
-  "name": "Ribbed Knitted Fleece V Neck T",
-  "title": "Ribbed Knitted Fleece V Neck T",
-  "type": "",
-  "gender": "women",
-  "price": 29.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487595-000/00?colorDisplayCode=30",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487595/item/goods_66_487595_3x4.jpg?width=600",
-  "text": "Ribbed Knitted Fleece V Neck T  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491190-000/00?colorDisplayCode=56",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491190/item/cagoods_56_491190_3x4.jpg?width=600",
+  "text": "Padded Shirt Coat WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -377,21 +364,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E487579-000-00",
-  "name": "Mini T-Shirt Long Sleeve",
-  "title": "Mini T-Shirt Long Sleeve",
-  "type": "",
-  "gender": "women",
-  "price": 29.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487579-000/00?colorDisplayCode=32",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487579/item/cagoods_68_487579_3x4.jpg?width=600",
-  "text": "Mini T-Shirt Long Sleeve  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E489372-000-00",
   "name": "Mini T-Shirt Long Sleeve | Raglan",
   "title": "Mini T-Shirt Long Sleeve | Raglan",
@@ -402,21 +374,6 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489372-000/00?colorDisplayCode=69",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489372/item/cagoods_69_489372_3x4.jpg?width=600",
   "text": "Mini T-Shirt Long Sleeve | Raglan  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E488230-000-00",
-  "name": "Supima Cotton T-Shirt Long Sleeve",
-  "title": "Supima Cotton T-Shirt Long Sleeve",
-  "type": "",
-  "gender": "women",
-  "price": 29.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488230-000/00?colorDisplayCode=01",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488230/item/cagoods_35_488230_3x4.jpg?width=600",
-  "text": "Supima Cotton T-Shirt Long Sleeve  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
   "checkedAt": "2026-10-23"
  },
  {
@@ -437,47 +394,17 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E465760-000-00",
-  "name": "Mini T-Shirt",
-  "title": "Mini T-Shirt",
-  "type": "",
-  "gender": "women",
-  "price": 19.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E465760-000/00?colorDisplayCode=18",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/465760/item/cagoods_69_465760_3x4.jpg?width=600",
-  "text": "Mini T-Shirt  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E465751-000-00",
-  "name": "Soft Ribbed T-Shirt",
-  "title": "Soft Ribbed T-Shirt",
-  "type": "",
-  "gender": "women",
-  "price": 29.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E465751-000/00?colorDisplayCode=00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/465751/item/cagoods_67_465751_3x4.jpg?width=600",
-  "text": "Soft Ribbed T-Shirt  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E488559-000-00",
   "name": "Flannel Boxy Shirt Long Sleeve",
   "title": "Flannel Boxy Shirt Long Sleeve",
   "type": "",
   "gender": "women",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488559-000/00?colorDisplayCode=30",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488559/item/cagoods_30_488559_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488559-000/00?colorDisplayCode=56",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488559/item/cagoods_56_488559_3x4.jpg?width=600",
   "text": "Flannel Boxy Shirt Long Sleeve WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -487,12 +414,12 @@
   "title": "Flannel Boxy Shirt Long Sleeve",
   "type": "",
   "gender": "women",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489406-000/00?colorDisplayCode=30",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489406/item/cagoods_30_489406_3x4.jpg?width=600",
   "text": "Flannel Boxy Shirt Long Sleeve WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -502,12 +429,12 @@
   "title": "Flannel Boxy Shirt Long Sleeve",
   "type": "",
   "gender": "women",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489407-000/00?colorDisplayCode=32",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489407/item/cagoods_32_489407_3x4.jpg?width=600",
   "text": "Flannel Boxy Shirt Long Sleeve WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -516,13 +443,15 @@
   "name": "Oxford Boxy Long Sleeve Shirt",
   "title": "Oxford Boxy Long Sleeve Shirt",
   "type": "",
-  "gender": "unisex",
-  "price": 49.9,
+  "gender": "women",
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491380-000/00?colorDisplayCode=65",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491380/item/cagoods_65_491380_3x4.jpg?width=600",
-  "text": "Oxford Boxy Long Sleeve Shirt  https://www.uniqlo.com/ca/en/search?q=women%20shirt",
-  "checkedAt": "2026-10-23"
+  "text": "Oxford Boxy Long Sleeve Shirt WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15",
+  "unavailableSince": "2026-12-15",
+  "lastCheckAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -532,12 +461,12 @@
   "title": "Flannel Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486600-000/00?colorDisplayCode=24",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486600/item/cagoods_24_486600_3x4.jpg?width=600",
   "text": "Flannel Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -552,7 +481,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488739-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488739/item/cagoods_09_488739_3x4.jpg?width=600",
   "text": "Jersey Easy Work Pants MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -567,7 +496,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E484875-000/00?colorDisplayCode=32",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484875/item/cagoods_32_484875_3x4.jpg?width=600",
   "text": "Barrel Pants MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -582,7 +511,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491216-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491216/item/cagoods_34_491216_3x4.jpg?width=600",
   "text": "Barrel Pants | Tall MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -622,12 +551,12 @@
   "title": "Warm Pile Lined Sweat Pants",
   "type": "",
   "gender": "men",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491093-000/00?colorDisplayCode=04",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491093/item/cagoods_69_491093_3x4.jpg?width=600",
-  "text": "Warm Pile Lined Sweat Pants  https://www.uniqlo.com/ca/en/search?q=men%20pants",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491093/item/cagoods_04_491093_3x4.jpg?width=600",
+  "text": "Warm Pile Lined Sweat Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -640,9 +569,9 @@
   "price": 69.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487261-000/00?colorDisplayCode=58",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487261/item/cagoods_36_487261_3x4.jpg?width=600",
-  "text": "Warm Lined Pants  https://www.uniqlo.com/ca/en/search?q=men%20pants",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487261/item/cagoods_58_487261_3x4.jpg?width=600",
+  "text": "Warm Lined Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -669,10 +598,10 @@
   "gender": "men",
   "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E485744-000/00?colorDisplayCode=31",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485744/item/cagoods_68_485744_3x4.jpg?width=600",
-  "text": "Extra Stretch Active Jogger Pants  https://www.uniqlo.com/ca/en/search?q=men%20pants",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485744-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485744/item/cagoods_08_485744_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Jogger Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -757,12 +686,12 @@
   "title": "Flannel Boxy Long Sleeve Shirt",
   "type": "",
   "gender": "women",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E489508-000/00?colorDisplayCode=16",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489508/item/cagoods_16_489508_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489508-000/00?colorDisplayCode=64",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489508/item/cagoods_64_489508_3x4.jpg?width=600",
   "text": "Flannel Boxy Long Sleeve Shirt WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -902,36 +831,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E450535-000-00",
-  "name": "Merino Crew Neck Sweater",
-  "title": "Merino Crew Neck Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 59.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E450535-000/00?colorDisplayCode=57",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450535/item/cagoods_69_450535_3x4.jpg?width=600",
-  "text": "Merino Crew Neck Sweater  https://www.uniqlo.com/ca/en/search?q=merino%20sweater",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E450536-000-00",
-  "name": "Extra Fine Merino V-Neck Sweater",
-  "title": "Extra Fine Merino V-Neck Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 59.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E450536-000/00?colorDisplayCode=69",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450536/item/cagoods_55_450536_3x4.jpg?width=600",
-  "text": "Extra Fine Merino V-Neck Sweater  https://www.uniqlo.com/ca/en/search?q=merino%20sweater",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E486082-000-00",
   "name": "3D Knit Mock Neck Sweater",
   "title": "3D Knit Mock Neck Sweater",
@@ -977,21 +876,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E450543-000-00",
-  "name": "Cashmere Crew Neck Sweater",
-  "title": "Cashmere Crew Neck Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 129.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E450543-000/00?colorDisplayCode=69",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450543/item/cagoods_76_450543_3x4.jpg?width=600",
-  "text": "Cashmere Crew Neck Sweater  https://www.uniqlo.com/ca/en/search?q=cashmere",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E465736-000-00",
   "name": "Cashmere V Neck Sweater",
   "title": "Cashmere V Neck Sweater",
@@ -1022,62 +906,17 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E450544-000-00",
-  "name": "Cashmere Turtleneck Sweater",
-  "title": "Cashmere Turtleneck Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 149.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E450544-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450544/item/cagoods_69_450544_3x4.jpg?width=600",
-  "text": "Cashmere Turtleneck Sweater  https://www.uniqlo.com/ca/en/search?q=cashmere",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E485329-000-00",
-  "name": "Cashmere Crew Neck Cardigan",
-  "title": "Cashmere Crew Neck Cardigan",
-  "type": "",
-  "gender": "women",
-  "price": 149.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E485329-000/00?colorDisplayCode=39",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485329/item/cagoods_32_485329_3x4.jpg?width=600",
-  "text": "Cashmere Crew Neck Cardigan  https://www.uniqlo.com/ca/en/search?q=cashmere",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E474146-000-00",
-  "name": "Cashmere Half-Zip Sweater",
-  "title": "Cashmere Half-Zip Sweater",
-  "type": "",
-  "gender": "men",
-  "price": 149.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E474146-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/474146/item/cagoods_69_474146_3x4.jpg?width=600",
-  "text": "Cashmere Half-Zip Sweater  https://www.uniqlo.com/ca/en/search?q=cashmere",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E469765-000-00",
   "name": "HEATTECH Cashmere Blend T-Shirt | Extra Warm",
   "title": "HEATTECH Cashmere Blend T-Shirt | Extra Warm",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 34.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E469765-000/00?colorDisplayCode=78",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/469765/item/cagoods_78_469765_3x4.jpg?width=600",
   "text": "HEATTECH Cashmere Blend T-Shirt | Extra Warm WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1087,12 +926,12 @@
   "title": "HEATTECH Extra Warm Cashmere Blend T-Shirt",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 34.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E481441-000/00?colorDisplayCode=07",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481441/item/cagoods_07_481441_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Cashmere Blend T-Shirt MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1112,32 +951,17 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E487855-000-00",
-  "name": "Fluffy Cashmere Relaxed Cardigan",
-  "title": "Fluffy Cashmere Relaxed Cardigan",
-  "type": "",
-  "gender": "men",
-  "price": 179.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487855-000/00?colorDisplayCode=32",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487855/item/cagoods_78_487855_3x4.jpg?width=600",
-  "text": "Fluffy Cashmere Relaxed Cardigan  https://www.uniqlo.com/ca/en/search?q=cashmere",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E488302-000-00",
   "name": "Pile Lined Fleece Relaxed Cardigan",
   "title": "Pile Lined Fleece Relaxed Cardigan",
   "type": "",
   "gender": "women",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488302-000/00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488302/item/cagoods_02_488302_3x4.jpg?width=600",
-  "text": "Pile Lined Fleece Relaxed Cardigan  https://www.uniqlo.com/ca/en/search?q=heattech%20beanie%20scarf",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488302-000/00?colorDisplayCode=38",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488302/item/cagoods_38_488302_3x4.jpg?width=600",
+  "text": "Pile Lined Fleece Relaxed Cardigan WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1207,12 +1031,12 @@
   "title": "HEATTECH Ultra Warm Leggings",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E480966-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/480966/item/cagoods_09_480966_3x4.jpg?width=600",
   "text": "HEATTECH Ultra Warm Leggings WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1224,40 +1048,10 @@
   "gender": "women",
   "price": 69.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487603-000/00?colorDisplayCode=69",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487603/item/cagoods_69_487603_3x4.jpg?width=600",
-  "text": "Windproof Fleece Reversible Full-Zip Hoodie  https://www.uniqlo.com/ca/en/search?q=blocktech",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E486116-000-00",
-  "name": "Windproof Fleece Full-Zip Hoodie",
-  "title": "Windproof Fleece Full-Zip Hoodie",
-  "type": "",
-  "gender": "men",
-  "price": 79.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486116-000/00?colorDisplayCode=57",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486116/item/cagoods_69_486116_3x4.jpg?width=600",
-  "text": "Windproof Fleece Full-Zip Hoodie  https://www.uniqlo.com/ca/en/search?q=blocktech",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E486167-000-00",
-  "name": "Windproof Stand Blouson",
-  "title": "Windproof Stand Blouson",
-  "type": "",
-  "gender": "men",
-  "price": 79.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486167-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486167/item/cagoods_68_486167_3x4.jpg?width=600",
-  "text": "Windproof Stand Blouson  https://www.uniqlo.com/ca/en/search?q=blocktech",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487603-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487603/item/cagoods_09_487603_3x4.jpg?width=600",
+  "text": "Windproof Fleece Reversible Full-Zip Hoodie WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1271,8 +1065,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487832-000/00?colorDisplayCode=18",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487832/item/cagoods_18_487832_3x4.jpg?width=600",
-  "text": "Windproof Stand Blouson  https://www.uniqlo.com/ca/en/search?q=blocktech",
-  "checkedAt": "2026-10-23"
+  "text": "Windproof Stand Blouson WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1282,27 +1076,12 @@
   "title": "Windproof Fleece Jacket",
   "type": "",
   "gender": "men",
-  "price": 89.9,
+  "price": 59.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488774-000/00?colorDisplayCode=26",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488774/item/cagoods_56_488774_3x4.jpg?width=600",
-  "text": "Windproof Fleece Jacket  https://www.uniqlo.com/ca/en/search?q=blocktech",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E488668-000-00",
-  "name": "Extra Stretch Dry Shorts Boyshorts Briefs",
-  "title": "Extra Stretch Dry Shorts Boyshorts Briefs",
-  "type": "",
-  "gender": "women",
-  "price": 7.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488668-000/00?colorDisplayCode=11",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488668/item/goods_31_488668_3x4.jpg?width=600",
-  "text": "Extra Stretch Dry Shorts Boyshorts Briefs  https://www.uniqlo.com/ca/en/search?q=dry-ex",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488774-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488774/item/cagoods_09_488774_3x4.jpg?width=600",
+  "text": "Windproof Fleece Jacket MEN, S-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1412,47 +1191,17 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E475376-000-00",
-  "name": "Dry V-Neck T-Shirt",
-  "title": "Dry V-Neck T-Shirt",
-  "type": "",
-  "gender": "men",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E475376-000/00?colorDisplayCode=00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475376/item/cagoods_69_475376_3x4.jpg?width=600",
-  "text": "Dry V-Neck T-Shirt  https://www.uniqlo.com/ca/en/search?q=dry-ex",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E482305-000-00",
-  "name": "DRY-EX Polo Shirt",
-  "title": "DRY-EX Polo Shirt",
-  "type": "",
-  "gender": "men",
-  "price": 39.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E482305-000/00?colorDisplayCode=03",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482305/item/cagoods_68_482305_3x4.jpg?width=600",
-  "text": "DRY-EX Polo Shirt  https://www.uniqlo.com/ca/en/search?q=dry-ex",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E478579-000-00",
   "name": "Seamless Down Long Coat",
   "title": "Seamless Down Long Coat",
   "type": "",
   "gender": "women",
-  "price": 249.9,
+  "price": 219.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478579-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478579/item/cagoods_09_478579_3x4.jpg?width=600",
   "text": "Seamless Down Long Coat WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1462,12 +1211,12 @@
   "title": "Seamless Down Coat",
   "type": "",
   "gender": "men",
-  "price": 249.9,
+  "price": 219.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478280-000/00?colorDisplayCode=07",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478280/item/cagoods_07_478280_3x4.jpg?width=600",
   "text": "Seamless Down Coat MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1481,8 +1230,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487423-000/00?colorDisplayCode=39",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487423/item/cagoods_39_487423_3x4.jpg?width=600",
-  "text": "Double Face Relaxed Long Coat  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Double Face Relaxed Long Coat WOMEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1496,8 +1245,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489431-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489431/item/cagoods_34_489431_3x4.jpg?width=600",
-  "text": "Double Face Relaxed Long Coat | Pattern  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Double Face Relaxed Long Coat | Pattern WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1526,8 +1275,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487328-000/00?colorDisplayCode=07",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487328/item/cagoods_07_487328_3x4.jpg?width=600",
-  "text": "Balmacaan Coat  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Balmacaan Coat MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1552,12 +1301,12 @@
   "title": "Jersey Tailored Jacket",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489108-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489108/item/cagoods_09_489108_3x4.jpg?width=600",
-  "text": "Jersey Tailored Jacket MEN, M-L",
-  "checkedAt": "2026-12-01"
+  "text": "Jersey Tailored Jacket MEN, L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1567,12 +1316,12 @@
   "title": "Faux Shearling Short Coat",
   "type": "",
   "gender": "women",
-  "price": 109.9,
+  "price": 79.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487830-000/00?colorDisplayCode=37",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487830/item/cagoods_37_487830_3x4.jpg?width=600",
-  "text": "Faux Shearling Short Coat  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487830-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487830/item/cagoods_32_487830_3x4.jpg?width=600",
+  "text": "Faux Shearling Short Coat WOMEN, L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1582,12 +1331,12 @@
   "title": "Coated Blouson",
   "type": "",
   "gender": "women",
-  "price": 99.9,
+  "price": 69.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487883-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487883/item/cagoods_08_487883_3x4.jpg?width=600",
-  "text": "Coated Blouson  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Coated Blouson WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1601,8 +1350,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487420-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487420/item/cagoods_09_487420_3x4.jpg?width=600",
-  "text": "Trench Coat  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Trench Coat WOMEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1612,12 +1361,12 @@
   "title": "Hooded Long Coat",
   "type": "",
   "gender": "women",
-  "price": 99.9,
+  "price": 69.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488459-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488459/item/cagoods_08_488459_3x4.jpg?width=600",
-  "text": "Hooded Long Coat  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
+  "text": "Hooded Long Coat WOMEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1647,36 +1396,6 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488773-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488773/item/cagoods_09_488773_3x4.jpg?width=600",
   "text": "Fishtail Parka  https://www.uniqlo.com/ca/en/search?q=coat",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E481610-000-00",
-  "name": "Round Mini Shoulder Bag",
-  "title": "Round Mini Shoulder Bag",
-  "type": "",
-  "gender": "women",
-  "price": 24.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E481610-000/00?colorDisplayCode=75",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_58_481610_3x4.jpg?width=600",
-  "text": "Round Mini Shoulder Bag  https://www.uniqlo.com/ca/en/search?q=bag",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E486771-000-00",
-  "name": "2 Way One Handle Bag",
-  "title": "2 Way One Handle Bag",
-  "type": "",
-  "gender": "women",
-  "price": 29.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486771-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/item/goods_59_486771_3x4.jpg?width=600",
-  "text": "2 Way One Handle Bag  https://www.uniqlo.com/ca/en/search?q=bag",
   "checkedAt": "2026-10-23"
  },
  {
@@ -1719,10 +1438,10 @@
   "gender": "women",
   "price": 39.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488141-000/00?colorDisplayCode=06",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488141/item/goods_06_488141_3x4.jpg?width=600",
-  "text": "Coated Cotton Shoulder Bag  https://www.uniqlo.com/ca/en/search?q=bag",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488141-000/00?colorDisplayCode=39",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488141/item/goods_39_488141_3x4.jpg?width=600",
+  "text": "Coated Cotton Shoulder Bag WOMEN, One size",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1822,12 +1541,12 @@
   "title": "Baggy Jeans",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482868-000/00?colorDisplayCode=08",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482868/item/cagoods_67_482868_3x4.jpg?width=600",
-  "text": "Baggy Jeans  https://www.uniqlo.com/ca/en/search?q=bag",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482868/item/cagoods_08_482868_3x4.jpg?width=600",
+  "text": "Baggy Jeans MEN, 29 inch-38 inch",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1842,7 +1561,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479224-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479224/item/goods_09_479224_3x4.jpg?width=600",
   "text": "Storage Bag PUFFTECH WOMEN, M-L",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1856,8 +1575,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482964-000/00?colorDisplayCode=63",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482964/item/cagoods_63_482964_3x4.jpg?width=600",
-  "text": "Linen Blend Shorts | Striped 6.5\"  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "text": "Linen Blend Shorts | Striped 6.5\" MEN, S-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1899,10 +1618,10 @@
   "gender": "women",
   "price": 29.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E484256-000/00?colorDisplayCode=34",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484256/item/cagoods_34_484256_3x4.jpg?width=600",
-  "text": "Premium Linen Skipper Boxy Shirt | Short Sleeve  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E484256-000/00?colorDisplayCode=60",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484256/item/cagoods_60_484256_3x4.jpg?width=600",
+  "text": "Premium Linen Skipper Boxy Shirt | Short Sleeve WOMEN, XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1916,8 +1635,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E475649-000/00?colorDisplayCode=00",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475649/item/cagoods_00_475649_3x4.jpg?width=600",
-  "text": "Premium Linen Skipper Collar Shirt  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "text": "Premium Linen Skipper Collar Shirt WOMEN, XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1929,10 +1648,10 @@
   "gender": "women",
   "price": 29.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E483872-000/00?colorDisplayCode=62",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483872/item/cagoods_62_483872_3x4.jpg?width=600",
-  "text": "Premium Linen Skipper Collar 3/4 Sleeve Shirt | Striped  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E483872-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483872/item/cagoods_31_483872_3x4.jpg?width=600",
+  "text": "Premium Linen Skipper Collar 3/4 Sleeve Shirt | Striped WOMEN, XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1947,7 +1666,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E473696-000/00?colorDisplayCode=38",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/473696/item/cagoods_38_473696_3x4.jpg?width=600",
   "text": "Linen Cotton Shorts WOMEN, XXS",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1975,9 +1694,9 @@
   "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482920-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482920/item/cagoods_69_482920_3x4.jpg?width=600",
-  "text": "Linen Blend Relaxed Pants  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482920/item/cagoods_09_482920_3x4.jpg?width=600",
+  "text": "Linen Blend Relaxed Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -1990,9 +1709,9 @@
   "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482923-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482923/item/cagoods_69_482923_3x4.jpg?width=600",
-  "text": "Linen Blend Relaxed Pants | Tall  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482923/item/cagoods_09_482923_3x4.jpg?width=600",
+  "text": "Linen Blend Relaxed Pants | Tall MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2006,8 +1725,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E475647-000/00?colorDisplayCode=42",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475647/item/cagoods_42_475647_3x4.jpg?width=600",
-  "text": "Premium Linen Shirt  https://www.uniqlo.com/ca/en/search?q=linen",
-  "checkedAt": "2026-10-23"
+  "text": "Premium Linen Shirt WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2077,12 +1796,12 @@
   "title": "PUFFTECH Parka",
   "type": "",
   "gender": "women",
-  "price": 99.9,
+  "price": 69.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E469871-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/469871/item/cagoods_09_469871_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E469871-000/00?colorDisplayCode=38",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/469871/item/cagoods_38_469871_3x4.jpg?width=600",
   "text": "PUFFTECH Parka WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2122,12 +1841,12 @@
   "title": "Brushed Jersey Barrel Leg Pants",
   "type": "",
   "gender": "women",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489191-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489191/item/cagoods_08_489191_3x4.jpg?width=600",
   "text": "Brushed Jersey Barrel Leg Pants WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2167,12 +1886,12 @@
   "title": "Pile Lined Fleece Combination Jacket",
   "type": "",
   "gender": "women",
-  "price": 69.9,
+  "price": 59.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487594-000/00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487594/item/cagoods_09_487594_3x4.jpg?width=600",
-  "text": "Pile Lined Fleece Combination Jacket  https://www.uniqlo.com/ca/en/search?q=umbrella",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487594-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487594/item/cagoods_69_487594_3x4.jpg?width=600",
+  "text": "Pile Lined Fleece Combination Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2199,10 +1918,10 @@
   "gender": "women",
   "price": 59.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E479000-000/00?colorDisplayCode=67",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479000/item/cagoods_67_479000_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E479000-000/00?colorDisplayCode=12",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479000/item/cagoods_12_479000_3x4.jpg?width=600",
   "text": "Barrel Jeans WOMEN, 22 inch-34 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2223,16 +1942,16 @@
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
   "id": "UNIQLO-E471601-000-00",
-  "name": "HEATTECH Cashmere Blend T-Shirt | Extra Warm | Turtleneck",
-  "title": "HEATTECH Cashmere Blend T-Shirt | Extra Warm | Turtleneck",
+  "name": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck",
+  "title": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck",
   "type": "",
   "gender": "women",
   "price": 34.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E471601-000/00?colorDisplayCode=78",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/471601/item/cagoods_55_471601_3x4.jpg?width=600",
-  "text": "HEATTECH Cashmere Blend T-Shirt | Extra Warm | Turtleneck  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E471601-000/00?colorDisplayCode=38",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/471601/item/cagoods_38_471601_3x4.jpg?width=600",
+  "text": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2242,12 +1961,12 @@
   "title": "HEATTECH Extra Warm Cashmere Blend T-Shirt | Scoop Neck",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 34.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E480342-000/00?colorDisplayCode=10",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/480342/item/cagoods_10_480342_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E480342-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/480342/item/cagoods_31_480342_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Cashmere Blend T-Shirt | Scoop Neck WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2257,12 +1976,12 @@
   "title": "HEATTECH Extra Warm Cashmere Leggings",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 34.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487201-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487201/item/goods_09_487201_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Cashmere Leggings WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2274,10 +1993,10 @@
   "gender": "men",
   "price": 34.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E481442-000/00?colorDisplayCode=56",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481442/item/cagoods_79_481442_3x4.jpg?width=600",
-  "text": "HEATTECH Extra Warm Cashmere Blend Turtleneck  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E481442-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481442/item/cagoods_69_481442_3x4.jpg?width=600",
+  "text": "HEATTECH Extra Warm Cashmere Blend Turtleneck MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2287,12 +2006,12 @@
   "title": "HEATTECH Ultra Warm T-Shirt",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479525-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479525/item/cagoods_09_479525_3x4.jpg?width=600",
   "text": "HEATTECH Ultra Warm T-Shirt MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2302,12 +2021,12 @@
   "title": "HEATTECH Ultra Warm Tights",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479538-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/item/goods_09_479538_3x4.jpg?width=600",
   "text": "HEATTECH Ultra Warm Tights MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2317,12 +2036,12 @@
   "title": "HEATTECH Ultra Warm Crew Neck T-Shirt",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478965-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478965/item/cagoods_09_478965_3x4.jpg?width=600",
   "text": "HEATTECH Ultra Warm Crew Neck T-Shirt WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2337,7 +2056,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487609-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487609/item/cagoods_09_487609_3x4.jpg?width=600",
   "text": "HEATTECH Active Leggings WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2347,12 +2066,12 @@
   "title": "HEATTECH Extra Warm Pile Lined Tights",
   "type": "",
   "gender": "women",
-  "price": 19.9,
+  "price": 24.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487128-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487128/item/cagoods_08_487128_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Pile Lined Tights WOMEN, M-L",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2365,9 +2084,9 @@
   "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486206-000/00?colorDisplayCode=38",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486206/item/goods_38_486206_3x4.jpg?width=600",
-  "text": "HEATTECH Lined Gloves Faux Suede  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486206/item/goods_38_486206_3x4.jpg?width=600",
+  "text": "HEATTECH Lined Gloves Faux Suede MEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2379,10 +2098,10 @@
   "gender": "men",
   "price": 19.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486210-000/00?colorDisplayCode=38",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_75_486210_3x4.jpg?width=600",
-  "text": "HEATTECH Knitted Gloves  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486210-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_01_486210_3x4.jpg?width=600",
+  "text": "HEATTECH Knitted Gloves MEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2396,8 +2115,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486205-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486205/item/goods_09_486205_3x4.jpg?width=600",
-  "text": "HEATTECH Lined Gloves Padded  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "text": "HEATTECH Lined Gloves Padded MEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2411,8 +2130,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486207-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486207/item/goods_09_486207_3x4.jpg?width=600",
-  "text": "HEATTECH Lined Gloves  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
+  "text": "HEATTECH Lined Gloves MEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2422,57 +2141,12 @@
   "title": "HEATTECH Lined Gloves",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 19.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488048-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488048/item/goods_09_488048_3x4.jpg?width=600",
-  "text": "HEATTECH Lined Gloves  https://www.uniqlo.com/ca/en/search?q=heattech",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E480727-000-00",
-  "name": "HEATTECH Slouchy Socks",
-  "title": "HEATTECH Slouchy Socks",
-  "type": "",
-  "gender": "women",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E480727-000/00?colorDisplayCode=01",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/480727/item/goods_32_480727_3x4.jpg?width=600",
-  "text": "HEATTECH Slouchy Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E480726-000-00",
-  "name": "HEATTECH Socks | Ribbed",
-  "title": "HEATTECH Socks | Ribbed",
-  "type": "",
-  "gender": "women",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E480726-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/480726/item/goods_24_480726_3x4.jpg?width=600",
-  "text": "HEATTECH Socks | Ribbed  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E469700-000-00",
-  "name": "HEATTECH Socks",
-  "title": "HEATTECH Socks",
-  "type": "",
-  "gender": "women",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E469700-000/00?colorDisplayCode=08",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/469700/item/goods_19_469700_3x4.jpg?width=600",
-  "text": "HEATTECH Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
+  "text": "HEATTECH Lined Gloves MEN, M-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2485,9 +2159,9 @@
   "price": 9.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E462236-000/00?colorDisplayCode=01",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462236/item/goods_68_462236_3x4.jpg?width=600",
-  "text": "HEATTECH Pile Lined Half Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462236/item/goods_01_462236_3x4.jpg?width=600",
+  "text": "HEATTECH Pile Lined Half Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2500,9 +2174,9 @@
   "price": 9.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E464329-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/464329/item/goods_69_464329_3x4.jpg?width=600",
-  "text": "HEATTECH Wide Ribbed Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/464329/item/goods_09_464329_3x4.jpg?width=600",
+  "text": "HEATTECH Wide Ribbed Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2515,24 +2189,9 @@
   "price": 9.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E462237-000/00?colorDisplayCode=01",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_68_462237_3x4.jpg?width=600",
-  "text": "HEATTECH Pile Lined Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E482605-000-00",
-  "name": "Colourful 50 Socks",
-  "title": "Colourful 50 Socks",
-  "type": "",
-  "gender": "men",
-  "price": 4.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E482605-000/00?colorDisplayCode=03",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_95_482605_3x4.jpg?width=600",
-  "text": "Colourful 50 Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_01_462237_3x4.jpg?width=600",
+  "text": "HEATTECH Pile Lined Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2552,36 +2211,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E471947-000-00",
-  "name": "Patterned Socks",
-  "title": "Patterned Socks",
-  "type": "",
-  "gender": "men",
-  "price": 5.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E471947-000/00?colorDisplayCode=16",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/471947/item/goods_69_471947_3x4.jpg?width=600",
-  "text": "Patterned Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E452029-000-00",
-  "name": "Patterned Socks",
-  "title": "Patterned Socks",
-  "type": "",
-  "gender": "men",
-  "price": 5.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E452029-000/00?colorDisplayCode=05",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_91_452029_3x4.jpg?width=600",
-  "text": "Patterned Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E467322-000-00",
   "name": "Regular Socks 3 Pairs | Crew Frill",
   "title": "Regular Socks 3 Pairs | Crew Frill",
@@ -2592,81 +2221,6 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E467322-000/00?colorDisplayCode=12",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467322/item/goods_12_467322_3x4.jpg?width=600",
   "text": "Regular Socks 3 Pairs | Crew Frill  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E473953-000-00",
-  "name": "Regular Socks 3 Pairs",
-  "title": "Regular Socks 3 Pairs",
-  "type": "",
-  "gender": "women",
-  "price": 14.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E473953-000/00?colorDisplayCode=14",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/473953/item/goods_40_473953_3x4.jpg?width=600",
-  "text": "Regular Socks 3 Pairs  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E460431-000-00",
-  "name": "Ribbed Socks (3 Pairs)",
-  "title": "Ribbed Socks (3 Pairs)",
-  "type": "",
-  "gender": "women",
-  "price": 14.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E460431-000/00?colorDisplayCode=01",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/460431/item/goods_55_460431_3x4.jpg?width=600",
-  "text": "Ribbed Socks (3 Pairs)  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E467421-000-00",
-  "name": "Regular Socks 3 Pairs | Crew Ribbed Pile",
-  "title": "Regular Socks 3 Pairs | Crew Ribbed Pile",
-  "type": "",
-  "gender": "women",
-  "price": 14.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E467421-000/00?colorDisplayCode=00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467421/item/goods_60_467421_3x4.jpg?width=600",
-  "text": "Regular Socks 3 Pairs | Crew Ribbed Pile  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E477074-000-00",
-  "name": "Slouch Socks (3 Pairs)",
-  "title": "Slouch Socks (3 Pairs)",
-  "type": "",
-  "gender": "women",
-  "price": 14.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E477074-000/00?colorDisplayCode=33",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/477074/item/goods_30_477074_3x4.jpg?width=600",
-  "text": "Slouch Socks (3 Pairs)  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E464384-000-00",
-  "name": "Short Socks 3P",
-  "title": "Short Socks 3P",
-  "type": "",
-  "gender": "women",
-  "price": 14.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E464384-000/00?colorDisplayCode=08",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/464384/item/goods_12_464384_3x4.jpg?width=600",
-  "text": "Short Socks 3P  https://www.uniqlo.com/ca/en/search?q=socks",
   "checkedAt": "2026-10-23"
  },
  {
@@ -2732,21 +2286,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E480721-000-00",
-  "name": "HEATTECH Socks | Cable",
-  "title": "HEATTECH Socks | Cable",
-  "type": "",
-  "gender": "women",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E480721-000/00?colorDisplayCode=00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/480721/item/goods_38_480721_3x4.jpg?width=600",
-  "text": "HEATTECH Socks | Cable  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E480716-000-00",
   "name": "HEATTECH Ribbed Cuff Roll Socks",
   "title": "HEATTECH Ribbed Cuff Roll Socks",
@@ -2757,21 +2296,6 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E480716-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/480716/item/goods_09_480716_3x4.jpg?width=600",
   "text": "HEATTECH Ribbed Cuff Roll Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E460490-000-00",
-  "name": "HEATTECH Crew Mellow Socks",
-  "title": "HEATTECH Crew Mellow Socks",
-  "type": "",
-  "gender": "women",
-  "price": 9.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E460490-000/00?colorDisplayCode=31",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/460490/item/goods_09_460490_3x4.jpg?width=600",
-  "text": "HEATTECH Crew Mellow Socks  https://www.uniqlo.com/ca/en/search?q=socks",
   "checkedAt": "2026-10-23"
  },
  {
@@ -2886,13 +2410,13 @@
   "name": "HEATTECH Socks | Striped",
   "title": "HEATTECH Socks | Striped",
   "type": "",
-  "gender": "women",
+  "gender": "men",
   "price": 9.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486948-000/00?colorDisplayCode=30",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486948/item/goods_68_486948_3x4.jpg?width=600",
-  "text": "HEATTECH Socks | Striped  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486948/item/goods_30_486948_3x4.jpg?width=600",
+  "text": "HEATTECH Socks | Striped MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2901,58 +2425,13 @@
   "name": "HEATTECH Socks",
   "title": "HEATTECH Socks",
   "type": "",
-  "gender": "women",
+  "gender": "men",
   "price": 9.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486955-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486955/item/goods_09_486955_3x4.jpg?width=600",
-  "text": "HEATTECH Socks  https://www.uniqlo.com/ca/en/search?q=socks",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E482661-000-00",
-  "name": "Wireless Bra | 3D Hold",
-  "title": "Wireless Bra | 3D Hold",
-  "type": "",
-  "gender": "women",
-  "price": 34.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E482661-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482661/item/cagoods_37_482661_3x4.jpg?width=600",
-  "text": "Wireless Bra | 3D Hold  https://www.uniqlo.com/ca/en/search?q=wireless%20bra",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E482662-000-00",
-  "name": "Relax Wireless Bra",
-  "title": "Relax Wireless Bra",
-  "type": "",
-  "gender": "women",
-  "price": 34.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E482662-000/00?colorDisplayCode=31",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482662/item/cagoods_21_482662_3x4.jpg?width=600",
-  "text": "Relax Wireless Bra  https://www.uniqlo.com/ca/en/search?q=wireless%20bra",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
-  "id": "UNIQLO-E487016-000-00",
-  "name": "Active Wireless Bra",
-  "title": "Active Wireless Bra",
-  "type": "",
-  "gender": "women",
-  "price": 34.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487016-000/00?colorDisplayCode=68",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487016/item/cagoods_19_487016_3x4.jpg?width=600",
-  "text": "Active Wireless Bra  https://www.uniqlo.com/ca/en/search?q=wireless%20bra",
-  "checkedAt": "2026-10-23"
+  "text": "HEATTECH Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -2987,21 +2466,6 @@
  {
   "source": "seed:uniqlo",
   "brand": "UNIQLO",
-  "id": "UNIQLO-E488147-000-00",
-  "name": "Cotton Wireless Bra",
-  "title": "Cotton Wireless Bra",
-  "type": "",
-  "gender": "women",
-  "price": 19.9,
-  "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488147-000/00?colorDisplayCode=00",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488147/item/cagoods_69_488147_3x4.jpg?width=600",
-  "text": "Cotton Wireless Bra  https://www.uniqlo.com/ca/en/search?q=wireless%20bra",
-  "checkedAt": "2026-10-23"
- },
- {
-  "source": "seed:uniqlo",
-  "brand": "UNIQLO",
   "id": "UNIQLO-E489778-000-00",
   "name": "Relax Wireless Bra",
   "title": "Relax Wireless Bra",
@@ -3027,7 +2491,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486928-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486928/item/goods_08_486928_3x4.jpg?width=600",
   "text": "HEATTECH Tights MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3042,7 +2506,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E485815-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485815/item/goods_09_485815_3x4.jpg?width=600",
   "text": "HEATTECH Leggings WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3057,7 +2521,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E490472-000/00?colorDisplayCode=39",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490472/item/cagoods_39_490472_3x4.jpg?width=600",
   "text": "HEATTECH Active Leggings | Tall WOMEN, XS-XL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3067,12 +2531,12 @@
   "title": "HEATTECH Extra Warm Cashmere Tights",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 34.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487175-000/00?colorDisplayCode=07",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487175/item/goods_07_487175_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Cashmere Tights MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3086,8 +2550,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479435-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479435/item/goods_08_479435_3x4.jpg?width=600",
-  "text": "HEATTECH Tights MEN, XL",
-  "checkedAt": "2026-12-01"
+  "text": "HEATTECH Tights MEN, S",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3142,12 +2606,12 @@
   "title": "Cashmere Scarf",
   "type": "",
   "gender": "women",
-  "price": 59.9,
+  "price": 79.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486760-000/00?colorDisplayCode=01",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486760/item/goods_01_486760_3x4.jpg?width=600",
   "text": "Cashmere Scarf WOMEN, One size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3157,12 +2621,12 @@
   "title": "Souffle Yarn Triangle Scarf",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 24.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489162-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489162/item/cagoods_34_489162_3x4.jpg?width=600",
   "text": "Souffle Yarn Triangle Scarf WOMEN, One size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3177,7 +2641,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486202-000/00?colorDisplayCode=31",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_31_486202_3x4.jpg?width=600",
   "text": "HEATTECH Scarf MEN, One size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3192,7 +2656,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486203-000/00?colorDisplayCode=16",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_16_486203_3x4.jpg?width=600",
   "text": "HEATTECH Scarf | Patterned MEN, One size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3232,12 +2696,12 @@
   "title": "Double Face Tailored Jacket | Checked",
   "type": "",
   "gender": "women",
-  "price": 99.9,
+  "price": 79.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488788-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488788/item/cagoods_34_488788_3x4.jpg?width=600",
   "text": "Double Face Tailored Jacket | Checked WOMEN, XS-M",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3282,7 +2746,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491699-000/00?colorDisplayCode=02",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491699/item/goods_02_491699_3x4.jpg?width=600",
   "text": "HEATTECH Crew Neck T-Shirt Long Sleeve WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3312,7 +2776,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E485812-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485812/item/cagoods_08_485812_3x4.jpg?width=600",
   "text": "HEATTECH Crew Neck T-Shirt Long Sleeve WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3327,7 +2791,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486841-000/00?colorDisplayCode=00",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486841/item/goods_00_486841_3x4.jpg?width=600",
   "text": "HEATTECH Crew Neck T-Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3342,7 +2806,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E493605-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493605/item/cagoods_09_493605_3x4.jpg?width=600",
   "text": "HEATTECH Crew Neck T-Shirt | Short Sleeve MEN, S-XL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3862,12 +3326,12 @@
   "title": "Brushed Jersey Wide Pants",
   "type": "",
   "gender": "women",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479284-000/00?colorDisplayCode=31",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479284/item/cagoods_31_479284_3x4.jpg?width=600",
   "text": "Brushed Jersey Wide Pants WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3882,7 +3346,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E477345-000/00?colorDisplayCode=01",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477345/item/cagoods_01_477345_3x4.jpg?width=600",
   "text": "Jersey Barrel Leg Pants | Tall WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3892,12 +3356,12 @@
   "title": "Pleated Barrel Leg Pants",
   "type": "",
   "gender": "women",
-  "price": 39.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491087-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491087/item/cagoods_09_491087_3x4.jpg?width=600",
-  "text": "Pleated Barrel Leg Pants WOMEN, 24 inch-26 inch",
-  "checkedAt": "2026-12-01"
+  "text": "Pleated Barrel Leg Pants WOMEN, 24 inch-32 inch",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3907,12 +3371,12 @@
   "title": "Brushed Jersey Wide Pants | Tall",
   "type": "",
   "gender": "women",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479285-000/00?colorDisplayCode=31",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479285/item/cagoods_31_479285_3x4.jpg?width=600",
   "text": "Brushed Jersey Wide Pants | Tall WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3922,12 +3386,12 @@
   "title": "Corduroy Barrel Leg Pants",
   "type": "",
   "gender": "women",
-  "price": 39.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488202-000/00?colorDisplayCode=30",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488202/item/cagoods_30_488202_3x4.jpg?width=600",
   "text": "Corduroy Barrel Leg Pants WOMEN, XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3941,8 +3405,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488397-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488397/item/cagoods_08_488397_3x4.jpg?width=600",
-  "text": "EZY Barrel Jeans MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "text": "EZY Barrel Jeans MEN, XS-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3957,7 +3421,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E462197-000/00?colorDisplayCode=38",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/462197/item/cagoods_38_462197_3x4.jpg?width=600",
   "text": "Pleated Wide Pants MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3972,7 +3436,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486471-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486471/item/cagoods_34_486471_3x4.jpg?width=600",
   "text": "Corduroy Easy Ankle Pants MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3982,12 +3446,12 @@
   "title": "Pleated Relaxed Wide Pants",
   "type": "",
   "gender": "men",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487220-000/00?colorDisplayCode=38",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487220/item/cagoods_38_487220_3x4.jpg?width=600",
   "text": "Pleated Relaxed Wide Pants MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -3999,10 +3463,10 @@
   "gender": "women",
   "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487851-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487851/item/cagoods_09_487851_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487851-000/00?colorDisplayCode=10",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487851/item/cagoods_10_487851_3x4.jpg?width=600",
   "text": "Corduroy Volume Pants WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4017,7 +3481,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486468-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486468/item/cagoods_08_486468_3x4.jpg?width=600",
   "text": "Stretch Easy Ankle Pants | Denim MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4027,12 +3491,12 @@
   "title": "Barrel Jeans",
   "type": "",
   "gender": "men",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488743-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488743/item/cagoods_09_488743_3x4.jpg?width=600",
   "text": "Barrel Jeans MEN, 28 inch-38 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4046,8 +3510,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491891-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491891/item/cagoods_08_491891_3x4.jpg?width=600",
-  "text": "Stretch Easy Ankle Pants MEN, S-XL",
-  "checkedAt": "2026-12-01"
+  "text": "Stretch Easy Ankle Pants MEN, S",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4062,7 +3526,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487209-000/00?colorDisplayCode=32",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487209/item/cagoods_32_487209_3x4.jpg?width=600",
   "text": "Slim Chino Pants MEN, 28 inch-38 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4077,7 +3541,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491890-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491890/item/cagoods_09_491890_3x4.jpg?width=600",
   "text": "Stretch Easy Ankle Pants MEN, S-XL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4092,7 +3556,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488687-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488687/item/cagoods_08_488687_3x4.jpg?width=600",
   "text": "EZY Barrel Jeans | Tall MEN, XS-XL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4102,12 +3566,12 @@
   "title": "Barrel Jeans",
   "type": "",
   "gender": "men",
-  "price": 59.9,
+  "price": 49.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489565-000/00?colorDisplayCode=66",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489565/item/cagoods_66_489565_3x4.jpg?width=600",
   "text": "Barrel Jeans MEN, 28 inch-38 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4117,12 +3581,12 @@
   "title": "Smart Pants",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491784-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491784/item/cagoods_09_491784_3x4.jpg?width=600",
   "text": "Smart Pants MEN, 28 inch-38 inch",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4137,7 +3601,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482880-000/00?colorDisplayCode=57",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482880/item/cagoods_57_482880_3x4.jpg?width=600",
   "text": "Regular Chino Pants MEN, 29 inch-35 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4152,7 +3616,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488853-000/00?colorDisplayCode=10",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488853/item/cagoods_10_488853_3x4.jpg?width=600",
   "text": "Corduroy Volume Pants | Tall WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4166,8 +3630,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E455486-000/00?colorDisplayCode=08",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/455486/item/cagoods_08_455486_3x4.jpg?width=600",
-  "text": "AIRsense Pants MEN, 29 inch-35 inch",
-  "checkedAt": "2026-12-01"
+  "text": "AIRsense Pants MEN, 28 inch-36 inch",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4182,7 +3646,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491787-000/00?colorDisplayCode=04",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491787/item/cagoods_04_491787_3x4.jpg?width=600",
   "text": "Two-Way Stretch Smart Pants MEN, 28 inch-38 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4194,10 +3658,10 @@
   "gender": "women",
   "price": 59.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E484807-000/00?colorDisplayCode=67",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484807/item/cagoods_67_484807_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E484807-000/00?colorDisplayCode=12",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484807/item/cagoods_12_484807_3x4.jpg?width=600",
   "text": "Barrel Jeans | Tall WOMEN, 22 inch-34 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4207,12 +3671,12 @@
   "title": "Barrel Jeans Corduroy",
   "type": "",
   "gender": "men",
-  "price": 39.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487207-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487207/item/cagoods_34_487207_3x4.jpg?width=600",
   "text": "Barrel Jeans Corduroy MEN, 29 inch-33 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4252,12 +3716,12 @@
   "title": "Smart Pants | Tall",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487218-000/00?colorDisplayCode=06",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487218/item/cagoods_06_487218_3x4.jpg?width=600",
-  "text": "Smart Pants | Tall MEN, 28 inch-36 inch",
-  "checkedAt": "2026-11-15"
+  "text": "Smart Pants | Tall MEN, 29 inch-36 inch",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4287,7 +3751,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E462429-000/00?colorDisplayCode=38",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/462429/item/cagoods_38_462429_3x4.jpg?width=600",
   "text": "Pleated Wide Pants | Tall MEN, XS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4302,7 +3766,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E493521-000/00?colorDisplayCode=61",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493521/item/cagoods_61_493521_3x4.jpg?width=600",
   "text": "HEATTECH Extra Warm Ribbed High Neck WOMEN, XS-XL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4312,12 +3776,12 @@
   "title": "Reversible Down Short Jacket",
   "type": "",
   "gender": "women",
-  "price": 159.9,
+  "price": 129.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487424-000/00?colorDisplayCode=18",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487424/item/cagoods_18_487424_3x4.jpg?width=600",
   "text": "Reversible Down Short Jacket WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4344,10 +3808,10 @@
   "gender": "women",
   "price": 279.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E487412-000/00?colorDisplayCode=07",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487412/item/cagoods_07_487412_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487412-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487412/item/cagoods_09_487412_3x4.jpg?width=600",
   "text": "Ultra Warm Down Long Coat WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4357,12 +3821,12 @@
   "title": "Seamless Down Long Coat | Patterned",
   "type": "",
   "gender": "women",
-  "price": 249.9,
+  "price": 219.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489430-000/00?colorDisplayCode=39",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489430/item/cagoods_39_489430_3x4.jpg?width=600",
   "text": "Seamless Down Long Coat | Patterned WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4377,7 +3841,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489410-000/00?colorDisplayCode=57",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489410/item/cagoods_57_489410_3x4.jpg?width=600",
   "text": "Seamless Down Short Coat WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4391,8 +3855,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487425-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487425/item/cagoods_09_487425_3x4.jpg?width=600",
-  "text": "Non-Quilted Down Short Coat WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "text": "Non-Quilted Down Short Coat WOMEN, XXS-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4407,7 +3871,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478577-000/00?colorDisplayCode=36",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478577/item/cagoods_36_478577_3x4.jpg?width=600",
   "text": "Seamless Down Parka WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4422,7 +3886,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489429-000/00?colorDisplayCode=57",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489429/item/cagoods_57_489429_3x4.jpg?width=600",
   "text": "Seamless Down Parka | Check WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4432,12 +3896,12 @@
   "title": "PUFFTECH Jacket",
   "type": "",
   "gender": "women",
-  "price": 69.9,
+  "price": 59.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487408-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487408/item/cagoods_09_487408_3x4.jpg?width=600",
   "text": "PUFFTECH Jacket WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4557,7 +4021,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E469863-000/00?colorDisplayCode=11",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/469863/item/cagoods_11_469863_3x4.jpg?width=600",
   "text": "PUFFTECH Compact Vest WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4602,7 +4066,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487323-000/00?colorDisplayCode=33",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487323/item/cagoods_33_487323_3x4.jpg?width=600",
   "text": "Ultra Warm Down Coat MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4777,12 +4241,12 @@
   "title": "Broadcloth Shirt",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E485653-000/00?colorDisplayCode=01",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485653/item/cagoods_01_485653_3x4.jpg?width=600",
   "text": "Broadcloth Shirt MEN, M-XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4822,12 +4286,12 @@
   "title": "Flannel Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 29.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488794-000/00?colorDisplayCode=38",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488794/item/cagoods_38_488794_3x4.jpg?width=600",
-  "text": "Flannel Shirt Long Sleeve MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488794-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488794/item/cagoods_69_488794_3x4.jpg?width=600",
+  "text": "Flannel Shirt Long Sleeve MEN, S-M",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4837,12 +4301,12 @@
   "title": "Flannel Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486615-000/00?colorDisplayCode=57",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486615/item/cagoods_57_486615_3x4.jpg?width=600",
-  "text": "Flannel Shirt Long Sleeve MEN, S-L",
-  "checkedAt": "2026-11-15"
+  "text": "Flannel Shirt Long Sleeve MEN, S-M",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4857,7 +4321,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488560-000/00?colorDisplayCode=39",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488560/item/cagoods_39_488560_3x4.jpg?width=600",
   "text": "Cotton Volume Sleeve Shirt WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4872,7 +4336,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489509-000/00?colorDisplayCode=62",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489509/item/cagoods_62_489509_3x4.jpg?width=600",
   "text": "Cotton Volume Sleeve Shirt | Striped WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4887,7 +4351,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E489427-000/00?colorDisplayCode=12",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489427/item/cagoods_12_489427_3x4.jpg?width=600",
   "text": "Cotton Volume Sleeve Shirt | Striped WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4897,12 +4361,12 @@
   "title": "Flannel Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488795-000/00?colorDisplayCode=18",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488795/item/cagoods_18_488795_3x4.jpg?width=600",
-  "text": "Flannel Shirt Long Sleeve MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Flannel Shirt Long Sleeve MEN, S-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -4912,12 +4376,12 @@
   "title": "Flannel Checked Shirt",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E481224-000/00?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481224/item/cagoods_34_481224_3x4.jpg?width=600",
   "text": "Flannel Checked Shirt MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5122,12 +4586,12 @@
   "title": "Flannel Checked Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486602-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486602/item/cagoods_09_486602_3x4.jpg?width=600",
   "text": "Flannel Checked Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5137,12 +4601,12 @@
   "title": "Flannel Shirt Long Sleeve | Check",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486595-000/00?colorDisplayCode=46",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486595/item/cagoods_46_486595_3x4.jpg?width=600",
   "text": "Flannel Shirt Long Sleeve | Check MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5152,12 +4616,12 @@
   "title": "Flannel Checked Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486604-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486604/item/cagoods_09_486604_3x4.jpg?width=600",
-  "text": "Flannel Checked Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "text": "Flannel Checked Shirt Long Sleeve MEN, S-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5167,12 +4631,12 @@
   "title": "Flannel Checked Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486597-000/00?colorDisplayCode=19",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486597/item/cagoods_19_486597_3x4.jpg?width=600",
   "text": "Flannel Checked Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5182,12 +4646,12 @@
   "title": "Flannel Shirt",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E470182-000/00?colorDisplayCode=01",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/470182/item/cagoods_01_470182_3x4.jpg?width=600",
   "text": "Flannel Shirt MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5197,12 +4661,12 @@
   "title": "Flannel Shirt Long Sleeve | Check",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486594-000/00?colorDisplayCode=30",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486594/item/cagoods_30_486594_3x4.jpg?width=600",
   "text": "Flannel Shirt Long Sleeve | Check MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5212,12 +4676,12 @@
   "title": "Flannel Checked Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486596-000/00?colorDisplayCode=26",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486596/item/cagoods_26_486596_3x4.jpg?width=600",
   "text": "Flannel Checked Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5227,12 +4691,12 @@
   "title": "Flannel Checked Shirt Long Sleeve",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486598-000/00?colorDisplayCode=58",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486598/item/cagoods_58_486598_3x4.jpg?width=600",
   "text": "Flannel Checked Shirt Long Sleeve MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -5962,12 +5426,12 @@
   "title": "Broadcloth Shirt Long Sleeve | Striped",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486591-000/00?colorDisplayCode=63",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486591/item/cagoods_63_486591_3x4.jpg?width=600",
   "text": "Broadcloth Shirt Long Sleeve | Striped MEN, M-XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6097,12 +5561,12 @@
   "title": "Broadcloth Shirt Long Sleeve | Striped",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E486590-000/00?colorDisplayCode=03",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486590/item/cagoods_03_486590_3x4.jpg?width=600",
-  "text": "Broadcloth Shirt Long Sleeve | Striped MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Broadcloth Shirt Long Sleeve | Striped MEN, M-XL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6504,10 +5968,10 @@
   "gender": "men",
   "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486120-000/00?colorDisplayCode=04",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486120/item/cagoods_04_486120_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486120-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486120/item/cagoods_31_486120_3x4.jpg?width=600",
   "text": "Sweat Pants | 2026 MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6656,8 +6120,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E481583-000/00?colorDisplayCode=64",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481583/item/cagoods_64_481583_3x4.jpg?width=600",
-  "text": "Stretch Easy Shorts | Denim 8\" MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Stretch Easy Shorts | Denim 8\" MEN, S",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6669,10 +6133,10 @@
   "gender": "men",
   "price": 34.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E481582-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481582/item/cagoods_09_481582_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E481582-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481582/item/cagoods_31_481582_3x4.jpg?width=600",
   "text": "Stretch Easy Shorts | 8\" MEN, XS-XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6717,7 +6181,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E487257-000/00?colorDisplayCode=38",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487257/item/cagoods_38_487257_3x4.jpg?width=600",
   "text": "Brushed Jersey Wide Pants MEN, S-XL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6732,7 +6196,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E484209-000/00?colorDisplayCode=63",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484209/item/cagoods_63_484209_3x4.jpg?width=600",
   "text": "Jorts | 13\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6746,8 +6210,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E479134-000/00?colorDisplayCode=36",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479134/item/cagoods_36_479134_3x4.jpg?width=600",
-  "text": "Stretch Easy Ankle Pants MEN, XS-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Stretch Easy Ankle Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6761,8 +6225,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E458325-000/00?colorDisplayCode=64",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/458325/item/cagoods_64_458325_3x4.jpg?width=600",
-  "text": "Stretch Easy Shorts | Seersucker | 8\" MEN, XS-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Stretch Easy Shorts | Seersucker | 8\" MEN, XS",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6772,12 +6236,12 @@
   "title": "Sweat Wide Shorts | 9\"",
   "type": "",
   "gender": "men",
-  "price": 29.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482758-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482758/item/cagoods_09_482758_3x4.jpg?width=600",
   "text": "Sweat Wide Shorts | 9\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6787,12 +6251,12 @@
   "title": "Wide Cargo Pants",
   "type": "",
   "gender": "men",
-  "price": 39.9,
+  "price": 29.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482883-000/00?colorDisplayCode=58",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482883/item/cagoods_58_482883_3x4.jpg?width=600",
-  "text": "Wide Cargo Pants MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "text": "Wide Cargo Pants MEN, XS-L",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6897,7 +6361,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E477753-000/00?colorDisplayCode=02",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477753/item/cagoods_02_477753_3x4.jpg?width=600",
   "text": "Extra Stretch Active Shorts | 5\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6909,10 +6373,10 @@
   "gender": "men",
   "price": 49.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E486121-000/00?colorDisplayCode=04",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486121/item/cagoods_04_486121_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486121-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/486121/item/cagoods_31_486121_3x4.jpg?width=600",
   "text": "Sweat Pants | 2026 | Tall MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6922,12 +6386,12 @@
   "title": "Utility Volume Pants | Tall",
   "type": "",
   "gender": "women",
-  "price": 39.9,
+  "price": 29.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E488854-000/00?colorDisplayCode=31",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488854/item/cagoods_31_488854_3x4.jpg?width=600",
-  "text": "Utility Volume Pants | Tall WOMEN, XXS-XL",
-  "checkedAt": "2026-11-15"
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488854-000/00?colorDisplayCode=57",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488854/item/cagoods_57_488854_3x4.jpg?width=600",
+  "text": "Utility Volume Pants | Tall WOMEN, XXS-XS",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6971,8 +6435,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E483306-000/00?colorDisplayCode=00",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483306/item/cagoods_00_483306_3x4.jpg?width=600",
-  "text": "Linen Cotton Tapered Pants | Striped WOMEN, XXS-XL",
-  "checkedAt": "2026-11-15"
+  "text": "Linen Cotton Tapered Pants | Striped WOMEN, XXS",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -6986,8 +6450,8 @@
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482945-000/00?colorDisplayCode=01",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482945/item/cagoods_01_482945_3x4.jpg?width=600",
-  "text": "Chino Shorts | 7\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "text": "Chino Shorts | 7\" MEN, XXL",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7002,7 +6466,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E477753-000/01?colorDisplayCode=02",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477753/item/cagoods_02_477753_3x4.jpg?width=600",
   "text": "Extra Stretch Active Shorts | 5\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7032,7 +6496,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E477753-000/02?colorDisplayCode=34",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477753/item/cagoods_34_477753_3x4.jpg?width=600",
   "text": "Extra Stretch Active Shorts | 5\" MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7057,12 +6521,12 @@
   "title": "Extra Stretch Active Leggings",
   "type": "",
   "gender": "women",
-  "price": 29.9,
+  "price": 19.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E483546-000/00?colorDisplayCode=68",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483546/item/cagoods_68_483546_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E483546-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483546/item/cagoods_08_483546_3x4.jpg?width=600",
   "text": "Extra Stretch Active Leggings WOMEN, XXS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7104,10 +6568,10 @@
   "gender": "men",
   "price": 59.9,
   "currency": "CAD",
-  "productUrl": "https://www.uniqlo.com/ca/en/products/E490585-000/00?colorDisplayCode=09",
-  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490585/item/goods_09_490585_3x4.jpg?width=600",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490585-000/00?colorDisplayCode=57",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490585/item/cagoods_57_490585_3x4.jpg?width=600",
   "text": "Wide Cargo Pants MEN, XS-XXL",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7197,7 +6661,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E491533-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491533/item/cagoods_09_491533_3x4.jpg?width=600",
   "text": "Jersey Barrel Leg Pants | Short WOMEN, XXS-XXL",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7227,7 +6691,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E494838-000/00?colorDisplayCode=69",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/494838/item/cagoods_69_494838_3x4.jpg?width=600",
   "text": "Slim Chino Pants MEN, 28 inch-38 inch",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7282,12 +6746,12 @@
   "title": "Wool Cashmere Stole",
   "type": "",
   "gender": "men",
-  "price": 49.9,
+  "price": 39.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E488441-000/00?colorDisplayCode=69",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/item/goods_69_488441_3x4.jpg?width=600",
   "text": "Wool Cashmere Stole MEN, One size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:uniqlo",
@@ -7303,5 +6767,1940 @@
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/492490/item/cagoods_65_492490_3x4.jpg?width=600",
   "text": "Waffle Crew Neck T-Shirt MEN, XS-XXL",
   "checkedAt": "2026-12-01"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E490450-000-00",
+  "name": "Single Breasted Coat",
+  "title": "Single Breasted Coat",
+  "type": "",
+  "gender": "men",
+  "price": 129.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490450-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490450/item/cagoods_32_490450_3x4.jpg?width=600",
+  "text": "Single Breasted Coat MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E475344-000-01",
+  "name": "Jersey Barrel Pants",
+  "title": "Jersey Barrel Pants",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E475344-000/01?colorDisplayCode=58",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475344/item/cagoods_58_475344_3x4.jpg?width=600",
+  "text": "Jersey Barrel Pants WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E477345-000-01",
+  "name": "Jersey Barrel Leg Pants | Tall",
+  "title": "Jersey Barrel Leg Pants | Tall",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E477345-000/01?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477345/item/cagoods_32_477345_3x4.jpg?width=600",
+  "text": "Jersey Barrel Leg Pants | Tall WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E479000-000-01",
+  "name": "Barrel Jeans",
+  "title": "Barrel Jeans",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E479000-000/01?colorDisplayCode=04",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479000/item/cagoods_04_479000_3x4.jpg?width=600",
+  "text": "Barrel Jeans WOMEN, 22 inch-34 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E484807-000-01",
+  "name": "Barrel Jeans | Tall",
+  "title": "Barrel Jeans | Tall",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E484807-000/01?colorDisplayCode=04",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484807/item/cagoods_04_484807_3x4.jpg?width=600",
+  "text": "Barrel Jeans | Tall WOMEN, 22 inch-32 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E494384-000-00",
+  "name": "Extra Stretch Active Leggings",
+  "title": "Extra Stretch Active Leggings",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E494384-000/00?colorDisplayCode=17",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/494384/item/goods_17_494384_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Leggings WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491444-000-00",
+  "name": "Extra Stretch Active Flare Leggings",
+  "title": "Extra Stretch Active Flare Leggings",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491444-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491444/item/cagoods_09_491444_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Flare Leggings WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E484859-000-00",
+  "name": "Extra Stretch Active Flare Leggings | Short",
+  "title": "Extra Stretch Active Flare Leggings | Short",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E484859-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484859/item/cagoods_09_484859_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Flare Leggings | Short WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491474-000-00",
+  "name": "Extra Stretch Active Leggings",
+  "title": "Extra Stretch Active Leggings",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491474-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491474/item/cagoods_09_491474_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Leggings WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491507-000-00",
+  "name": "Barrel Jeans",
+  "title": "Barrel Jeans",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491507-000/00?colorDisplayCode=06",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491507/item/goods_06_491507_3x4.jpg?width=600",
+  "text": "Barrel Jeans WOMEN, 22 inch-34 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E481442-000-01",
+  "name": "HEATTECH Extra Warm Cashmere Blend Turtleneck",
+  "title": "HEATTECH Extra Warm Cashmere Blend Turtleneck",
+  "type": "",
+  "gender": "men",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E481442-000/01?colorDisplayCode=56",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481442/item/cagoods_56_481442_3x4.jpg?width=600",
+  "text": "HEATTECH Extra Warm Cashmere Blend Turtleneck MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488109-000-00",
+  "name": "HEATTECH Socks | Fair Isle",
+  "title": "HEATTECH Socks | Fair Isle",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488109-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488109/item/goods_30_488109_3x4.jpg?width=600",
+  "text": "HEATTECH Socks | Fair Isle MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E462244-000-00",
+  "name": "HEATTECH Soft Pile Heather Socks",
+  "title": "HEATTECH Soft Pile Heather Socks",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E462244-000/00?colorDisplayCode=04",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462244/item/goods_04_462244_3x4.jpg?width=600",
+  "text": "HEATTECH Soft Pile Heather Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486940-000-00",
+  "name": "HEATTECH Socks | Pile Line",
+  "title": "HEATTECH Socks | Pile Line",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486940-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486940/item/goods_01_486940_3x4.jpg?width=600",
+  "text": "HEATTECH Socks | Pile Line MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486941-000-00",
+  "name": "HEATTECH Half Socks | Striped",
+  "title": "HEATTECH Half Socks | Striped",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486941-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486941/item/goods_69_486941_3x4.jpg?width=600",
+  "text": "HEATTECH Half Socks | Striped MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486942-000-00",
+  "name": "HEATTECH Half Socks | Bi-Colored",
+  "title": "HEATTECH Half Socks | Bi-Colored",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486942-000/00?colorDisplayCode=16",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486942/item/goods_16_486942_3x4.jpg?width=600",
+  "text": "HEATTECH Half Socks | Bi-Colored MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488149-000-00",
+  "name": "HEATTECH Socks | Checked",
+  "title": "HEATTECH Socks | Checked",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488149-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488149/item/goods_09_488149_3x4.jpg?width=600",
+  "text": "HEATTECH Socks | Checked MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488148-000-00",
+  "name": "HEATTECH Socks | Cable",
+  "title": "HEATTECH Socks | Cable",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488148-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488148/item/goods_31_488148_3x4.jpg?width=600",
+  "text": "HEATTECH Socks | Cable MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489455-000-00",
+  "name": "HEATTECH Half Socks | Bi-Colored",
+  "title": "HEATTECH Half Socks | Bi-Colored",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489455-000/00?colorDisplayCode=17",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489455/item/goods_17_489455_3x4.jpg?width=600",
+  "text": "HEATTECH Half Socks | Bi-Colored MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486957-000-00",
+  "name": "HEATTECH Half Socks",
+  "title": "HEATTECH Half Socks",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486957-000/00?colorDisplayCode=03",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486957/item/goods_03_486957_3x4.jpg?width=600",
+  "text": "HEATTECH Half Socks MEN, 27-29cm (9-11inch)",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485809-000-00",
+  "name": "HEATTECH Scoop Neck T-Shirt",
+  "title": "HEATTECH Scoop Neck T-Shirt",
+  "type": "",
+  "gender": "women",
+  "price": 14.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485809-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485809/item/goods_08_485809_3x4.jpg?width=600",
+  "text": "HEATTECH Scoop Neck T-Shirt WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E469741-000-00",
+  "name": "HEATTECH Scoop Neck T-Shirt",
+  "title": "HEATTECH Scoop Neck T-Shirt",
+  "type": "",
+  "gender": "women",
+  "price": 14.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E469741-000/00?colorDisplayCode=00",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/469741/item/goods_00_469741_3x4.jpg?width=600",
+  "text": "HEATTECH Scoop Neck T-Shirt WOMEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E469765-000-01",
+  "name": "HEATTECH Cashmere Blend T-Shirt | Extra Warm",
+  "title": "HEATTECH Cashmere Blend T-Shirt | Extra Warm",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E469765-000/01?colorDisplayCode=15",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/469765/item/cagoods_15_469765_3x4.jpg?width=600",
+  "text": "HEATTECH Cashmere Blend T-Shirt | Extra Warm WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E480342-000-01",
+  "name": "HEATTECH Extra Warm Cashmere Blend T-Shirt | Scoop Neck",
+  "title": "HEATTECH Extra Warm Cashmere Blend T-Shirt | Scoop Neck",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E480342-000/01?colorDisplayCode=07",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/480342/item/cagoods_07_480342_3x4.jpg?width=600",
+  "text": "HEATTECH Extra Warm Cashmere Blend T-Shirt | Scoop Neck WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E471601-000-01",
+  "name": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck",
+  "title": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E471601-000/01?colorDisplayCode=11",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/471601/item/cagoods_11_471601_3x4.jpg?width=600",
+  "text": "HEATTECH Extra Warm Cashmere Blend T | Turtleneck WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E480868-000-00",
+  "name": "HEATTECH Ultra Warm High Neck T-Shirt",
+  "title": "HEATTECH Ultra Warm High Neck T-Shirt",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E480868-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/480868/item/cagoods_09_480868_3x4.jpg?width=600",
+  "text": "HEATTECH Ultra Warm High Neck T-Shirt WOMEN, XXS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486191-000-00",
+  "name": "HEATTECH Ribbed Beanie",
+  "title": "HEATTECH Ribbed Beanie",
+  "type": "",
+  "gender": "men",
+  "price": 19.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486191-000/00?colorDisplayCode=48",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486191/item/goods_48_486191_3x4.jpg?width=600",
+  "text": "HEATTECH Ribbed Beanie MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486214-000-00",
+  "name": "HEATTECH Beanie",
+  "title": "HEATTECH Beanie",
+  "type": "",
+  "gender": "men",
+  "price": 9.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486214-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486214/item/goods_09_486214_3x4.jpg?width=600",
+  "text": "HEATTECH Beanie MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486755-000-00",
+  "name": "Cashmere Knitted Beanie",
+  "title": "Cashmere Knitted Beanie",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486755-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_01_486755_3x4.jpg?width=600",
+  "text": "Cashmere Knitted Beanie WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486756-000-00",
+  "name": "HEATTECH Cable Knit Beanie",
+  "title": "HEATTECH Cable Knit Beanie",
+  "type": "",
+  "gender": "women",
+  "price": 12.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486756-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486756/item/goods_01_486756_3x4.jpg?width=600",
+  "text": "HEATTECH Cable Knit Beanie WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486755-000-01",
+  "name": "Cashmere Knitted Beanie",
+  "title": "Cashmere Knitted Beanie",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486755-000/01?colorDisplayCode=42",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_42_486755_3x4.jpg?width=600",
+  "text": "Cashmere Knitted Beanie WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488440-000-00",
+  "name": "Wool Cashmere Beanie",
+  "title": "Wool Cashmere Beanie",
+  "type": "",
+  "gender": "men",
+  "price": 19.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488440-000/00?colorDisplayCode=05",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488440/item/goods_05_488440_3x4.jpg?width=600",
+  "text": "Wool Cashmere Beanie MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486196-000-00",
+  "name": "UV Protection Knitted Bucket Hat",
+  "title": "UV Protection Knitted Bucket Hat",
+  "type": "",
+  "gender": "men",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486196-000/00?colorDisplayCode=64",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486196/item/goods_64_486196_3x4.jpg?width=600",
+  "text": "UV Protection Knitted Bucket Hat MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486194-000-00",
+  "name": "UV Protection Cap",
+  "title": "UV Protection Cap",
+  "type": "",
+  "gender": "men",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486194-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486194/item/goods_32_486194_3x4.jpg?width=600",
+  "text": "UV Protection Cap MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491142-000-00",
+  "name": "Jason Polan UV Protection Cap",
+  "title": "Jason Polan UV Protection Cap",
+  "type": "",
+  "gender": "men",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491142-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491142/item/goods_01_491142_3x4.jpg?width=600",
+  "text": "Jason Polan UV Protection Cap MEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486763-000-00",
+  "name": "Souffle Yarn Knitted Arm Warmer",
+  "title": "Souffle Yarn Knitted Arm Warmer",
+  "type": "",
+  "gender": "women",
+  "price": 14.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486763-000/00?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486763/item/goods_34_486763_3x4.jpg?width=600",
+  "text": "Souffle Yarn Knitted Arm Warmer WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486764-000-00",
+  "name": "Cashmere Knitted Gloves",
+  "title": "Cashmere Knitted Gloves",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486764-000/00?colorDisplayCode=03",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486764/item/goods_03_486764_3x4.jpg?width=600",
+  "text": "Cashmere Knitted Gloves WOMEN, M",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486764-000-01",
+  "name": "Cashmere Knitted Gloves",
+  "title": "Cashmere Knitted Gloves",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486764-000/01?colorDisplayCode=11",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486764/item/goods_11_486764_3x4.jpg?width=600",
+  "text": "Cashmere Knitted Gloves WOMEN, M",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486757-000-00",
+  "name": "Souffle Yarn Chunky Stole",
+  "title": "Souffle Yarn Chunky Stole",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486757-000/00?colorDisplayCode=15",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486757/item/goods_15_486757_3x4.jpg?width=600",
+  "text": "Souffle Yarn Chunky Stole WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489405-000-00",
+  "name": "Souffle Yarn Knitted Stole",
+  "title": "Souffle Yarn Knitted Stole",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489405-000/00?colorDisplayCode=19",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_19_489405_3x4.jpg?width=600",
+  "text": "Souffle Yarn Knitted Stole WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486758-000-00",
+  "name": "Souffle Yarn Chunky Stole | Printed",
+  "title": "Souffle Yarn Chunky Stole | Printed",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486758-000/00?colorDisplayCode=17",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486758/item/goods_17_486758_3x4.jpg?width=600",
+  "text": "Souffle Yarn Chunky Stole | Printed WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E486760-000-01",
+  "name": "Cashmere Scarf",
+  "title": "Cashmere Scarf",
+  "type": "",
+  "gender": "women",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E486760-000/01?colorDisplayCode=62",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486760/item/goods_62_486760_3x4.jpg?width=600",
+  "text": "Cashmere Scarf WOMEN, One size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E481137-000-00",
+  "name": "Seamless Down Short Coat",
+  "title": "Seamless Down Short Coat",
+  "type": "",
+  "gender": "women",
+  "price": 229.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E481137-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/481137/item/cagoods_09_481137_3x4.jpg?width=600",
+  "text": "Seamless Down Short Coat WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493534-000-00",
+  "name": "Soft Melton Half Coat",
+  "title": "Soft Melton Half Coat",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493534-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493534/item/cagoods_09_493534_3x4.jpg?width=600",
+  "text": "Soft Melton Half Coat WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487396-000-00",
+  "name": "Utility Cotton Blend Parka",
+  "title": "Utility Cotton Blend Parka",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487396-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487396/item/cagoods_31_487396_3x4.jpg?width=600",
+  "text": "Utility Cotton Blend Parka WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485671-000-00",
+  "name": "Pocketable UV Protection Parka",
+  "title": "Pocketable UV Protection Parka",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485671-000/00?colorDisplayCode=03",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485671/item/cagoods_03_485671_3x4.jpg?width=600",
+  "text": "Pocketable UV Protection Parka WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485671-000-01",
+  "name": "Pocketable UV Protection Parka",
+  "title": "Pocketable UV Protection Parka",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485671-000/01?colorDisplayCode=54",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485671/item/cagoods_54_485671_3x4.jpg?width=600",
+  "text": "Pocketable UV Protection Parka WOMEN, XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485672-000-00",
+  "name": "Pocketable UV Protection Parka | Checkered",
+  "title": "Pocketable UV Protection Parka | Checkered",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485672-000/00?colorDisplayCode=38",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485672/item/cagoods_38_485672_3x4.jpg?width=600",
+  "text": "Pocketable UV Protection Parka | Checkered WOMEN, XXS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491662-000-00",
+  "name": "Faux Leather Blouson",
+  "title": "Faux Leather Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491662-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491662/item/cagoods_09_491662_3x4.jpg?width=600",
+  "text": "Faux Leather Blouson WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487517-000-00",
+  "name": "Fleece Lined Stand Blouson",
+  "title": "Fleece Lined Stand Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 89.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487517-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487517/item/cagoods_31_487517_3x4.jpg?width=600",
+  "text": "Fleece Lined Stand Blouson WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489121-000-00",
+  "name": "Fleece Jacket",
+  "title": "Fleece Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489121-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489121/item/cagoods_69_489121_3x4.jpg?width=600",
+  "text": "Fleece Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E492482-000-00",
+  "name": "Pile Lined Fleece Cropped Vest",
+  "title": "Pile Lined Fleece Cropped Vest",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E492482-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/492482/item/cagoods_08_492482_3x4.jpg?width=600",
+  "text": "Pile Lined Fleece Cropped Vest WOMEN, M-L",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488571-000-00",
+  "name": "Fleece Short Blouson",
+  "title": "Fleece Short Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488571-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488571/item/cagoods_30_488571_3x4.jpg?width=600",
+  "text": "Fleece Short Blouson WOMEN, XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489487-000-00",
+  "name": "Pile Lined Fleece Blouson | Printed",
+  "title": "Pile Lined Fleece Blouson | Printed",
+  "type": "",
+  "gender": "men",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489487-000/00?colorDisplayCode=16",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489487/item/cagoods_16_489487_3x4.jpg?width=600",
+  "text": "Pile Lined Fleece Blouson | Printed MEN, S-L",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487427-000-00",
+  "name": "Brushed Short Blouson",
+  "title": "Brushed Short Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487427-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487427/item/cagoods_32_487427_3x4.jpg?width=600",
+  "text": "Brushed Short Blouson WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491292-000-00",
+  "name": "MA-1 Blouson",
+  "title": "MA-1 Blouson",
+  "type": "",
+  "gender": "men",
+  "price": 89.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491292-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491292/item/cagoods_09_491292_3x4.jpg?width=600",
+  "text": "MA-1 Blouson MEN, XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487518-000-00",
+  "name": "Padded Utility Short Jacket",
+  "title": "Padded Utility Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487518-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487518/item/cagoods_09_487518_3x4.jpg?width=600",
+  "text": "Padded Utility Short Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489026-000-00",
+  "name": "Padded Utility Short Jacket | Pattern",
+  "title": "Padded Utility Short Jacket | Pattern",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489026-000/00?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489026/item/cagoods_34_489026_3x4.jpg?width=600",
+  "text": "Padded Utility Short Jacket | Pattern WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487516-000-00",
+  "name": "Zip Up Short Jacket",
+  "title": "Zip Up Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487516-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487516/item/cagoods_30_487516_3x4.jpg?width=600",
+  "text": "Zip Up Short Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488787-000-00",
+  "name": "Zip Up Short Jacket | Denim",
+  "title": "Zip Up Short Jacket | Denim",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488787-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488787/item/cagoods_69_488787_3x4.jpg?width=600",
+  "text": "Zip Up Short Jacket | Denim WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E479208-000-00",
+  "name": "Zip-Up Short Jacket",
+  "title": "Zip-Up Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E479208-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479208/item/cagoods_30_479208_3x4.jpg?width=600",
+  "text": "Zip-Up Short Jacket WOMEN, S-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488200-000-00",
+  "name": "Corduroy Short Jacket",
+  "title": "Corduroy Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488200-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488200/item/cagoods_30_488200_3x4.jpg?width=600",
+  "text": "Corduroy Short Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489026-000-01",
+  "name": "Padded Utility Short Jacket | Pattern",
+  "title": "Padded Utility Short Jacket | Pattern",
+  "type": "",
+  "gender": "women",
+  "price": 89.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489026-000/01?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489026/item/cagoods_34_489026_3x4.jpg?width=600",
+  "text": "Padded Utility Short Jacket | Pattern WOMEN, XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487518-000-01",
+  "name": "Padded Utility Short Jacket",
+  "title": "Padded Utility Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 89.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487518-000/01?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487518/item/cagoods_09_487518_3x4.jpg?width=600",
+  "text": "Padded Utility Short Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E449753-000-00",
+  "name": "Fluffy Yarn Fleece Full-Zip Jacket",
+  "title": "Fluffy Yarn Fleece Full-Zip Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E449753-000/00?colorDisplayCode=36",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/449753/item/cagoods_36_449753_3x4.jpg?width=600",
+  "text": "Fluffy Yarn Fleece Full-Zip Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E492224-000-00",
+  "name": "Fleece Button Up Vest",
+  "title": "Fleece Button Up Vest",
+  "type": "",
+  "gender": "women",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E492224-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/492224/item/cagoods_09_492224_3x4.jpg?width=600",
+  "text": "Fleece Button Up Vest WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488222-000-00",
+  "name": "Fleece Short Jacket",
+  "title": "Fleece Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488222-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488222/item/cagoods_09_488222_3x4.jpg?width=600",
+  "text": "Fleece Short Jacket WOMEN, XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487936-000-00",
+  "name": "Pile Lined Stand Jacket",
+  "title": "Pile Lined Stand Jacket",
+  "type": "",
+  "gender": "men",
+  "price": 89.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487936-000/00?colorDisplayCode=57",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487936/item/cagoods_57_487936_3x4.jpg?width=600",
+  "text": "Pile Lined Stand Jacket MEN, L",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488562-000-00",
+  "name": "Padded Short Jacket",
+  "title": "Padded Short Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488562-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488562/item/cagoods_09_488562_3x4.jpg?width=600",
+  "text": "Padded Short Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489482-000-00",
+  "name": "Wool Blend Harrington Jacket",
+  "title": "Wool Blend Harrington Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489482-000/00?colorDisplayCode=33",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489482/item/cagoods_33_489482_3x4.jpg?width=600",
+  "text": "Wool Blend Harrington Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487845-000-00",
+  "name": "Padded Corduroy Vest",
+  "title": "Padded Corduroy Vest",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487845-000/00?colorDisplayCode=35",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487845/item/cagoods_35_487845_3x4.jpg?width=600",
+  "text": "Padded Corduroy Vest WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491666-000-00",
+  "name": "Short Tailored Jacket",
+  "title": "Short Tailored Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491666-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491666/item/cagoods_08_491666_3x4.jpg?width=600",
+  "text": "Short Tailored Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488723-000-00",
+  "name": "Faux Fur Hooded Jacket",
+  "title": "Faux Fur Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488723-000/00?colorDisplayCode=37",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488723/item/cagoods_37_488723_3x4.jpg?width=600",
+  "text": "Faux Fur Hooded Jacket WOMEN, L-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E450195-000-00",
+  "name": "Fleece Full-Zip Jacket",
+  "title": "Fleece Full-Zip Jacket",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E450195-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450195/item/cagoods_09_450195_3x4.jpg?width=600",
+  "text": "Fleece Full-Zip Jacket MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491669-000-00",
+  "name": "Soutien Collar Coat",
+  "title": "Soutien Collar Coat",
+  "type": "",
+  "gender": "women",
+  "price": 129.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491669-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491669/item/cagoods_08_491669_3x4.jpg?width=600",
+  "text": "Soutien Collar Coat WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E494596-000-00",
+  "name": "Windproof Relax Parka",
+  "title": "Windproof Relax Parka",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E494596-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/494596/item/cagoods_30_494596_3x4.jpg?width=600",
+  "text": "Windproof Relax Parka WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491656-000-00",
+  "name": "Windproof Relax Parka",
+  "title": "Windproof Relax Parka",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491656-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491656/item/cagoods_09_491656_3x4.jpg?width=600",
+  "text": "Windproof Relax Parka WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491432-000-00",
+  "name": "Extra Stretch AIRism Full-Zip Hoodie",
+  "title": "Extra Stretch AIRism Full-Zip Hoodie",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491432-000/00?colorDisplayCode=00",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491432/item/cagoods_00_491432_3x4.jpg?width=600",
+  "text": "Extra Stretch AIRism Full-Zip Hoodie WOMEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493055-000-00",
+  "name": "Pocketable UV Protection Parka | Checkered",
+  "title": "Pocketable UV Protection Parka | Checkered",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493055-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493055/item/cagoods_09_493055_3x4.jpg?width=600",
+  "text": "Pocketable UV Protection Parka | Checkered WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491618-000-00",
+  "name": "Pocketable UV Protection Parka",
+  "title": "Pocketable UV Protection Parka",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491618-000/00?colorDisplayCode=11",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491618/item/cagoods_11_491618_3x4.jpg?width=600",
+  "text": "Pocketable UV Protection Parka WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493322-000-00",
+  "name": "Cotton Blend Zip Up Blouson",
+  "title": "Cotton Blend Zip Up Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493322-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493322/item/cagoods_69_493322_3x4.jpg?width=600",
+  "text": "Cotton Blend Zip Up Blouson WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491655-000-00",
+  "name": "Cotton Blend Zip Up Blouson",
+  "title": "Cotton Blend Zip Up Blouson",
+  "type": "",
+  "gender": "women",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491655-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491655/item/cagoods_09_491655_3x4.jpg?width=600",
+  "text": "Cotton Blend Zip Up Blouson WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493923-000-00",
+  "name": "Bomber Jacket",
+  "title": "Bomber Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 99.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493923-000/00?colorDisplayCode=06",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493923/item/cagoods_06_493923_3x4.jpg?width=600",
+  "text": "Bomber Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491038-000-00",
+  "name": "Denim Relaxed Shirt Jacket",
+  "title": "Denim Relaxed Shirt Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491038-000/00?colorDisplayCode=02",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491038/item/cagoods_02_491038_3x4.jpg?width=600",
+  "text": "Denim Relaxed Shirt Jacket WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491661-000-00",
+  "name": "Windproof Jacket",
+  "title": "Windproof Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 79.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491661-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491661/item/cagoods_09_491661_3x4.jpg?width=600",
+  "text": "Windproof Jacket WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E494398-000-00",
+  "name": "Barrel Pants",
+  "title": "Barrel Pants",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E494398-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/494398/item/cagoods_09_494398_3x4.jpg?width=600",
+  "text": "Barrel Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E494732-000-00",
+  "name": "Barrel Pants",
+  "title": "Barrel Pants",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E494732-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/494732/item/cagoods_09_494732_3x4.jpg?width=600",
+  "text": "Barrel Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E490940-000-00",
+  "name": "Jersey Easy Work Pants",
+  "title": "Jersey Easy Work Pants",
+  "type": "",
+  "gender": "men",
+  "price": 39.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490940-000/00?colorDisplayCode=57",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490940/item/cagoods_57_490940_3x4.jpg?width=600",
+  "text": "Jersey Easy Work Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487258-000-00",
+  "name": "Easy Wide Pants | Striped",
+  "title": "Easy Wide Pants | Striped",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487258-000/00?colorDisplayCode=06",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487258/item/cagoods_06_487258_3x4.jpg?width=600",
+  "text": "Easy Wide Pants | Striped MEN, S-M",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487957-000-01",
+  "name": "Smart Wide Straight Pants",
+  "title": "Smart Wide Straight Pants",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487957-000/01?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487957/item/cagoods_01_487957_3x4.jpg?width=600",
+  "text": "Smart Wide Straight Pants WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E491094-000-00",
+  "name": "Warm Pile Lined Sweat Pants | Tall",
+  "title": "Warm Pile Lined Sweat Pants | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E491094-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/491094/item/cagoods_08_491094_3x4.jpg?width=600",
+  "text": "Warm Pile Lined Sweat Pants | Tall MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E479372-000-00",
+  "name": "Warm Stretch Pants",
+  "title": "Warm Stretch Pants",
+  "type": "",
+  "gender": "men",
+  "price": 69.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E479372-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479372/item/cagoods_32_479372_3x4.jpg?width=600",
+  "text": "Warm Stretch Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E482861-000-00",
+  "name": "Straight Jeans | Tall",
+  "title": "Straight Jeans | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E482861-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482861/item/cagoods_30_482861_3x4.jpg?width=600",
+  "text": "Straight Jeans | Tall MEN, 28 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488684-000-00",
+  "name": "Straight Jeans Selvedge",
+  "title": "Straight Jeans Selvedge",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488684-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488684/item/cagoods_69_488684_3x4.jpg?width=600",
+  "text": "Straight Jeans Selvedge MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488686-000-00",
+  "name": "Straight Jeans Selvedge | Tall",
+  "title": "Straight Jeans Selvedge | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488686-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488686/item/cagoods_69_488686_3x4.jpg?width=600",
+  "text": "Straight Jeans Selvedge | Tall MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487206-000-00",
+  "name": "Straight Jeans",
+  "title": "Straight Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487206-000/00?colorDisplayCode=67",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487206/item/cagoods_67_487206_3x4.jpg?width=600",
+  "text": "Straight Jeans MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489367-000-00",
+  "name": "Straight Jeans | Distressed",
+  "title": "Straight Jeans | Distressed",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489367-000/00?colorDisplayCode=65",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489367/item/cagoods_65_489367_3x4.jpg?width=600",
+  "text": "Straight Jeans | Distressed MEN, 29 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488685-000-00",
+  "name": "Straight Jeans | Tall",
+  "title": "Straight Jeans | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488685-000/00?colorDisplayCode=67",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488685/item/cagoods_67_488685_3x4.jpg?width=600",
+  "text": "Straight Jeans | Tall MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489368-000-00",
+  "name": "Straight Jeans | Distressed Tall",
+  "title": "Straight Jeans | Distressed Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489368-000/00?colorDisplayCode=65",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489368/item/cagoods_65_489368_3x4.jpg?width=600",
+  "text": "Straight Jeans | Distressed Tall MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E482856-000-00",
+  "name": "Slim Straight Jeans",
+  "title": "Slim Straight Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E482856-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482856/item/cagoods_09_482856_3x4.jpg?width=600",
+  "text": "Slim Straight Jeans MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485800-000-00",
+  "name": "Slim Straight Jeans | Tall",
+  "title": "Slim Straight Jeans | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485800-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485800/item/cagoods_30_485800_3x4.jpg?width=600",
+  "text": "Slim Straight Jeans | Tall MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487742-000-00",
+  "name": "Straight Jeans | Embroidered Logo",
+  "title": "Straight Jeans | Embroidered Logo",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487742-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487742/item/cagoods_30_487742_3x4.jpg?width=600",
+  "text": "Straight Jeans | Embroidered Logo MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485679-000-00",
+  "name": "Slim Straight Jeans",
+  "title": "Slim Straight Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485679-000/00?colorDisplayCode=07",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485679/item/cagoods_07_485679_3x4.jpg?width=600",
+  "text": "Slim Straight Jeans MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E455476-000-00",
+  "name": "EZY Jeans",
+  "title": "EZY Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E455476-000/00?colorDisplayCode=67",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/455476/item/cagoods_67_455476_3x4.jpg?width=600",
+  "text": "EZY Jeans MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E477153-000-00",
+  "name": "EZY Jeans | Tall",
+  "title": "EZY Jeans | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E477153-000/00?colorDisplayCode=67",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/477153/item/cagoods_67_477153_3x4.jpg?width=600",
+  "text": "EZY Jeans | Tall MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487251-000-00",
+  "name": "Straight Work Pants",
+  "title": "Straight Work Pants",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487251-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487251/item/cagoods_30_487251_3x4.jpg?width=600",
+  "text": "Straight Work Pants MEN, S",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E467769-000-00",
+  "name": "Extra Stretch Active Tapered Pants",
+  "title": "Extra Stretch Active Tapered Pants",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E467769-000/00?colorDisplayCode=57",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/467769/item/cagoods_57_467769_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Tapered Pants MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485497-000-00",
+  "name": "Extra Stretch Active Tapered Pants | Tall",
+  "title": "Extra Stretch Active Tapered Pants | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485497-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485497/item/cagoods_32_485497_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Tapered Pants | Tall MEN, S-M",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E485745-000-00",
+  "name": "Extra Stretch Active Jogger Pants | Tall",
+  "title": "Extra Stretch Active Jogger Pants | Tall",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E485745-000/00?colorDisplayCode=09",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/485745/item/cagoods_09_485745_3x4.jpg?width=600",
+  "text": "Extra Stretch Active Jogger Pants | Tall MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E490551-000-00",
+  "name": "Slim Chino Pants",
+  "title": "Slim Chino Pants",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490551-000/00?colorDisplayCode=32",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490551/item/cagoods_32_490551_3x4.jpg?width=600",
+  "text": "Slim Chino Pants MEN, 29 inch-36 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E490560-000-00",
+  "name": "Airsense Pants",
+  "title": "Airsense Pants",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490560-000/00?colorDisplayCode=69",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490560/item/goods_69_490560_3x4.jpg?width=600",
+  "text": "Airsense Pants MEN, 31 inch-32 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E478680-000-00",
+  "name": "Stretch Easy Shorts | 8\"",
+  "title": "Stretch Easy Shorts | 8\"",
+  "type": "",
+  "gender": "men",
+  "price": 19.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E478680-000/00?colorDisplayCode=31",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478680/item/goods_31_478680_3x4.jpg?width=600",
+  "text": "Stretch Easy Shorts | 8\" MEN, XS",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493770-000-00",
+  "name": "EZY Wide Jeans",
+  "title": "EZY Wide Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493770-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493770/item/cagoods_08_493770_3x4.jpg?width=600",
+  "text": "EZY Wide Jeans MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E492526-000-00",
+  "name": "Baggy Straight Jeans",
+  "title": "Baggy Straight Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E492526-000/00?colorDisplayCode=34",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492526/item/goods_34_492526_3x4.jpg?width=600",
+  "text": "Baggy Straight Jeans MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E490628-000-00",
+  "name": "Baggy Straight Jeans",
+  "title": "Baggy Straight Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E490628-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/490628/item/cagoods_01_490628_3x4.jpg?width=600",
+  "text": "Baggy Straight Jeans MEN, 28 inch-38 inch",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E493769-000-00",
+  "name": "EZY Wide Jeans",
+  "title": "EZY Wide Jeans",
+  "type": "",
+  "gender": "men",
+  "price": 59.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E493769-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/493769/item/cagoods_08_493769_3x4.jpg?width=600",
+  "text": "EZY Wide Jeans MEN, XS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E483869-000-00",
+  "name": "Premium Linen Shirt | Striped",
+  "title": "Premium Linen Shirt | Striped",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E483869-000/00?colorDisplayCode=63",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483869/item/cagoods_63_483869_3x4.jpg?width=600",
+  "text": "Premium Linen Shirt | Striped WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E483305-000-00",
+  "name": "Linen Cotton Tapered Pants",
+  "title": "Linen Cotton Tapered Pants",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E483305-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/483305/item/cagoods_01_483305_3x4.jpg?width=600",
+  "text": "Linen Cotton Tapered Pants WOMEN, XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488522-000-00",
+  "name": "Oxford Boxy Shirt | Striped",
+  "title": "Oxford Boxy Shirt | Striped",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488522-000/00?colorDisplayCode=11",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488522/item/cagoods_11_488522_3x4.jpg?width=600",
+  "text": "Oxford Boxy Shirt | Striped WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488520-000-00",
+  "name": "Oxford Boxy Shirt",
+  "title": "Oxford Boxy Shirt",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488520-000/00?colorDisplayCode=63",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488520/item/cagoods_63_488520_3x4.jpg?width=600",
+  "text": "Oxford Boxy Shirt WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E484928-000-00",
+  "name": "Oxford Boxy Shirt",
+  "title": "Oxford Boxy Shirt",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E484928-000/00?colorDisplayCode=00",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/484928/item/cagoods_00_484928_3x4.jpg?width=600",
+  "text": "Oxford Boxy Shirt WOMEN, XS-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488206-000-00",
+  "name": "Denim Blouse",
+  "title": "Denim Blouse",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488206-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488206/item/cagoods_08_488206_3x4.jpg?width=600",
+  "text": "Denim Blouse WOMEN, XS-S",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488182-000-00",
+  "name": "Long Shirt | Check",
+  "title": "Long Shirt | Check",
+  "type": "",
+  "gender": "women",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488182-000/00?colorDisplayCode=01",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488182/item/cagoods_01_488182_3x4.jpg?width=600",
+  "text": "Long Shirt | Check WOMEN, XS-L",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E487526-000-00",
+  "name": "Rayon Blouse | Striped",
+  "title": "Rayon Blouse | Striped",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E487526-000/00?colorDisplayCode=62",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/487526/item/cagoods_62_487526_3x4.jpg?width=600",
+  "text": "Rayon Blouse | Striped WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E479071-000-00",
+  "name": "Rayon Blouse",
+  "title": "Rayon Blouse",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E479071-000/00?colorDisplayCode=00",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/479071/item/cagoods_00_479071_3x4.jpg?width=600",
+  "text": "Rayon Blouse WOMEN, S-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E489227-000-00",
+  "name": "Rayon Blouse",
+  "title": "Rayon Blouse",
+  "type": "",
+  "gender": "women",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E489227-000/00?colorDisplayCode=00",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/489227/item/cagoods_00_489227_3x4.jpg?width=600",
+  "text": "Rayon Blouse WOMEN, XXS-XXL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E492656-000-00",
+  "name": "Denim Shirt Long Sleeve",
+  "title": "Denim Shirt Long Sleeve",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E492656-000/00?colorDisplayCode=08",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/492656/item/cagoods_08_492656_3x4.jpg?width=600",
+  "text": "Denim Shirt Long Sleeve MEN, S-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E492654-000-00",
+  "name": "Denim Shirt Long Sleeve",
+  "title": "Denim Shirt Long Sleeve",
+  "type": "",
+  "gender": "men",
+  "price": 49.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E492654-000/00?colorDisplayCode=61",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/492654/item/cagoods_61_492654_3x4.jpg?width=600",
+  "text": "Denim Shirt Long Sleeve MEN, S-XL",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:uniqlo",
+  "brand": "UNIQLO",
+  "id": "UNIQLO-E488801-000-00",
+  "name": "Drape Shirt Long Sleeve",
+  "title": "Drape Shirt Long Sleeve",
+  "type": "",
+  "gender": "men",
+  "price": 29.9,
+  "currency": "CAD",
+  "productUrl": "https://www.uniqlo.com/ca/en/products/E488801-000/00?colorDisplayCode=30",
+  "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/488801/item/cagoods_30_488801_3x4.jpg?width=600",
+  "text": "Drape Shirt Long Sleeve MEN, L-XL",
+  "checkedAt": "2026-12-15"
  }
 ]

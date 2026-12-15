@@ -39,7 +39,9 @@ async function firecrawl(body) {
   }
   return { error: 'rate limited' }
 }
-const page = url => firecrawl({ url, formats: ['rawHtml'], maxAge: 0, proxy: 'auto', timeout: 90000, waitFor: 3000 })
+// calvinklein.ca redirects visitors outside Canada to another country's store, so it is read from Canada, as its shoppers see it.
+const LOCATED = { 'www.calvinklein.ca': { country: 'CA', languages: ['en-CA'] } }
+const page = url => { const location = LOCATED[new URL(url).hostname]; return firecrawl({ url, formats: ['rawHtml'], maxAge: 0, proxy: 'auto', timeout: 90000, waitFor: 3000, ...(location && { location }) }) }
 async function pool(items, n, fn) { const out = []; let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]) } })); return out }
 
 const summary = { listings: {}, checks: { ok: 0, priceChanged: 0, soldout: 0, gone: 0, removed: 0, unknown: 0, restocked: 0 }, priceChanges: [], removed: [], unknownBrands: {} }

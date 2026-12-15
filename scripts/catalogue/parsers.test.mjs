@@ -1,7 +1,7 @@
 // node --test scripts/catalogue/parsers.test.mjs
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { listingParsers, verifyProductPage, verifyNike } from './parsers.mjs'
+import { listingParsers, nikeRecord, verifyProductPage, verifyNike } from './parsers.mjs'
 import { mergeRecords, pruneRecords } from './seed-store.mjs'
 
 const ld = obj => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`
@@ -88,6 +88,19 @@ test('Mango tiles: that colour’s own link and photo, single price, gender from
   assert.deepEqual([out[0].id, out[0].name, out[0].gender, out[0].price], ['Mango-37017807-99', 'Wool coat — Black', 'women', 379.99])
 })
 
+test('Mango sale tiles: the labelled current price is used, never the struck-through one', () => {
+  const html = `<div data-slot="37079115:99"><div aria-label="Images of Midi faux fur coat in Black colour"><meta content="https://media.mango.com/is/image/punto/37079115-99-002"></div><a href="https://shop.mango.com/ca/en/p/women/coats/coats/midi-faux-fur-coat/37079115/99/00">x</a><span>Initial price struck through [$ 349.99 ]</span><span>$ 349.99</span><span>Current price [$ 199.99 ]</span><span>$ 199.99</span></div>`
+  assert.equal(listingParsers.mango(html)[0].price, 199.99)
+})
+
+test('Patagonia tiles: photo must carry style and colour code, one price, in stock, no kids', () => {
+  const tile = ({ img = '85580_TLGR', min = '', av = 'InStock', name = "M's Durable Down Hoody", slug = 'mens-durable-down-hoody' } = {}) => `<product-tile-simple orientation="vertical" name="${name}" alt="${name} - Treeline Green (TLGR)" url="https://www.patagonia.ca/product/${slug}/85580.html" image="https://dis.patagonia.ca/dw/image/v2/x/images/hi-res/${img}.jpg?sw=256&amp;sh=256"><product-tile-pricing primary-category="Insulated Jackets" currency="CAD" sale-price="449.0" list-price="" sale-price-min="${min}" sale-price-max=""><meta itemprop="availability" content="${av}"></product-tile-pricing></product-tile-simple>`
+  const out = listingParsers.patagonia(tile() + tile())
+  assert.equal(out.length, 1)
+  assert.deepEqual([out[0].id, out[0].name, out[0].gender, out[0].price], ['patagonia-85580-TLGR', 'Durable Down Hoody — Treeline Green', 'men', 449])
+  for (const bad of [{ img: '85580_NENA' }, { min: '299.0' }, { av: 'OutOfStock' }, { name: "Kids' Durable Down Hoody", slug: 'kids-durable-down-hoody' }]) assert.equal(listingParsers.patagonia(tile(bad)).length, 0)
+})
+
 test('a footwear label’s toque is filed as a beanie, its boots stay boots', async () => {
   const { classify } = await import('./classify.mjs')
   assert.equal(classify('Blundstone Toque - Black', '', 'Blundstone'), 'beanie')
@@ -101,4 +114,23 @@ test('a "Chelsea" named on its own is a boot, but a Chelsea dress or tee keeps i
   assert.equal(classify("Women's Weekend Classic - Peacoat Blue", 'Shoes', 'Vessi'), 'walking-shoes')
   assert.equal(classify('Chelsea Midi Dress', 'Dresses', 'Faithfull the Brand'), 'dress')
   assert.equal(classify('Chelsea Tee', 'T-Shirts', 'Kotn'), 'tee')
+})
+
+test('retailer blazer departments, heeled shoes, racing shoes and non-garments', async () => {
+  const { classify } = await import('./classify.mjs')
+  assert.equal(classify('Slim-Fit Jacket', 'men blazerssuits blazers', 'H&M'), 'blazer')
+  assert.equal(classify('Coated Jacket', 'men jacketscoats jackets', 'H&M'), 'light-jacket')
+  assert.equal(classify('Buckled heeled shoes', 'HEELED SHOES', 'ZARA'), 'dress-shoes')
+  assert.equal(classify("Nike Alphafly 4 Men's Road Racing Shoes", '', 'Nike'), null)
+  assert.equal(classify("Nike Vomero 18 Men's Road Running Shoes", '', 'Nike'), 'walking-shoes')
+  assert.equal(classify('Leather laptop sleeve', 'HAND BAG-RUCKSACK', 'ZARA'), null)
+  assert.equal(classify('Nike City Knit Hood', '', 'Nike'), null)
+  assert.equal(classify('CloudKnit Hoodie', '', 'Outdoor Voices'), 'warm-knit')
+})
+
+test('Nike: single-sport gear and team merchandise are skipped, everyday pieces kept', () => {
+  const row = (title, subtitle) => nikeRecord({ url: 'x/AB1234-001', title, subtitle, color: 'Black', price: 50, img: 'i.png' })
+  assert.equal(row('Green Bay Packers Primetime', "Men's Nike NFL Cuffed Beanie"), null)
+  assert.equal(row('Nike', 'Volleyball Backpack (32L)'), null)
+  assert.ok(row('Nike Heritage', 'Backpack 2.0 (23L)'))
 })

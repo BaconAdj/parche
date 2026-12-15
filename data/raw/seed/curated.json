@@ -123,7 +123,7 @@
   "productUrl": "https://www.asket.com/en-ca/mens-t-shirt-black",
   "imageUrl": "https://images.asket.com/products/images/2_TEE-MA-BLA-slideshow_1-original.jpg",
   "details": "Organic cotton in a versatile black colour.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold",
    "mild",
@@ -532,7 +532,7 @@
   "productUrl": "https://www.asket.com/en-ca/mens-wool-trousers-charcoal-melange",
   "imageUrl": "https://images.asket.com/products/images/300_WT3-MQ-CLM-slideshow_1-original.jpg",
   "details": "Merino wool trousers with a mid-rise waist and loose fit.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold",
    "mild"
@@ -581,7 +581,7 @@
   "productUrl": "https://www.asket.com/en-ca/mens-oxford-shirt-dark-navy",
   "imageUrl": "https://images.asket.com/products/images/5_OXF-MA-DKN-slideshow_1-original.jpg",
   "details": "Midweight organic cotton with a button-down collar.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "mild",
    "unknown",
@@ -632,7 +632,7 @@
   "productUrl": "https://www.asket.com/en-ca/ribbed-wool-beanie-black",
   "imageUrl": "https://images.asket.com/products/images/15_MWH-MD-BLA-slideshow_1-original.jpg",
   "details": "Extra-fine merino wool with a folded rib knit.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -654,7 +654,7 @@
   "productUrl": "https://www.asket.com/en-ca/oversized-cashmere-wool-scarf-dark-navy",
   "imageUrl": "https://images.asket.com/products/images/98_OWS-UD-DKN-slideshow_1-original.jpg",
   "details": "Recycled wool and cashmere in an oversized winter scarf.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -754,7 +754,7 @@
   "productUrl": "https://www.asket.com/en-ca/womens-wool-cardigan-charcoal-melange",
   "imageUrl": "https://images.asket.com/pim-images/1781698899-asket_ywc-ws-clm_slideshow_1.jpg",
   "details": "Structured wool-blend cardigan with a relaxed fit.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -778,7 +778,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E475649-000/00?colorDisplayCode=00",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/475649/item/cagoods_00_475649_3x4.jpg?width=600",
   "details": "100% European linen with an open skipper collar.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "hot",
    "mild"
@@ -817,7 +817,9 @@
    "relaxed",
    "understated"
   ],
-  "text": "Oxford Boxy Long Sleeve Shirt"
+  "text": "Oxford Boxy Long Sleeve Shirt",
+  "unavailableSince": "2026-12-15",
+  "lastCheckAt": "2026-12-15"
  },
  {
   "source": "seed-curated",
@@ -929,12 +931,12 @@
   "name": "Seamless Down Long Coat",
   "gender": "women",
   "kind": "coat",
-  "price": 249.9,
+  "price": 219.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478579-000/00?colorDisplayCode=09",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478579/item/cagoods_09_478579_3x4.jpg?width=600",
   "details": "Down-filled long coat with sealed, seamless quilting.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1028,7 +1030,9 @@
    "relaxed",
    "understated"
   ],
-  "text": "Premium Linen Shirt"
+  "text": "Premium Linen Shirt",
+  "unavailableSince": "2026-12-15",
+  "lastCheckAt": "2026-12-15"
  },
  {
   "source": "seed-curated",
@@ -1095,7 +1099,7 @@
   "productUrl": "https://www.uniqlo.com/ca/en/products/E482920-000/00?colorDisplayCode=69",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/482920/item/cagoods_69_482920_3x4.jpg?width=600",
   "details": "Breathable linen blend with an easy drawstring waist.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "hot"
   ],
@@ -1166,12 +1170,12 @@
   "name": "Cashmere Crew Neck Sweater",
   "gender": "men",
   "kind": "warm-knit",
-  "price": 109.9,
+  "price": 129.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E450543-000/00?colorDisplayCode=76",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/450543/item/cagoods_76_450543_3x4.jpg?width=600",
   "details": "100% cashmere crew neck.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1191,12 +1195,12 @@
   "name": "Seamless Down Coat",
   "gender": "men",
   "kind": "coat",
-  "price": 249.9,
+  "price": 219.9,
   "currency": "CAD",
   "productUrl": "https://www.uniqlo.com/ca/en/products/E478280-000/00?colorDisplayCode=07",
   "imageUrl": "https://image.uniqlo.com/UQ/ST3/ca/imagesgoods/478280/item/cagoods_07_478280_3x4.jpg?width=600",
   "details": "Down-filled with seamless, wind-resistant construction.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1301,7 +1305,7 @@
   "productUrl": "https://www.zara.com/ca/en/barrel-pants-p08372248.html",
   "imageUrl": "https://static.zara.net/assets/public/7ebe/5499/3056497d870b/8a763405d3de/08372248756-a1/08372248756-a1.jpg?w=900",
   "details": "Curved barrel leg; dress up or down.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "mild",
    "unknown"
@@ -1328,7 +1332,7 @@
   "productUrl": "https://www.zara.com/ca/en/long-wool-belted-coat-p02745319.html",
   "imageUrl": "https://static.zara.net/assets/public/9ce1/29e2/2b1e4f4293c6/5858d45169cd/02745319800-p/02745319800-p.jpg?w=900",
   "details": "Long belted wool-blend coat.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1485,7 +1489,7 @@
   "productUrl": "https://www.zara.com/ca/en/100-wool-suit-pants-p04592381.html",
   "imageUrl": "https://static.zara.net/assets/public/3cf5/4743/b5cd478ea12f/191ce057fb63/04592381800-p/04592381800-p.jpg?w=900",
   "details": "Pure wool trousers for cold-weather dinners.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1509,7 +1513,7 @@
   "productUrl": "https://www.zara.com/ca/en/wool-blend-relaxed-fit-coat-p08281615.html",
   "imageUrl": "https://static.zara.net/assets/public/e058/0eec/09d84cfdaacb/aab80c8989b0/08281615800-p/08281615800-p.jpg?w=900",
   "details": "Relaxed wool-blend overcoat.",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold"
   ],
@@ -1625,7 +1629,9 @@
    "relaxed",
    "understated"
   ],
-  "text": "Swim Shorts — Blue"
+  "text": "Swim Shorts — Blue",
+  "unavailableSince": "2026-12-15",
+  "lastCheckAt": "2026-12-15"
  },
  {
   "source": "seed-curated",
@@ -1634,12 +1640,12 @@
   "name": "Polarized Aviator Sunglasses — Dark brown",
   "gender": "unisex",
   "kind": "sunglasses",
-  "price": 20.99,
+  "price": 18.49,
   "currency": "CAD",
   "productUrl": "https://www2.hm.com/en_ca/productpage.1284775006.html",
   "imageUrl": "https://image.hm.com/assets/hm/71/41/7141f653945f58c80f55ab947f77e2992e1c2219.jpg?imwidth=1260",
   "details": "Retailer lists tinted, UV-protective, polarized lenses.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "hot",
    "mild",
@@ -1716,12 +1722,12 @@
   "name": "Cotton Neck Scarf — Red paisley",
   "gender": "unisex",
   "kind": "light-scarf",
-  "price": 19.99,
+  "price": 13.99,
   "currency": "CAD",
   "productUrl": "https://www2.hm.com/en_ca/productpage.1370457002.html",
   "imageUrl": "https://image.hm.com/assets/hm/bd/03/bd03c21e62783292fae3030e8e08c123e6755a5a.jpg?imwidth=1260",
   "details": "Lightweight woven cotton; an easy cover-up or accent.",
-  "checkedAt": "2026-11-01",
+  "checkedAt": "2026-12-15",
   "climates": [
    "hot",
    "mild",
@@ -1859,7 +1865,7 @@
   "productUrl": "https://www.salomon.com/en-us/product/x-ultra-360-gore-tex-li5205",
   "imageUrl": "https://cdn.dam.salomon.com/2d8c0305-bca1-4001-8fe5-b2f40093437d/L47865300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
   "details": "Waterproof hiking shoe with all-terrain grip.",
-  "checkedAt": "2026-10-22",
+  "checkedAt": "2026-12-15",
   "climates": [
    "cold",
    "mild",

@@ -29,7 +29,8 @@
   { "mode": "calvinklein", "url": "https://www.calvinklein.ca/en/underwear/men/multipacks" },
   { "mode": "tommy", "url": "https://ca.tommy.com/en/men/clothing/tops" },
   { "mode": "tommy", "url": "https://ca.tommy.com/en/men/clothing/tops/polos" },
-  { "mode": "mango", "url": "https://shop.mango.com/ca/en/c/women/coats/coats/cb4b5b2b" }
+  { "mode": "mango", "url": "https://shop.mango.com/ca/en/c/women/coats/coats/cb4b5b2b" },
+  { "mode": "patagonia", "url": "https://www.patagonia.ca/shop/new-arrivals" }
  ],
  "nike": [
   { "query": "running shoes", "count": 100 },

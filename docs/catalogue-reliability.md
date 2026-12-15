@@ -11,7 +11,7 @@ If a store's feed fails on a given day, `build.mjs` keeps that store's products 
 
 ## 2. Hand-captured brands: the daily sweep (`scripts/catalogue/sweep.mjs`)
 
-For brands without a public feed (H&M, UNIQLO, ZARA, Nike, The North Face, Columbia, adidas, Calvin Klein, Tommy Hilfiger, Mango and the others in `data/raw/seed/`):
+For brands without a public feed (H&M, UNIQLO, ZARA, Nike, The North Face, Columbia, adidas, Calvin Klein, Tommy Hilfiger, Mango, Patagonia and the others in `data/raw/seed/`):
 
 1. **Listing pages.** The pages in `scripts/catalogue/sweep-sources.json` are re-captured through the Firecrawl API and parsed by `scripts/catalogue/parsers.mjs` (no AI extraction; a photo is kept only when it carries the product's own code). One page re-confirms 20–100 products. New-season pieces are added.
 2. **Product pages.** Displayed products the listings didn't confirm are opened one by one, most-clicked first, up to `SWEEP_PAGE_BUDGET` pages a day (default 60). The verdict comes from the retailer's own schema.org data for that exact colour (Nike: the Firecrawl Nike product provider):
@@ -33,7 +33,7 @@ Each run writes `data/raw/sweep-report.md` (what was checked, price changes, rem
 - Secrets `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (optional): rank product checks by clicks from the `product_clicks` table. The service-role key is needed because clicks are not publicly readable.
 - Variable `SWEEP_PAGE_BUDGET` (optional): product pages checked per day.
 
-**Cost estimate:** about 25 listing pages (1 credit each, more when Firecrawl needs its anti-blocking proxy), 10 Nike searches (5 credits each) and up to 60 product checks (1 credit each, 5 for Nike), so roughly 150–250 credits a day at the default budget. Lower `SWEEP_PAGE_BUDGET` to spend less; raise it to cycle through every displayed product faster.
+**Cost estimate:** about 30 listing pages (1 credit each, more when Firecrawl needs its anti-blocking proxy), 10 Nike searches (5 credits each) and up to 60 product checks (1 credit each, 5 for Nike), so roughly 150–250 credits a day at the default budget. Lower `SWEEP_PAGE_BUDGET` to spend less; raise it to cycle through every displayed product faster.
 
 ## 3. Short freshness window
 

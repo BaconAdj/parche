@@ -18,16 +18,16 @@
   "source": "seed:columbia",
   "brand": "Columbia",
   "id": "Columbia-p-womens-timber-meadow-mtr-fleece-full-zip-2176091.html",
-  "name": "Women's Timber Meadow MTR Fleece Full Zip — Sea Salt",
+  "name": "Women's Timber Meadow MTR Fleece Full Zip",
   "title": "Women's Timber Meadow MTR Fleece Full Zip",
   "type": "",
   "gender": "women",
   "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-timber-meadow-mtr-fleece-full-zip-2176091.html?color=125",
-  "imageUrl": "https://media.columbia.com/i/columbia/2176091_125_f_om?w=173&fmt=auto",
-  "text": "Women's Timber Meadow MTR Fleece Full Zip Sea Salt https://www.columbiasportswear.ca/en/c/womens-jackets/",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://media.columbia.com/i/columbia/2176091_125_f_om?w=600&fmt=auto",
+  "text": "Women's Timber Meadow MTR Fleece Full Zip",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -288,16 +288,16 @@
   "source": "seed:columbia",
   "brand": "Columbia",
   "id": "Columbia-p-womens-panorama-long-jacket-1862581.html",
-  "name": "Women's Panorama Long Jacket — Sedona Sage",
+  "name": "Women's Panorama Long Jacket",
   "title": "Women's Panorama Long Jacket",
   "type": "",
   "gender": "women",
   "price": 149.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-panorama-long-jacket-1862581.html?color=342",
-  "imageUrl": "https://media.columbia.com/i/columbia/1862581_342_f_om?w=173&fmt=auto",
-  "text": "Women's Panorama Long Jacket Sedona Sage https://www.columbiasportswear.ca/en/c/womens-jackets/",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://media.columbia.com/i/columbia/1862581_342_f_om?w=600&fmt=auto",
+  "text": "Women's Panorama Long Jacket",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -318,16 +318,16 @@
   "source": "seed:columbia",
   "brand": "Columbia",
   "id": "Columbia-p-womens-joy-peak-ii-mid-hooded-jacket-2088641.html",
-  "name": "Women's Joy Peak II Mid Hooded Jacket — Tea Light",
+  "name": "Women's Joy Peak II Mid Hooded Jacket",
   "title": "Women's Joy Peak II Mid Hooded Jacket",
   "type": "",
   "gender": "women",
   "price": 239.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-joy-peak-ii-mid-hooded-jacket-2088641.html?color=309",
-  "imageUrl": "https://media.columbia.com/i/columbia/2088641_309_f_om?w=173&fmt=auto",
-  "text": "Women's Joy Peak II Mid Hooded Jacket Tea Light https://www.columbiasportswear.ca/en/c/womens-jackets/",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://media.columbia.com/i/columbia/2088641_309_f_om?w=600&fmt=auto",
+  "text": "Women's Joy Peak II Mid Hooded Jacket",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -423,16 +423,16 @@
   "source": "seed:columbia",
   "brand": "Columbia",
   "id": "Columbia-p-womens-payton-pass-ii-insulated-jacket-2086381.html",
-  "name": "Women's Payton Pass II Insulated Jacket — Antique Mauve",
+  "name": "Women's Payton Pass II Insulated Jacket",
   "title": "Women's Payton Pass II Insulated Jacket",
   "type": "",
   "gender": "women",
   "price": 299.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-payton-pass-ii-insulated-jacket-2086381.html?color=551",
-  "imageUrl": "https://media.columbia.com/i/columbia/2086381_551_f_om?w=173&fmt=auto",
-  "text": "Women's Payton Pass II Insulated Jacket Antique Mauve https://www.columbiasportswear.ca/en/c/womens-jackets/",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://media.columbia.com/i/columbia/2086381_551_f_om?w=600&fmt=auto",
+  "text": "Women's Payton Pass II Insulated Jacket",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -573,16 +573,16 @@
   "source": "seed:columbia",
   "brand": "Columbia",
   "id": "Columbia-p-womens-heavenly-ii-long-vest-2089191.html",
-  "name": "Women's Heavenly II Long Vest — Antique Mauve",
+  "name": "Women's Heavenly II Long Vest",
   "title": "Women's Heavenly II Long Vest",
   "type": "",
   "gender": "women",
   "price": 149.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-heavenly-ii-long-vest-2089191.html?color=551",
-  "imageUrl": "https://media.columbia.com/i/columbia/2089191_551_f_om?w=173&fmt=auto",
-  "text": "Women's Heavenly II Long Vest Antique Mauve https://www.columbiasportswear.ca/en/c/womens-jackets/",
-  "checkedAt": "2026-10-23"
+  "imageUrl": "https://media.columbia.com/i/columbia/2089191_551_f_om?w=600&fmt=auto",
+  "text": "Women's Heavenly II Long Vest",
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1422,7 +1422,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-tellurix-titanium-outdry-shoe-2148851.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2148851_010_f_tt?w=600&fmt=auto",
   "text": "Men's Tellurix Titanium OutDry Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1482,7 +1482,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-nimble-ltr-shoe-2140371.html?color=357",
   "imageUrl": "https://media.columbia.com/i/columbia/2140371_357_f_tt?w=600&fmt=auto",
   "text": "Men's Newton Nimble LTR Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1527,7 +1527,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-firecamp-boot-2099891.html?color=260",
   "imageUrl": "https://media.columbia.com/i/columbia/2099891_260_f_tt?w=600&fmt=auto",
   "text": "Women's Firecamp Boot",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1557,7 +1557,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-konos-trs-outdry-mid-shoe-2103761.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2103761_010_f_tt?w=600&fmt=auto",
   "text": "Men's Konos TRS OutDry Mid Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1572,7 +1572,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-crestwood-hiking-shoe-1781181.html?color=203",
   "imageUrl": "https://media.columbia.com/i/columbia/1781181_203_f_tt?w=600&fmt=auto",
   "text": "Men's Crestwood Hiking Shoe",
-  "checkedAt": "2026-11-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1587,7 +1587,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-peakfreak-titanium-outdry-shoe-2165781.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2165781_010_f_tt?w=600&fmt=auto",
   "text": "Women's Peakfreak Titanium OutDry Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1602,7 +1602,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-peakfreak-titanium-outdry-mid-shoe-2165641.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2165641_010_f_tt?w=600&fmt=auto",
   "text": "Men's Peakfreak Titanium OutDry Mid Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1632,7 +1632,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-tellurix-titanium-outdry-mid-shoe-2165791.html?color=089",
   "imageUrl": "https://media.columbia.com/i/columbia/2165791_089_f_tt?w=600&fmt=auto",
   "text": "Women's Tellurix Titanium OutDry Mid Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1647,7 +1647,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-crestwood-waterproof-hiking-shoe-2100651.html?color=255",
   "imageUrl": "https://media.columbia.com/i/columbia/2100651_255_f_tt?w=600&fmt=auto",
   "text": "Men's Crestwood Waterproof Hiking Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1662,7 +1662,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-alpine-low-shoe-2165731.html?color=242",
   "imageUrl": "https://media.columbia.com/i/columbia/2165731_242_f_tt?w=600&fmt=auto",
   "text": "Men's Newton Alpine Low Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1692,7 +1692,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-peakfreak-titanium-outdry-mid-shoe-2165771.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2165771_010_f_tt?w=600&fmt=auto",
   "text": "Women's Peakfreak Titanium OutDry Mid Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1702,12 +1702,12 @@
   "title": "Women’s Omni-Heat Midweight Baselayer Crew",
   "type": "",
   "gender": "women",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-midweight-baselayer-crew-1639021.html?color=632",
   "imageUrl": "https://media.columbia.com/i/columbia/1639021_632_f_om?w=600&fmt=auto",
   "text": "Women’s Omni-Heat Midweight Baselayer Crew",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1717,12 +1717,12 @@
   "title": "Women's Omni-Heat Midweight Baselayer Tights",
   "type": "",
   "gender": "women",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-midweight-baselayer-tights-1639031.html?color=632",
   "imageUrl": "https://media.columbia.com/i/columbia/1639031_632_f_om?w=600&fmt=auto",
   "text": "Women's Omni-Heat Midweight Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1732,12 +1732,12 @@
   "title": "Men’s Omni-Heat Midweight Baselayer Crew",
   "type": "",
   "gender": "men",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-midweight-baselayer-crew-1638591.html?color=442",
   "imageUrl": "https://media.columbia.com/i/columbia/1638591_442_f_om?w=600&fmt=auto",
   "text": "Men’s Omni-Heat Midweight Baselayer Crew",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1747,12 +1747,12 @@
   "title": "Women's Omni-Heat Infinity Baselayer Tights",
   "type": "",
   "gender": "women",
-  "price": 74.99,
+  "price": 99.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-infinity-baselayer-tights-2012301.html?color=342",
   "imageUrl": "https://media.columbia.com/i/columbia/2012301_342_f_om?w=600&fmt=auto",
   "text": "Women's Omni-Heat Infinity Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1762,12 +1762,12 @@
   "title": "Men's Omni-Heat Infinity Baselayer Tights",
   "type": "",
   "gender": "men",
-  "price": 74.99,
+  "price": 99.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-infinity-baselayer-tights-2012391.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2012391_010_f_om?w=600&fmt=auto",
   "text": "Men's Omni-Heat Infinity Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1777,12 +1777,12 @@
   "title": "Men's Omni-Heat Infinity Baselayer Crew",
   "type": "",
   "gender": "men",
-  "price": 74.99,
+  "price": 99.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-infinity-baselayer-crew-2012331.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2012331_010_f_om?w=600&fmt=auto",
   "text": "Men's Omni-Heat Infinity Baselayer Crew",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1792,12 +1792,12 @@
   "title": "Men's Omni-Heat Midweight Baselayer Tights",
   "type": "",
   "gender": "men",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-midweight-baselayer-tights-1638601.html?color=442",
   "imageUrl": "https://media.columbia.com/i/columbia/1638601_442_f_om?w=600&fmt=auto",
   "text": "Men's Omni-Heat Midweight Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1807,12 +1807,12 @@
   "title": "Women’s Omni-Heat Midweight Baselayer Crew - Plus Size",
   "type": "",
   "gender": "women",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-midweight-baselayer-crew---plus-size-1639023.html?color=632",
   "imageUrl": "https://media.columbia.com/i/columbia/1639023_632_f_om?w=600&fmt=auto",
   "text": "Women’s Omni-Heat Midweight Baselayer Crew - Plus Size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1827,7 +1827,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-midweight-baselayer-crew-shirt-2040231.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2040231_010_f_om?w=600&fmt=auto",
   "text": "Men's Midweight Baselayer Crew Shirt",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1837,12 +1837,12 @@
   "title": "Women's Omni-Heat Midweight Baselayer Tights - Plus Size",
   "type": "",
   "gender": "women",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-midweight-baselayer-tights---plus-size-1639033.html?color=442",
   "imageUrl": "https://media.columbia.com/i/columbia/1639033_442_f_om?w=600&fmt=auto",
   "text": "Women's Omni-Heat Midweight Baselayer Tights - Plus Size",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1852,12 +1852,12 @@
   "title": "Men’s Omni-Heat Midweight Baselayer Half Zip",
   "type": "",
   "gender": "men",
-  "price": 56.24,
+  "price": 74.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-midweight-baselayer-half-zip-1638571.html?color=011",
   "imageUrl": "https://media.columbia.com/i/columbia/1638571_011_f_om?w=600&fmt=auto",
   "text": "Men’s Omni-Heat Midweight Baselayer Half Zip",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1867,12 +1867,12 @@
   "title": "Women's Omni-Heat Infinity Baselayer Crew",
   "type": "",
   "gender": "women",
-  "price": 74.99,
+  "price": 99.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-omni-heat-infinity-baselayer-crew-2012291.html?color=342",
   "imageUrl": "https://media.columbia.com/i/columbia/2012291_342_f_om?w=600&fmt=auto",
   "text": "Women's Omni-Heat Infinity Baselayer Crew",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1887,7 +1887,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-midweight-baselayer-tights-2040241.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2040241_010_f_om?w=600&fmt=auto",
   "text": "Men's Midweight Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1902,7 +1902,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-midweight-baselayer-tights-2040242.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2040242_010_f_om?w=600&fmt=auto",
   "text": "Men's Midweight Baselayer Tights",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1912,12 +1912,12 @@
   "title": "Men’s Omni-Heat Midweight Baselayer Crew - Big",
   "type": "",
   "gender": "men",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-midweight-baselayer-crew---big-1638593.html?color=011",
   "imageUrl": "https://media.columbia.com/i/columbia/1638593_011_f_om?w=600&fmt=auto",
   "text": "Men’s Omni-Heat Midweight Baselayer Crew - Big",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1932,7 +1932,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-midweight-baselayer-crew-shirt---big-2040232.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2040232_010_f_om?w=600&fmt=auto",
   "text": "Men's Midweight Baselayer Crew Shirt - Big",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1942,12 +1942,12 @@
   "title": "Men's Omni-Heat Midweight Baselayer Tights - Big",
   "type": "",
   "gender": "men",
-  "price": 52.49,
+  "price": 69.99,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-omni-heat-midweight-baselayer-tights---big-1638603.html?color=011",
   "imageUrl": "https://media.columbia.com/i/columbia/1638603_011_f_om?w=600&fmt=auto",
   "text": "Men's Omni-Heat Midweight Baselayer Tights - Big",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -1992,7 +1992,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-wander-ltr-boot-2126851.html?color=231",
   "imageUrl": "https://media.columbia.com/i/columbia/2126851_231_f_tt?w=600&fmt=auto",
   "text": "Men's Newton Wander LTR Boot",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2022,7 +2022,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-crestwood-hiking-shoe-1781141.html?color=053",
   "imageUrl": "https://media.columbia.com/i/columbia/1781141_053_f_tt?w=600&fmt=auto",
   "text": "Women's Crestwood Hiking Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2037,7 +2037,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-peakfreak-rush-outdry-shoe-2108291.html?color=310",
   "imageUrl": "https://media.columbia.com/i/columbia/2108291_310_f_tt?w=600&fmt=auto",
   "text": "Men's Peakfreak Rush OutDry Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2067,7 +2067,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-konos-trs-outdry-shoe-2099811.html?color=342",
   "imageUrl": "https://media.columbia.com/i/columbia/2099811_342_f_tt?w=600&fmt=auto",
   "text": "Men's Konos TRS OutDry Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2112,7 +2112,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-konos-trs-shoe-2081121.html?color=028",
   "imageUrl": "https://media.columbia.com/i/columbia/2081121_028_f_tt?w=600&fmt=auto",
   "text": "Women's Konos TRS Shoe",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2187,7 +2187,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-firecamp-boot---wide-2099892.html?color=053",
   "imageUrl": "https://media.columbia.com/i/columbia/2099892_053_f_tt?w=600&fmt=auto",
   "text": "Women's Firecamp Boot - Wide",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2242,12 +2242,12 @@
   "title": "Women's Newton Wander Leather Boot - Wide",
   "type": "",
   "gender": "women",
-  "price": 160,
+  "price": 120,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-newton-wander-leather-boot---wide-2125522.html?color=010",
   "imageUrl": "https://media.columbia.com/i/columbia/2125522_010_f_tt?w=600&fmt=auto",
   "text": "Women's Newton Wander Leather Boot - Wide",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2277,7 +2277,7 @@
   "productUrl": "https://www.columbiasportswear.ca/en/p/mens-firecamp-boot---wide-2099742.html?color=397",
   "imageUrl": "https://media.columbia.com/i/columbia/2099742_397_f_tt?w=600&fmt=auto",
   "text": "Men's Firecamp Boot - Wide",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
  },
  {
   "source": "seed:columbia",
@@ -2287,11 +2287,656 @@
   "title": "Women's Transverse Suede Shoe - Wide",
   "type": "",
   "gender": "women",
-  "price": 130,
+  "price": 97.5,
   "currency": "CAD",
   "productUrl": "https://www.columbiasportswear.ca/en/p/womens-transverse-suede-shoe---wide-2103592.html?color=247",
   "imageUrl": "https://media.columbia.com/i/columbia/2103592_247_f_tt?w=600&fmt=auto",
   "text": "Women's Transverse Suede Shoe - Wide",
-  "checkedAt": "2026-11-15"
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-newton-wander-boot-2125531.html-083",
+  "name": "Women's Newton Wander Boot",
+  "title": "Women's Newton Wander Boot",
+  "type": "",
+  "gender": "women",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-newton-wander-boot-2125531.html?color=083",
+  "imageUrl": "https://media.columbia.com/i/columbia/2125531_083_f_tt?w=600&fmt=auto",
+  "text": "Women's Newton Wander Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-konos-trs-outdry-shoe-2101081.html-342",
+  "name": "Women's Konos TRS OutDry Shoe",
+  "title": "Women's Konos TRS OutDry Shoe",
+  "type": "",
+  "gender": "women",
+  "price": 150,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-konos-trs-outdry-shoe-2101081.html?color=342",
+  "imageUrl": "https://media.columbia.com/i/columbia/2101081_342_f_tt?w=600&fmt=auto",
+  "text": "Women's Konos TRS OutDry Shoe",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-transverse-suede-mid-boot-2103591.html-247",
+  "name": "Women's Transverse Suede Mid Boot",
+  "title": "Women's Transverse Suede Mid Boot",
+  "type": "",
+  "gender": "women",
+  "price": 97.5,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-transverse-suede-mid-boot-2103591.html?color=247",
+  "imageUrl": "https://media.columbia.com/i/columbia/2103591_247_f_tt?w=600&fmt=auto",
+  "text": "Women's Transverse Suede Mid Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-firecamp-boot-2099741.html-465",
+  "name": "Men's Firecamp Boot",
+  "title": "Men's Firecamp Boot",
+  "type": "",
+  "gender": "men",
+  "price": 150,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-firecamp-boot-2099741.html?color=465",
+  "imageUrl": "https://media.columbia.com/i/columbia/2099741_465_f_tt?w=600&fmt=auto",
+  "text": "Men's Firecamp Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-konos-trs-outdry-mid-shoe-2103771.html-342",
+  "name": "Women's Konos TRS OutDry Mid Shoe",
+  "title": "Women's Konos TRS OutDry Mid Shoe",
+  "type": "",
+  "gender": "women",
+  "price": 170,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-konos-trs-outdry-mid-shoe-2103771.html?color=342",
+  "imageUrl": "https://media.columbia.com/i/columbia/2103771_342_f_tt?w=600&fmt=auto",
+  "text": "Women's Konos TRS OutDry Mid Shoe",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-newton-wander-leather-boot-2125521.html-052",
+  "name": "Women's Newton Wander Leather Boot",
+  "title": "Women's Newton Wander Leather Boot",
+  "type": "",
+  "gender": "women",
+  "price": 120,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-newton-wander-leather-boot-2125521.html?color=052",
+  "imageUrl": "https://media.columbia.com/i/columbia/2125521_052_f_tt?w=600&fmt=auto",
+  "text": "Women's Newton Wander Leather Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-newton-ridge-hiking-boot-1594731.html-291",
+  "name": "Men’s Newton Ridge Plus II Waterproof Hiking Boot",
+  "title": "Men’s Newton Ridge Plus II Waterproof Hiking Boot",
+  "type": "",
+  "gender": "men",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-ridge-hiking-boot-1594731.html?color=291",
+  "imageUrl": "https://media.columbia.com/i/columbia/1594731_291_f_tt?w=600&fmt=auto",
+  "text": "Men’s Newton Ridge Plus II Waterproof Hiking Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-tellurix-titanium-outdry-mid-shoe-2165651.html-033",
+  "name": "Men's Tellurix Titanium OutDry Mid Shoe",
+  "title": "Men's Tellurix Titanium OutDry Mid Shoe",
+  "type": "",
+  "gender": "men",
+  "price": 220,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-tellurix-titanium-outdry-mid-shoe-2165651.html?color=033",
+  "imageUrl": "https://media.columbia.com/i/columbia/2165651_033_f_tt?w=600&fmt=auto",
+  "text": "Men's Tellurix Titanium OutDry Mid Shoe",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-newton-ridge-wide-1594732.html-014",
+  "name": "Men’s Newton Ridge Plus II Waterproof Hiking Boot - Wide",
+  "title": "Men’s Newton Ridge Plus II Waterproof Hiking Boot - Wide",
+  "type": "",
+  "gender": "men",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-ridge-wide-1594732.html?color=014",
+  "imageUrl": "https://media.columbia.com/i/columbia/1594732_014_f_tt?w=600&fmt=auto",
+  "text": "Men’s Newton Ridge Plus II Waterproof Hiking Boot - Wide",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-newton-wander-boot-2109441.html-260",
+  "name": "Men's Newton Wander Boot",
+  "title": "Men's Newton Wander Boot",
+  "type": "",
+  "gender": "men",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-wander-boot-2109441.html?color=260",
+  "imageUrl": "https://media.columbia.com/i/columbia/2109441_260_f_tt?w=600&fmt=auto",
+  "text": "Men's Newton Wander Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-newton-wander-boot---wide-2109442.html-012",
+  "name": "Men's Newton Wander Boot - Wide",
+  "title": "Men's Newton Wander Boot - Wide",
+  "type": "",
+  "gender": "men",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-wander-boot---wide-2109442.html?color=012",
+  "imageUrl": "https://media.columbia.com/i/columbia/2109442_012_f_tt?w=600&fmt=auto",
+  "text": "Men's Newton Wander Boot - Wide",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-mens-newton-nimble-ltr-shoe---wide-2140372.html-286",
+  "name": "Men's Newton Nimble LTR Shoe - Wide",
+  "title": "Men's Newton Nimble LTR Shoe - Wide",
+  "type": "",
+  "gender": "men",
+  "price": 130,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/mens-newton-nimble-ltr-shoe---wide-2140372.html?color=286",
+  "imageUrl": "https://media.columbia.com/i/columbia/2140372_286_f_tt?w=600&fmt=auto",
+  "text": "Men's Newton Nimble LTR Shoe - Wide",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-terrastride-crz-shoe-2115101.html-126",
+  "name": "Women's Terrastride CRZ Shoe",
+  "title": "Women's Terrastride CRZ Shoe",
+  "type": "",
+  "gender": "women",
+  "price": 140,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-terrastride-crz-shoe-2115101.html?color=126",
+  "imageUrl": "https://media.columbia.com/i/columbia/2115101_126_f_tt?w=600&fmt=auto",
+  "text": "Women's Terrastride CRZ Shoe",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-heavenly-long-hooded-jacket-1738161.html-012",
+  "name": "Women's Heavenly Long Hooded Jacket",
+  "title": "Women's Heavenly Long Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 209.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-heavenly-long-hooded-jacket-1738161.html?color=012",
+  "imageUrl": "https://media.columbia.com/i/columbia/1738161_012_f_om?w=600&fmt=auto",
+  "text": "Women's Heavenly Long Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-suttle-mountain-long-insulated-jacket-1799751.html-012",
+  "name": "Women's Suttle Mountain Long Insulated Jacket",
+  "title": "Women's Suttle Mountain Long Insulated Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 279.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-suttle-mountain-long-insulated-jacket-1799751.html?color=012",
+  "imageUrl": "https://media.columbia.com/i/columbia/1799751_012_f_om?w=600&fmt=auto",
+  "text": "Women's Suttle Mountain Long Insulated Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-amaze-puff-hooded-jacket-2133711.html-254",
+  "name": "Women's Amaze Puff Hooded Jacket",
+  "title": "Women's Amaze Puff Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 274.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-amaze-puff-hooded-jacket-2133711.html?color=254",
+  "imageUrl": "https://media.columbia.com/i/columbia/2133711_254_f_om?w=600&fmt=auto",
+  "text": "Women's Amaze Puff Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-amaze-puff-mid-hooded-jacket-2133701.html-256",
+  "name": "Women's Amaze Puff Mid Hooded Jacket",
+  "title": "Women's Amaze Puff Mid Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 324.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-amaze-puff-mid-hooded-jacket-2133701.html?color=256",
+  "imageUrl": "https://media.columbia.com/i/columbia/2133701_256_f_om?w=600&fmt=auto",
+  "text": "Women's Amaze Puff Mid Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-amaze-puff-long-hooded-jacket-2134891.html-464",
+  "name": "Women's Amaze Puff Long Hooded Jacket",
+  "title": "Women's Amaze Puff Long Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 374.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-amaze-puff-long-hooded-jacket-2134891.html?color=464",
+  "imageUrl": "https://media.columbia.com/i/columbia/2134891_464_f_om?w=600&fmt=auto",
+  "text": "Women's Amaze Puff Long Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-helvetia-ii-printed-cropped-half-snap-fleece-pullover-2098501.html-611",
+  "name": "Women's Helvetia II Printed Cropped Half Snap Fleece Pullover",
+  "title": "Women's Helvetia II Printed Cropped Half Snap Fleece Pullover",
+  "type": "",
+  "gender": "women",
+  "price": 119.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-helvetia-ii-printed-cropped-half-snap-fleece-pullover-2098501.html?color=611",
+  "imageUrl": "https://media.columbia.com/i/columbia/2098501_611_f_om?w=600&fmt=auto",
+  "text": "Women's Helvetia II Printed Cropped Half Snap Fleece Pullover",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-minx-shorty-iv-boot-2079181.html-252",
+  "name": "Women's Minx Shorty IV Boot",
+  "title": "Women's Minx Shorty IV Boot",
+  "type": "",
+  "gender": "women",
+  "price": 140,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-minx-shorty-iv-boot-2079181.html?color=252",
+  "imageUrl": "https://media.columbia.com/i/columbia/2079181_252_f_tt?w=600&fmt=auto",
+  "text": "Women's Minx Shorty IV Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-minx-slip-v-boot-2079191.html-278",
+  "name": "Women's Minx Slip V Boot",
+  "title": "Women's Minx Slip V Boot",
+  "type": "",
+  "gender": "women",
+  "price": 150,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-minx-slip-v-boot-2079191.html?color=278",
+  "imageUrl": "https://media.columbia.com/i/columbia/2079191_278_f_tt?w=600&fmt=auto",
+  "text": "Women's Minx Slip V Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-benton-springs-ii-long-fleece-hoodie-1556961.html-010",
+  "name": "Women's Benton Springs II Long Fleece Hoodie",
+  "title": "Women's Benton Springs II Long Fleece Hoodie",
+  "type": "",
+  "gender": "women",
+  "price": 74.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-benton-springs-ii-long-fleece-hoodie-1556961.html?color=010",
+  "imageUrl": "https://media.columbia.com/i/columbia/1556961_010_f_om?w=600&fmt=auto",
+  "text": "Women's Benton Springs II Long Fleece Hoodie",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-benton-springs-half-snap-pullover-fleece-ii-2085651.html-191",
+  "name": "Women's Benton Springs Half Snap Pullover Fleece II",
+  "title": "Women's Benton Springs Half Snap Pullover Fleece II",
+  "type": "",
+  "gender": "women",
+  "price": 59.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-benton-springs-half-snap-pullover-fleece-ii-2085651.html?color=191",
+  "imageUrl": "https://media.columbia.com/i/columbia/2085651_191_f_om?w=600&fmt=auto",
+  "text": "Women's Benton Springs Half Snap Pullover Fleece II",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-pike-lake-iii-long-jacket-2133541.html-278",
+  "name": "Women's Pike Lake III Long Jacket",
+  "title": "Women's Pike Lake III Long Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 249.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-pike-lake-iii-long-jacket-2133541.html?color=278",
+  "imageUrl": "https://media.columbia.com/i/columbia/2133541_278_f_om?w=600&fmt=auto",
+  "text": "Women's Pike Lake III Long Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-benton-springs-full-zip-fleece-jacket-1372111.html-125",
+  "name": "Women's Benton Springs Full Zip Fleece Jacket",
+  "title": "Women's Benton Springs Full Zip Fleece Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 64.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-benton-springs-full-zip-fleece-jacket-1372111.html?color=125",
+  "imageUrl": "https://media.columbia.com/i/columbia/1372111_125_f_om?w=600&fmt=auto",
+  "text": "Women's Benton Springs Full Zip Fleece Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-joy-peak-ii-hooded-jacket-2089041.html-309",
+  "name": "Women's Joy Peak II Hooded Jacket",
+  "title": "Women's Joy Peak II Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 209.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-joy-peak-ii-hooded-jacket-2089041.html?color=309",
+  "imageUrl": "https://media.columbia.com/i/columbia/2089041_309_f_om?w=600&fmt=auto",
+  "text": "Women's Joy Peak II Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-snowtrot-mid-boot-2075111.html-271",
+  "name": "Women's Snowtrot Mid Boot",
+  "title": "Women's Snowtrot Mid Boot",
+  "type": "",
+  "gender": "women",
+  "price": 150,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-snowtrot-mid-boot-2075111.html?color=271",
+  "imageUrl": "https://media.columbia.com/i/columbia/2075111_271_f_tt?w=600&fmt=auto",
+  "text": "Women's Snowtrot Mid Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-minx-iv-boot-2079171.html-342",
+  "name": "Women's Minx IV Boot",
+  "title": "Women's Minx IV Boot",
+  "type": "",
+  "gender": "women",
+  "price": 160,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-minx-iv-boot-2079171.html?color=342",
+  "imageUrl": "https://media.columbia.com/i/columbia/2079171_342_f_tt?w=600&fmt=auto",
+  "text": "Women's Minx IV Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-heavenly-hooded-jacket-1738151.html-254",
+  "name": "Women's Heavenly Hooded Jacket",
+  "title": "Women's Heavenly Hooded Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 179.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-heavenly-hooded-jacket-1738151.html?color=254",
+  "imageUrl": "https://media.columbia.com/i/columbia/1738151_254_f_om?w=600&fmt=auto",
+  "text": "Women's Heavenly Hooded Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-little-si-ii-insulated-parka-2085761.html-214",
+  "name": "Women's Little Si II Insulated Parka",
+  "title": "Women's Little Si II Insulated Parka",
+  "type": "",
+  "gender": "women",
+  "price": 319.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-little-si-ii-insulated-parka-2085761.html?color=214",
+  "imageUrl": "https://media.columbia.com/i/columbia/2085761_214_f_om?w=600&fmt=auto",
+  "text": "Women's Little Si II Insulated Parka",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-benton-springs-fleece-vest-1372121.html-032",
+  "name": "Women's Benton Springs Fleece Vest",
+  "title": "Women's Benton Springs Fleece Vest",
+  "type": "",
+  "gender": "women",
+  "price": 49.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-benton-springs-fleece-vest-1372121.html?color=032",
+  "imageUrl": "https://media.columbia.com/i/columbia/1372121_032_f_om?w=600&fmt=auto",
+  "text": "Women's Benton Springs Fleece Vest",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-joy-peak-ii-long-vest-2089071.html-010",
+  "name": "Women's Joy Peak II Long Vest",
+  "title": "Women's Joy Peak II Long Vest",
+  "type": "",
+  "gender": "women",
+  "price": 179.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-joy-peak-ii-long-vest-2089071.html?color=010",
+  "imageUrl": "https://media.columbia.com/i/columbia/2089071_010_f_om?w=600&fmt=auto",
+  "text": "Women's Joy Peak II Long Vest",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-venturetrot-boot-2144541.html-125",
+  "name": "Women's Venturetrot Boot",
+  "title": "Women's Venturetrot Boot",
+  "type": "",
+  "gender": "women",
+  "price": 110,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-venturetrot-boot-2144541.html?color=125",
+  "imageUrl": "https://media.columbia.com/i/columbia/2144541_125_f_tt?w=600&fmt=auto",
+  "text": "Women's Venturetrot Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-payton-pass-ii-interchange-jacket-2089731.html-011",
+  "name": "Women's Payton Pass II Interchange Jacket",
+  "title": "Women's Payton Pass II Interchange Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 369.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-payton-pass-ii-interchange-jacket-2089731.html?color=011",
+  "imageUrl": "https://media.columbia.com/i/columbia/2089731_011_f_om?w=600&fmt=auto",
+  "text": "Women's Payton Pass II Interchange Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-iceventure-ii-bib-2085921.html-342",
+  "name": "Women's Iceventure II Bib",
+  "title": "Women's Iceventure II Bib",
+  "type": "",
+  "gender": "women",
+  "price": 199.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-iceventure-ii-bib-2085921.html?color=342",
+  "imageUrl": "https://media.columbia.com/i/columbia/2085921_342_f_om?w=600&fmt=auto",
+  "text": "Women's Iceventure II Bib",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-ice-maiden-ii-boot-1554171.html-014",
+  "name": "Women’s Ice Maiden II Boot",
+  "title": "Women’s Ice Maiden II Boot",
+  "type": "",
+  "gender": "women",
+  "price": 150,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-ice-maiden-ii-boot-1554171.html?color=014",
+  "imageUrl": "https://media.columbia.com/i/columbia/1554171_014_f_tt?w=600&fmt=auto",
+  "text": "Women’s Ice Maiden II Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-snowtrot-shorty-boot-2075121.html-125",
+  "name": "Women's Snowtrot Shorty Boot",
+  "title": "Women's Snowtrot Shorty Boot",
+  "type": "",
+  "gender": "women",
+  "price": 130,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-snowtrot-shorty-boot-2075121.html?color=125",
+  "imageUrl": "https://media.columbia.com/i/columbia/2075121_125_f_tt?w=600&fmt=auto",
+  "text": "Women's Snowtrot Shorty Boot",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-mix-it-around-long-vest-ii-2086411.html-010",
+  "name": "Women's Mix It Around Long Vest II",
+  "title": "Women's Mix It Around Long Vest II",
+  "type": "",
+  "gender": "women",
+  "price": 84.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-mix-it-around-long-vest-ii-2086411.html?color=010",
+  "imageUrl": "https://media.columbia.com/i/columbia/2086411_010_f_om?w=600&fmt=auto",
+  "text": "Women's Mix It Around Long Vest II",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-joy-peak-ii-mid-hooded-jacket---plus-size-2088642.html-551",
+  "name": "Women's Joy Peak II Mid Hooded Jacket - Plus Size",
+  "title": "Women's Joy Peak II Mid Hooded Jacket - Plus Size",
+  "type": "",
+  "gender": "women",
+  "price": 239.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-joy-peak-ii-mid-hooded-jacket---plus-size-2088642.html?color=551",
+  "imageUrl": "https://media.columbia.com/i/columbia/2088642_551_f_om?w=600&fmt=auto",
+  "text": "Women's Joy Peak II Mid Hooded Jacket - Plus Size",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-bird-mountain-iii-insulated-jacket-2085641.html-126",
+  "name": "Women's Bird Mountain III Insulated Jacket",
+  "title": "Women's Bird Mountain III Insulated Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 289.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-bird-mountain-iii-insulated-jacket-2085641.html?color=126",
+  "imageUrl": "https://media.columbia.com/i/columbia/2085641_126_f_om?w=600&fmt=auto",
+  "text": "Women's Bird Mountain III Insulated Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-joy-peak-ii-vest-2089091.html-442",
+  "name": "Women's Joy Peak II Vest",
+  "title": "Women's Joy Peak II Vest",
+  "type": "",
+  "gender": "women",
+  "price": 149.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-joy-peak-ii-vest-2089091.html?color=442",
+  "imageUrl": "https://media.columbia.com/i/columbia/2089091_442_f_om?w=600&fmt=auto",
+  "text": "Women's Joy Peak II Vest",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-hikebound-ii-rain-jacket-2086981.html-397",
+  "name": "Women's Hikebound II Rain Jacket",
+  "title": "Women's Hikebound II Rain Jacket",
+  "type": "",
+  "gender": "women",
+  "price": 129.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-hikebound-ii-rain-jacket-2086981.html?color=397",
+  "imageUrl": "https://media.columbia.com/i/columbia/2086981_397_f_om?w=600&fmt=auto",
+  "text": "Women's Hikebound II Rain Jacket",
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "source": "seed:columbia",
+  "brand": "Columbia",
+  "id": "Columbia-p-womens-aldermore-sweatshirt-2130901.html-039",
+  "name": "Women's Aldermore Sweatshirt",
+  "title": "Women's Aldermore Sweatshirt",
+  "type": "",
+  "gender": "women",
+  "price": 74.99,
+  "currency": "CAD",
+  "productUrl": "https://www.columbiasportswear.ca/en/p/womens-aldermore-sweatshirt-2130901.html?color=039",
+  "imageUrl": "https://media.columbia.com/i/columbia/2130901_039_f_om?w=600&fmt=auto",
+  "text": "Women's Aldermore Sweatshirt",
+  "checkedAt": "2026-12-15"
  }
 ]

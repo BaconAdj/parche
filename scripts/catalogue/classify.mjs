@@ -9,7 +9,7 @@
 // Anything still unclear is rejected rather than guessed.
 
 const KIDS = /\b(kids?|girls?|boys?|baby|babies|toddler|infant|youth|junior|teen|little kids|big kids|newborn|grade school|preschool)\b/i
-const NOT_APPAREL = /gift ?card|shoe shapers?|shoe trees?|wine tote|insulated (wine|lunch)|(frame|soft|hard|glasses|eyewear|sunglass(es)?) (case|pouch)|(glasses|eyewear|sunglass(es)?) (cord|chain|strap)|wristlet|e-?gift|gift pack|corp(orate)? |\(\d+ units?\)|\bsample\b|warranty|insurance|shipping protection|route package|donation|candle|\bmug\b|poster|sticker|keychain|key ?ring|\bcharm\b|iron-on patch|\bpatches\b|enamel pin|lapel pin|face mask|\bdog\b|\bpet\b|\bcat\b|blanket|pillow|towel|bedding|sheet set|duvet|cleaner|care kit|cleaning|repair kit|replacement|spare lens|\blaces\b|insole|\bfootbeds\b|deodor|lotion|perfume|fragrance|lipstick|makeup|card ?holder|card ?case|wallet|clamp|sensor|\btracker\b|hanger|garment bag|(two|three)-piece suit|tuxedo|\bsuit set\b|headband|scrunchie|hair ?clip|earring|necklace|bracelet|jewel|smartwatch|watch band|earmuff|balaclava|briefcase|slipper|\bski bib\b|\bbib\b|snow pant|ski pant|cover-?up|duffel bag|duffle bag|\bduffel\b(?!\s+coat)|weekender bag|suitcase|luggage|carry-?on|toiletry|dopp|cosmetic|laundry|shoe bag|dust bag|gift bag|storage bag|reusable bag|packing cube|organi[sz]er|bag strap|lens cloth|glasses case|sunglass(es)? case|umbrella stand|swim cap|bottle/i
+const NOT_APPAREL = /gift ?card|shoe shapers?|shoe trees?|wine tote|insulated (wine|lunch)|(frame|soft|hard|glasses|eyewear|sunglass(es)?) (case|pouch)|(glasses|eyewear|sunglass(es)?) (cord|chain|strap)|wristlet|e-?gift|gift pack|corp(orate)? |\(\d+ units?\)|\bsample\b|warranty|insurance|shipping protection|route package|donation|candle|\bmug\b|poster|sticker|keychain|key ?ring|\bcharm\b|iron-on patch|\bpatches\b|enamel pin|lapel pin|face mask|\bdog\b|\bpet\b|\bcat\b|blanket|pillow|towel|bedding|sheet set|duvet|cleaner|care kit|cleaning|repair kit|replacement|spare lens|\blaces\b|insole|\bfootbeds\b|deodor|lotion|perfume|fragrance|lipstick|makeup|card ?holder|card ?case|wallet|clamp|sensor|\btracker\b|hanger|garment bag|(two|three)-piece suit|tuxedo|\bsuit set\b|headband|scrunchie|hair ?clip|earring|necklace|bracelet|jewel|smartwatch|watch band|earmuff|balaclava|knit hood\b|briefcase|laptop sleeve|slipper|\bski bib\b|\bbib\b|snow pant|ski pant|cover-?up|duffel bag|duffle bag|\bduffel\b(?!\s+coat)|weekender bag|suitcase|luggage|carry-?on|toiletry|dopp|cosmetic|laundry|shoe bag|dust bag|gift bag|storage bag|reusable bag|packing cube|organi[sz]er|bag strap|lens cloth|glasses case|sunglass(es)? case|umbrella stand|swim cap|bottle/i
 // Multipacks and bundles only make sense for underwear and socks; elsewhere they distort the price.
 const PACK = /\b\d+[- ]?(pack|pk)\b|\bpack of \d|\bbundle\b|\bset of\b|gift set|\bduo\b|\btrio\b|\b\d+ ?[×x] /i
 const PACK_OK = new Set(['underwear', 'socks'])
@@ -33,7 +33,7 @@ const COAT = /\b(parka|puffer|down|insulated|overcoat|winter|duffle|duffel|peaco
 const HEELED = /\b(heel(ed)?s?|kitten|block|stiletto|platform)\b/i
 const KNIT_HAT = /\b(knit|wool|cashmere|cable|winter|fleece|pom|ribbed|beanie|merino|alpaca|mohair|fur|shearling|sherpa|earflaps?|trapper|aviator)\b/i
 const LIGHT_SCARF = /\b(silk|cotton|linen|modal|bandana|neckerchief|sarong|pareo|square|neck scarf|headscarf|lightweight|chiffon|voile|printed)\b/i
-const SPORT_SHOE = /\b(basketball|skate|football|soccer|cleats?|golf|spikes?|weightlift\w*|boxing|wrestling|bowling|futsal|track spike)\b/i
+const SPORT_SHOE = /\b(racing|harden vol(?:ume)?|basketball|skate|football|soccer|cleats?|golf|spikes?|weightlift\w*|boxing|wrestling|bowling|futsal|track spike)\b/i
 const TRAIL = /\b(trail|hiking|hiker|approach|gore-?tex|terrex|speedcross|x ultra|moab|trek\w*)\b/i
 
 // Garment words. `re` must match a whole word; order inside a family does not matter (the last word in the
@@ -161,6 +161,8 @@ function outer(c) {
   const t = c.ctx
   if (/\b(blazer|sport coat|suit jacket|tailored jacket)\b/i.test(t)) return 'blazer'
   const insulated = /\b(puffer|insulated|padded|quilted|down)\b/i.test(t)
+  // A plain "jacket" the retailer itself files under blazers ("Slim-Fit Jacket", H&M suits) is a suit jacket.
+  if (/^jackets?$/i.test(c.word) && /\bblazers\b/i.test(c.type) && !insulated) return 'blazer'
   if (c.brand === 'rains') return insulated ? 'coat' : 'rain-shell'
   if (has(RAIN, t) && !has(SOFTSHELL, t)) return 'rain-shell'
   // Expedition-wear brands: their jackets are winter coats unless clearly something lighter.
@@ -173,7 +175,7 @@ function shoes(c) {
   const t = c.ctx
   if (has(SPORT_SHOE, t)) return null
   if (has(TRAIL, t)) return 'trail-shoes'
-  if (/\b(loafer|derby|brogue|oxford shoe|boat shoe|dress shoe|heel|pump)\b/i.test(t)) return 'dress-shoes'
+  if (/\b(loafer|derby|brogue|oxford shoe|boat shoe|dress shoe|heel(?:ed)?|pump)\b/i.test(t)) return 'dress-shoes'
   return 'walking-shoes'
 }
 
