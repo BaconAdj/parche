@@ -1,55 +1,55 @@
 # Catalogue coverage (2026-12-16)
 
-11562 products from 114 brands. Rejected: 237.
+11565 products from 114 brands. Rejected: 237.
 
 | Piece | Women L/M/B | Men L/M/B |
 |---|---|---|
 | Sports bra | 4 / 41 / 20 | 0 / 0 / 0 |
-| Bra | 60 / 62 / 29 | 0 / 0 / 0 |
-| Swimwear | 55 / 37 / 32 | 39 / 21 / 22 |
-| Underwear | 95 / 32 / 22 | 118 / 28 / 6 |
-| Socks | 148 / 92 / 16 | 160 / 69 / 13 |
-| Sleepwear | 95 / 59 / 30 | 101 / 37 / 16 |
+| Bra | 59 / 63 / 29 | 0 / 0 / 0 |
+| Swimwear | 55 / 37 / 32 | 40 / 21 / 22 |
+| Underwear | 91 / 35 / 22 | 118 / 28 / 10 |
+| Socks | 150 / 90 / 16 | 160 / 69 / 13 |
+| Sleepwear | 95 / 60 / 29 | 102 / 37 / 16 |
 | Thermal base layer top | 21 / 10 / 12 | 11 / 21 / 17 |
 | Thermal leggings | 12 / 9 / 8 | 6 / 9 / 6 |
-| Rain jacket | 28 / 21 / 16 | 37 / 34 / 11 |
-| Warm coat | 69 / 129 / 68 | 68 / 92 / 44 |
+| Rain jacket | 27 / 22 / 14 | 37 / 34 / 11 |
+| Warm coat | 69 / 129 / 67 | 68 / 91 / 45 |
 | Blazer | 38 / 21 / 23 | 40 / 19 / 7 |
-| Light jacket | 156 / 144 / 66 | 160 / 138 / 61 |
-| Dress | 117 / 113 / 60 | 16 / 0 / 0 |
-| Workout top | 26 / 35 / 19 | 30 / 18 / 15 |
-| Workout leggings or shorts | 69 / 70 / 51 | 35 / 33 / 12 |
+| Light jacket | 155 / 146 / 66 | 159 / 139 / 61 |
+| Dress | 114 / 116 / 60 | 16 / 0 / 0 |
+| Workout top | 26 / 32 / 19 | 30 / 18 / 15 |
+| Workout leggings or shorts | 71 / 68 / 51 | 35 / 33 / 12 |
 | Linen shirt | 23 / 24 / 15 | 52 / 23 / 12 |
-| Button-up shirt | 143 / 69 / 65 | 146 / 84 / 49 |
-| Warm sweater | 137 / 243 / 55 | 130 / 197 / 61 |
-| Light knit | 172 / 179 / 58 | 129 / 127 / 48 |
-| Long-sleeve top | 166 / 72 / 20 | 137 / 61 / 19 |
-| T-shirt | 233 / 178 / 39 | 214 / 161 / 59 |
-| Jeans | 76 / 48 / 37 | 63 / 41 / 26 |
-| Shorts | 130 / 118 / 49 | 101 / 101 / 30 |
-| Skirt | 106 / 101 / 38 | 12 / 2 / 0 |
-| Lightweight trousers | 37 / 31 / 20 | 32 / 11 / 4 |
+| Button-up shirt | 142 / 69 / 65 | 145 / 85 / 49 |
+| Warm sweater | 143 / 240 / 54 | 134 / 193 / 62 |
+| Light knit | 171 / 181 / 57 | 126 / 130 / 48 |
+| Long-sleeve top | 166 / 71 / 20 | 137 / 61 / 19 |
+| T-shirt | 235 / 177 / 38 | 215 / 162 / 58 |
+| Jeans | 76 / 47 / 37 | 63 / 41 / 26 |
+| Shorts | 130 / 119 / 49 | 101 / 102 / 30 |
+| Skirt | 107 / 99 / 39 | 12 / 2 / 0 |
+| Lightweight trousers | 38 / 31 / 19 | 32 / 11 / 4 |
 | Warm trousers | 37 / 53 / 20 | 52 / 49 / 26 |
-| Everyday trousers | 217 / 136 / 53 | 185 / 125 / 35 |
+| Everyday trousers | 224 / 129 / 52 | 185 / 125 / 37 |
 | Hiking or trail shoes | 10 / 10 / 7 | 9 / 14 / 8 |
-| Boots | 89 / 59 / 22 | 33 / 54 / 15 |
-| Sandals | 74 / 27 / 21 | 32 / 14 / 9 |
-| Evening shoes | 63 / 28 / 17 | 36 / 15 / 8 |
-| Walking sneakers | 104 / 54 / 26 | 89 / 56 / 25 |
-| Daypack | 46 / 40 / 4 | 28 / 33 / 3 |
-| Day bag | 83 / 135 / 43 | 28 / 78 / 28 |
+| Boots | 90 / 55 / 25 | 32 / 51 / 19 |
+| Sandals | 76 / 25 / 21 | 31 / 14 / 9 |
+| Evening shoes | 65 / 26 / 17 | 36 / 15 / 8 |
+| Walking sneakers | 106 / 54 / 26 | 90 / 56 / 25 |
+| Daypack | 40 / 46 / 4 | 28 / 33 / 3 |
+| Day bag | 77 / 145 / 42 | 24 / 85 / 27 |
 | Sunglasses | 29 / 47 / 34 | 26 / 49 / 22 |
-| Umbrella | 11 / 5 / 12 | 11 / 3 / 10 |
-| Sun hat or cap | 62 / 92 / 47 | 30 / 96 / 47 |
-| Beanie | 41 / 112 / 23 | 39 / 84 / 29 |
-| Gloves | 26 / 46 / 12 | 21 / 35 / 12 |
-| Warm scarf | 61 / 93 / 27 | 38 / 48 / 16 |
+| Umbrella | 11 / 4 / 13 | 11 / 3 / 10 |
+| Sun hat or cap | 62 / 92 / 46 | 30 / 96 / 47 |
+| Beanie | 40 / 109 / 24 | 38 / 82 / 29 |
+| Gloves | 27 / 47 / 12 | 22 / 35 / 12 |
+| Warm scarf | 61 / 92 / 27 | 38 / 48 / 16 |
 | Light scarf or wrap | 27 / 30 / 11 | 9 / 3 / 3 |
 | Belt | 50 / 16 / 8 | 32 / 23 / 3 |
 
 ## Reliability
 
-Hidden if unconfirmed for: 10 days (9527 products), 30 days (2035 products).
+Hidden if unconfirmed for: 10 days (9530 products), 30 days (2035 products).
 Daily sweep: not active.
 Sold out and hidden: 5.
 Feeds that failed today (yesterday's products kept): www.summersalt.com, www.meriwool.com, bombas.com, wearpact.com, www.meundies.com, www.chubbiesshorts.com, vuoriclothing.com, www.rhone.com, www.gymshark.com, www.rainbowsandals.com (199 products).
@@ -57,23 +57,23 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 ## Brands
 
 - H&M: 416
-- Alo: 335
+- Alo: 337
 - LEMAIRE: 333
+- SKIMS: 293
 - Nike: 290
-- SKIMS: 289
-- Faherty: 287
 - FRAME: 287
+- Faherty: 286
 - UNIQLO: 280
-- Kotn: 270
-- Everlane: 267
-- Woolx: 257
+- Kotn: 267
+- Everlane: 265
+- Woolx: 256
 - Shan: 248
 - Kit and Ace: 247
-- Sunspel: 244
-- tentree: 241
-- Bluenotes: 238
+- Sunspel: 243
+- Bluenotes: 242
+- tentree: 240
 - Oak + Fort: 223
-- Outerknown: 213
+- Outerknown: 212
 - Summersalt: 199
 - STAUD: 189
 - Organic Basics: 182
@@ -90,15 +90,15 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - DUER: 138
 - The North Face: 133
 - Onia: 133
-- Tommy John: 131
+- Tommy John: 132
 - MOTHER: 125
-- Taylor Stitch: 123
+- Taylor Stitch: 124
 - adidas: 122
 - Outdoor Voices: 121
 - Frankies Bikinis: 119
 - Mack Weldon: 117
 - Topo Designs: 117
-- Lisa Says Gah: 115
+- Lisa Says Gah: 114
 - Faithfull the Brand: 111
 - Naadam: 110
 - Columbia: 105
@@ -111,10 +111,10 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - CDLP: 88
 - Larroudé: 87
 - Moose Knuckles: 86
+- Pajar: 84
 - Canada Goose: 83
-- Pajar: 83
-- Rothy's: 79
-- Vessi: 77
+- Rothy's: 78
+- Vessi: 78
 - Frank And Oak: 75
 - Allbirds: 69
 - Rouje: 62
@@ -125,7 +125,7 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 - Rudsak: 54
 - Cuyana: 52
 - BY FAR: 48
-- Duckworth: 44
+- Duckworth: 45
 - Banana Republic: 43
 - totes: 41
 - ThirdLove: 39
@@ -173,13 +173,12 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 ## Category audit
 
-28 products whose name names a different kind of garment than their piece.
+27 products whose name names a different kind of garment than their piece.
 
 - bag: Faherty — Cuyana for Faherty Suede Camina Bucket - Chocolate Brown
 - dress-shoes: OluKai — Kahakai - Trench Blue / Trench Blue
 - dress-shoes: OluKai — Moku Pae - Ash / Trench Blue
 - dress-shoes: OluKai — Moku Pae - Trench Blue / Off White
-- sleepwear: SKIMS — COTTON RIB LACE CAMI AND BOXER SET | LIGHT HEATHER GREY
 - sun-hat: Topo Designs — Topo Designs x TSPTR Snoopy Trucker — Red / White
 - tee: LEMAIRE — CHASUBLE IN DENIM
 - tee: Woolx — Junie V Neck - Duffel Bag
@@ -206,7 +205,7 @@ Feeds that failed today (yesterday's products kept): www.summersalt.com, www.mer
 
 ## Photo check
 
-11489 photos checked: 3 gone (products removed), 3928 could not be checked (left as is).
+11492 photos checked: 3 gone (products removed), 1150 could not be checked (left as is).
 - Nike — NikeSKIMS Filled Puffer Half-Zip Coaches Jacket — NSKM Obsidian
 - UNIQLO — Super Non Iron Stretch Slim Fit Shirt
 - UNIQLO — PEACE FOR ALL Graphic T-Shirt
