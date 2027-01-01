@@ -134,3 +134,22 @@ test('Nike: single-sport gear and team merchandise are skipped, everyday pieces 
   assert.equal(row('Nike', 'Volleyball Backpack (32L)'), null)
   assert.ok(row('Nike Heritage', 'Backpack 2.0 (23L)'))
 })
+
+test('columbia sale tiles take the labelled current price; ranges are still skipped', () => {
+  const tile = (pid, col, prices) => `<a class="chakra-link product css-1" data-masterpid="${pid}" data-testid="product-tile" aria-label="View Women's Trail Shoe" href="https://www.columbiasportswear.ca/en/p/womens-trail-shoe-${pid}.html?color=${col}"><img src="https://media.columbia.com/i/columbia/${pid}_${col}_f_tt?w=173"></a><p>Women's Trail Shoe</p>${prices}`
+  const sale = '<span>$ 160.00 CAD</span><span>current price $ 160.00 CAD</span><s>$ 200.00 CAD</s><span>original price $ 200.00 CAD</span>'
+  const range = '<span>$ 90.00 CAD - $ 120.00 CAD</span><span>current price $ 90.00 CAD - $ 120.00 CAD</span>'
+  const out = listingParsers.columbia('<div>' + tile('2148911', '050', sale) + tile('2148912', '010', '<span>$ 150.00 CAD</span>') + tile('2148913', '010', range))
+  assert.deepEqual(out.map(r => [r.productUrl.match(/(\d{7})/)[1], r.price]), [['2148911', 160], ['2148912', 150]])
+})
+
+test('lightweight and chore coats are light jackets; mesh and linen hoodies are light knits', async () => {
+  const { classify } = await import('./classify.mjs')
+  assert.equal(classify('Mens Lightweight Chore Coat - Stretch Cotton Twill - Black', 'Jackets', 'Andie'), 'light-jacket')
+  assert.equal(classify('Wool Car Coat', 'Coats', 'ASKET'), 'coat')
+  assert.equal(classify('Long Wool Coat', 'Coats', 'ZARA'), 'coat')
+  assert.equal(classify('Tech Linen Hoodie', 'Sweatshirts', 'Mack Weldon'), 'knit')
+  assert.equal(classify('Hooded mesh sweatshirt', 'Sweatshirts', 'Shan'), 'knit')
+  assert.equal(classify('Cashmere Hoodie', 'Sweaters', 'Naadam'), 'warm-knit')
+  assert.equal(classify('Fleece Hoodie', 'Sweatshirts', 'Reigning Champ'), 'warm-knit')
+})

@@ -37,12 +37,12 @@
   "title": "American Tradition Tee",
   "type": "",
   "gender": "men",
-  "price": 34,
+  "price": 23.8,
   "currency": "USD",
   "productUrl": "https://www.guess.com/en-us/guess-jeans/men/clothing/tops-and-t-shirts/american-tradition-tee-black/M4YI42K8FQ4-JBLK.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/M4YI42K8FQ4-JBLK",
   "text": "American Tradition Tee black https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2027-01-01"
  },
  {
   "source": "seed:guess",
@@ -97,12 +97,12 @@
   "title": "Chino straight pant",
   "type": "",
   "gender": "women",
-  "price": 158,
+  "price": 110.6,
   "currency": "USD",
   "productUrl": "https://www.guess.com/en-us/guess/women/clothing/bottoms/chino-straight-pant-black/W6BB40W5204-JBLK.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/W6BB40W5204-JBLK-ALTGHOST",
   "text": "Chino straight pant black https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2027-01-01"
  },
  {
   "source": "seed:guess",
@@ -277,12 +277,12 @@
   "title": "Fred Crewneck Wool Sweater",
   "type": "",
   "gender": "men",
-  "price": 74.86,
+  "price": 64.16,
   "currency": "USD",
   "productUrl": "https://www.guess.com/en-us/guess/men/clothing/knitwear/fred-crewneck-wool-sweater-black/M5RR36Z3LZ0-JBLK.html",
   "imageUrl": "https://img.guess.com/image/upload/f_auto,q_auto,fl_strip_profile,e_sharpen:50,dpr_1.4,fl_advanced_resize,fl_progressive,w_800,c_scale/v1/NA/Style/ECOMM/M5RR36Z3LZ0-JBLK",
   "text": "Fred Crewneck Wool Sweater black https://www.guess.ca/en/women/apparel/dresses/",
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2027-01-01"
  },
  {
   "source": "seed:guess",

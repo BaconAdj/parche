@@ -12,7 +12,8 @@
   "productUrl": "https://www.aritzia.com/us/en/product/essential-cashmere-relic-sweater/121652.html?color=28537",
   "imageUrl": "https://assets.aritzia.com/image/upload/c_crop,ar_1920:2623,g_south/q_auto,f_auto,dpr_auto,w_900/f26_a03_121652_28537_on_b",
   "text": "Essential Cashmere Relic Sweater Flashing Red",
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2026-12-15",
+  "unavailableSince": "2027-01-01"
  },
  {
   "source": "seed:aritzia",
@@ -22,12 +23,12 @@
   "title": "Bare Cashmere Renaissance Sweater",
   "type": "",
   "gender": "women",
-  "price": 148,
+  "price": 118.4,
   "currency": "USD",
   "productUrl": "https://www.aritzia.com/us/en/product/bare-cashmere-renaissance-sweater/135530.html?color=11420",
   "imageUrl": "https://assets.aritzia.com/image/upload/c_crop,ar_1920:2623,g_south/q_auto,f_auto,dpr_auto,w_900/f26_a03_135530_11420_on_b",
   "text": "Bare Cashmere Renaissance Sweater Light Birch",
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2027-01-01"
  },
  {
   "source": "seed:aritzia",
@@ -172,12 +173,12 @@
   "title": "Essential Cashmere Nuance Sweater",
   "type": "",
   "gender": "women",
-  "price": 178,
+  "price": 142.4,
   "currency": "USD",
   "productUrl": "https://www.aritzia.com/us/en/product/essential-cashmere-nuance-sweater/121780.html?color=37703",
   "imageUrl": "https://assets.aritzia.com/image/upload/c_crop,ar_1920:2623,g_south/q_auto,f_auto,dpr_auto,w_900/f26_a03_121780_37703_on_b",
   "text": "Essential Cashmere Nuance Sweater Admiral Navy",
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2027-01-01"
  },
  {
   "source": "seed:aritzia",

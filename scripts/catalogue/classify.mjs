@@ -154,6 +154,8 @@ function knit(c) {
   if (/\bponchos?\b/i.test(c.word) && has(RAIN, t)) return 'rain-shell'
   if (has(SLEEP, t)) return 'sleepwear'
   if (has(BASE, t)) return 'base-layer-top'
+  // A mesh or linen hoodie is a cool-weather layer, however hooded.
+  if (/\b(mesh|linen)\b/i.test(t) && !/\b(wool|cashmere|fleece|sherpa|alpaca|mohair)\b/i.test(t)) return 'knit'
   // Fine merino is a light knit; "merino wool" alone should not make it a heavy winter sweater.
   return has(WARM_KNIT, t.replace(/\bmerino wool\b/gi, 'merino').replace(/\bmerino\b/gi, '')) ? 'warm-knit' : 'knit'
 }
@@ -168,7 +170,8 @@ function outer(c) {
   // Expedition-wear brands: their jackets are winter coats unless clearly something lighter.
   if (['canada goose', 'moose knuckles'].includes(c.brand) && !/\b(windbreaker|fleece|lightweight|shirt|bomber|cardigan|knit)\b/i.test(t)) return 'coat'
   if (/\b(parkas?|puffers?|overcoats?|peacoats?)\b/i.test(c.word) || has(COAT, t)) return 'coat'
-  if (/\bcoats?\b/i.test(c.word) && !/\b(trench|shirt coat|rain|lab)\b/i.test(t)) return 'coat'
+  // A lightweight or chore coat is a layer, not winter protection.
+  if (/\bcoats?\b/i.test(c.word) && !/\b(trench|shirt coat|rain|lab|chore|lightweight)\b/i.test(t)) return 'coat'
   return 'light-jacket'
 }
 function shoes(c) {

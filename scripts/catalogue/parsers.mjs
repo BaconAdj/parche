@@ -114,8 +114,10 @@ export const listingParsers = {
       const [, rawName, url, pid, colour] = a
       const img = (s.match(new RegExp(`src="(https://media\\.columbia\\.com/i/columbia/${pid}_${colour}_f_[a-z]+)\\?`)) || [])[1]
       const text = s.replace(/<[^>]+>/g, '~').split('~').map(x => x.trim()).filter(Boolean)
-      const prices = [...new Set(text.filter(x => /^\$ [\d,.]+ CAD$/.test(x)))]
-      if (!img || prices.length !== 1 || text.some(x => /^- \$/.test(x))) continue
+      // A sale tile shows the struck-through price too; its labelled current price is the colour's own price.
+      const current = [...new Set(text.filter(x => /^current price \$ [\d,.]+ CAD$/.test(x)))]
+      const prices = current.length ? current : [...new Set(text.filter(x => /^\$ [\d,.]+ CAD$/.test(x)))]
+      if (!img || prices.length !== 1 || text.some(x => /^- \$|^current price .* - /.test(x))) continue
       const name = decode(rawName)
       if (KIDS.test(name)) continue
       out.push({ source: 'seed:columbia', brand: 'Columbia', id: `Columbia-p-${url.split('/p/')[1].split('?')[0]}-${colour}`, name, title: name, type: '', gender: detectGender(name, 'unisex'),
