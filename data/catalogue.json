@@ -779,15 +779,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w51220r-airlift-winter-warm-high-waist-legging-rich-bord",
+  "id": "alo-w51220r-airlift-winter-warm-high-waist-legging-winter-iv",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Airlift Winter Warm High-Waist Legging - Rich Bordeaux",
-  "price": 144,
+  "name": "Airlift Winter Warm High-Waist Legging - Winter Ivy",
+  "price": 100,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-rich-bordeaux",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51220R_06547_b1_s1_a40_dFA26_m241.jpg?v=1791580277",
+  "productUrl": "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-winter-ivy?variant=43591333118132",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51220R_05819_b1_s1_a1_1_m18.jpg?v=1732300273",
   "details": "Soft enough to curl up in, sculpting enough to sweat in, and chic enough to step out in.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -800,41 +800,10 @@
    "unknown"
   ],
   "colours": [
-   "purple"
+   "green"
   ],
   "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w51298r-airbrush-high-waist-heart-throb-legging-anthraci",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Airbrush High-Waist Heart Throb Legging - Anthracite/White",
-  "price": 134,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w51298r-airbrush-high-waist-heart-throb-legging-anthracite-white?variant=50661684380007",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51298R_06640_b2_s1_a1_dWT25_m191.jpg?v=1792515653",
-  "details": "It’s the legging that does it all.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "active-bottoms"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "white",
-   "grey"
-  ],
-  "styles": [
-   "understated"
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -863,39 +832,6 @@
   "colours": [
    "white",
    "green"
-  ],
-  "styles": [
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w51298r-airbrush-high-waist-heart-throb-legging-olive-tr",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Airbrush High-Waist Heart Throb Legging - Olive Tree/Black",
-  "price": 134,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w51298r-airbrush-high-waist-heart-throb-legging-olive-tree-black?variant=42542385463476",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51298R_05303_b1_s1_a1_1_m54.jpg?v=1707507287",
-  "details": "It’s the legging that does it all.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "active-bottoms"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black",
-   "brown",
-   "olive"
   ],
   "styles": [
    "statement",
@@ -935,16 +871,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w54184r-airlift-high-waist-sleek-legging-mushroom",
+  "id": "alo-w54172r-alosoft-high-waist-heart-throb-legging-pink-quar",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Airlift High-Waist Sleek Legging - Mushroom",
-  "price": 96,
+  "name": "Alosoft High-Waist Heart Throb Legging - Pink Quartz Heather/White",
+  "price": 93,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w54184r-airlift-high-waist-sleek-legging-mushroom?variant=43774129963188",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54184R_05498_b1_s1_a5_1_m54.jpg?v=1738703203",
-  "details": "Sculpt your silhouette with the Airlift Sleek Legging.",
+  "productUrl": "https://www.aloyoga.com/products/w54172r-alosoft-high-waist-heart-throb-legging-pink-quartz-heather-white",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54172R_06014_b1_s1_a6_m189.jpg?v=1744131163",
+  "details": "We’re in love.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "active-bottoms"
@@ -956,9 +892,11 @@
    "unknown"
   ],
   "colours": [
-   "brown"
+   "white",
+   "pink"
   ],
   "styles": [
+   "statement",
    "understated"
   ],
   "feed": "shopify",
@@ -987,6 +925,66 @@
   ],
   "colours": [
    "purple"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w5561r-high-waist-airlift-legging-seashell-blue",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "High-Waist Airlift Legging - Seashell Blue",
+  "price": 93,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-seashell-blue?variant=50661358567783",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_05442_b1_s1_a1_m161.jpg?v=1749473945",
+  "details": "They’re iconic for a reason.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "active-bottoms"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "blue"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w5766r-7-8-high-waist-airlift-legging-seashell-blue",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "7/8 High-Waist Airlift Legging - Seashell Blue",
+  "price": 93,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-seashell-blue",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218_6d84ccf5-548c-42b5-9570-7556057602fd.jpg?v=1749507086",
+  "details": "They’re iconic for a reason.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "active-bottoms"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "blue"
   ],
   "styles": [
    "understated"
@@ -7539,7 +7537,7 @@
   "name": "Stella Leggings - Ocean Cavern",
   "price": 180,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/warmest-merino-wool-womens-stella-leggings-ocean-cavern?variant=43862623092802",
+  "productUrl": "https://woolx.com/products/warmest-merino-wool-womens-stella-leggings-ocean-cavern?variant=43862623125570",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/stella-ocean.jpg?v=1790167819",
   "details": "Our All-Time Best-Selling Leggings! MEET STELLA Luxurious Warmth – Experience ultimate coziness with our warmest Merino wool fabric, designe",
   "checkedAt": "2027-01-01",
@@ -7630,7 +7628,7 @@
   "name": "Piper Pocket Leggings - Blue Pine",
   "price": 180,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/womens-merino-wool-piper-pocket-leggings-blue-pine?variant=43862734798914",
+  "productUrl": "https://woolx.com/products/womens-merino-wool-piper-pocket-leggings-blue-pine?variant=43862734831682",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/2_7bca6feb-6ba7-47dd-857e-7db654ad1492.jpg?v=1786554092",
   "details": "Perfect Outdoor / Ski Baselayer: Designed as the ultimate Merino wool baselayer for skiing, these leggings deliver unbeatable warmth and per",
   "checkedAt": "2027-01-01",
@@ -18186,35 +18184,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "rothy-s-classic-tote-bag-cheetah-stripe",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Rothy's",
-  "name": "The Classic Tote - Cheetah Stripe",
-  "price": 285,
-  "currency": "USD",
-  "productUrl": "https://rothys.com/products/classic-tote-bag-cheetah-stripe",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0877/4986/files/516_Classic_Tote_Cheetah_Stripe_Front_4554_1x1_shop.jpg?v=1795825358",
-  "details": "The Classic Tote in Cheetah Stripe Boxy, lightweight design in cheetah with red and white accent stripes, and a secure zipper closure.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "bag"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [],
-  "styles": [
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "rothy-s-onyx-sparkle-party-pouch",
   "gender": "women",
   "tier": "Quality",
@@ -18236,6 +18205,36 @@
    "unknown"
   ],
   "colours": [],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "rothy-s-the-bucket-bag-revelvet-black",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Rothy's",
+  "name": "The Bucket Bag - ReVelvet™ Black",
+  "price": 375,
+  "currency": "USD",
+  "productUrl": "https://rothys.com/products/the-bucket-bag-revelvet-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0877/4986/files/358_ReVelvet_Bucket_Bag_ReVelvet_Black_Front_4878_shop_18edcf3e-7a69-4529-b07b-d586ac671761.jpg?v=1788038073",
+  "details": "The Bucket Bag in ReVelvet™ Black Elevated design in black, a hidden magnetic closure for security, and studs along the body for some edge.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "bag"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
   "styles": [
    "understated"
   ],
@@ -19335,36 +19334,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "skims-nikeskims-accessories-essential-pouch-collegiate-blue",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "SKIMS",
-  "name": "NikeSKIMS ACCESSORIES ESSENTIAL POUCH | COLLEGIATE BLUE",
-  "price": 60,
-  "currency": "USD",
-  "productUrl": "https://www.skims.com/products/nikeskims-accessories-essential-pouch-collegiate-blue",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/NIKESKIMS-ACCESSORIES-IX0332-415-FLT-1_8b914655-c300-4deb-8a4a-8373a1ac87fa.jpg?v=1794337858",
-  "details": "Stay organized wherever you go.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "bag"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "blue"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "skims-nikeskims-accessories-fanny-pack-blue-eclipse",
   "gender": "unisex",
   "tier": "Quality",
@@ -19596,37 +19565,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "staud-foro-twist-lock-belted-bag-black",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "STAUD",
-  "name": "Foro Twist Lock Belted Bag | Black",
-  "price": 395,
-  "currency": "USD",
-  "productUrl": "https://staud.clothing/products/foro-twist-lock-belted-bag-black?variant=47608496881837",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/H27R4029VL-BLK-OS_1202_web.jpg?v=1793239825",
-  "details": "A perennial classic, the Foro Twist Lock Belted Bag is crafted from smooth Black vegetable-tanned cow leather.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "bag"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "staud-foro-twist-lock-belted-bag-latte",
   "gender": "women",
   "tier": "High-end",
@@ -19716,16 +19654,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "staud-maude-shoulder-bag-cream",
+  "id": "staud-hughes-beaded-frame-bag-year-of-the-goat",
   "gender": "women",
   "tier": "High-end",
   "brand": "STAUD",
-  "name": "Maude Shoulder Bag | Cream",
-  "price": 277,
+  "name": "Hughes Beaded Frame Bag | Year of the Goat",
+  "price": 395,
   "currency": "USD",
-  "productUrl": "https://staud.clothing/products/maude-shoulder-bag-cream?variant=43999964528813",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_MAUDESHOULDERBAG_CREAM_ECOM_1_edit.jpg?v=1749781495",
-  "details": "The Maude Shoulder Bag is the newest addition to the Maude family.",
+  "productUrl": "https://staud.clothing/products/hughes-beaded-frame-bag-year-of-the-goat?variant=47608493736109",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/H27R2049BD-YTG-OS_1.jpg?v=1797367601",
+  "details": "The Hughes Beaded Frame Bag features meticulous Year of the Goat beadwork.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "bag"
@@ -19737,11 +19675,9 @@
    "unknown"
   ],
   "colours": [
-   "white",
-   "cream"
+   "black"
   ],
   "styles": [
-   "polished",
    "understated"
   ],
   "feed": "shopify",
@@ -19809,16 +19745,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "staud-ollie-bag-black-1",
+  "id": "staud-tommy-beaded-bag-year-of-the-goat",
   "gender": "women",
   "tier": "High-end",
   "brand": "STAUD",
-  "name": "Ollie Bag | Black",
-  "price": 250,
+  "name": "Tommy Beaded Bag | Year of the Goat",
+  "price": 325,
   "currency": "USD",
-  "productUrl": "https://staud.clothing/products/ollie-bag-black-1?variant=44740773904557",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/products/STAUD_OLLIE_BAG_BLACK_FALL_22_ECOM_1.jpg?v=1669203311",
-  "details": "The Ollie Bag is a mini shoulder bag made out of polished leather.",
+  "productUrl": "https://staud.clothing/products/tommy-beaded-bag-year-of-the-goat?variant=47608506417325",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/H27R6001PB-YTG-OS_1.jpg?v=1797384727",
+  "details": "The limited-edition Tommy Beaded Bag is meticulously hand-beaded with an ornate Year of the Goat design.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "bag"
@@ -19833,7 +19769,36 @@
    "black"
   ],
   "styles": [
-   "polished",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "staud-tommy-beaded-large-pouch-year-of-the-goat",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "STAUD",
+  "name": "Tommy Beaded Large Pouch | Year of the Goat",
+  "price": 195,
+  "currency": "USD",
+  "productUrl": "https://staud.clothing/products/tommy-beaded-large-pouch-year-of-the-goat?variant=47608491278509",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/H27R2025BD-YTG-OS_1.jpg?v=1797367598",
+  "details": "The Tommy Beaded Large Pouch features exquisite glass beadwork showcasing the Year of the Goat.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "bag"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
    "understated"
   ],
   "feed": "shopify",
@@ -21650,35 +21615,6 @@
   ],
   "colours": [],
   "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "ridge-merino-clearance-womens-inversion-base-layer-leggings",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Ridge Merino",
-  "name": "CLEARANCE Women's Inversion Heavyweight Merino Wool Base Layer Bottoms — Bone Stripe/Black",
-  "price": 88,
-  "currency": "USD",
-  "productUrl": "https://ridgemerino.com/products/clearance-womens-inversion-base-layer-leggings?variant=45334320087149",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0650/3645/files/IMG_7941_1.jpg?v=1768515700",
-  "details": "Description Praised by GearLab for their \"superior warmth and comfort,\" our Women's Inversion Bottoms are made for the coldest days.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "base-layer-bottoms"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "polished",
-   "statement",
    "understated"
   ],
   "feed": "shopify",
@@ -24920,6 +24856,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-a1038u-cashmere-wool-harmony-earwarmer-ivory",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Cashmere Wool Harmony Earwarmer - Ivory",
+  "price": 64,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/a1038u-cashmere-wool-harmony-earwarmer-ivory",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1038U_03299_b1_s1_a91_dWT26.jpg?v=1793294110",
+  "details": "The Cashmere Wool Harmony Earwarmer is a cold weather essential with a luxe feel.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "beanie"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "white",
+   "cream"
+  ],
+  "styles": [
+   "polished",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-a1237u-sherpa-off-duty-cap-black",
   "gender": "unisex",
   "tier": "High-end",
@@ -26156,34 +26121,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "faherty-faherty-essential-beanie-bruschetta",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "Faherty",
-  "name": "Faherty Essential Beanie - Bruschetta",
-  "price": 24,
-  "currency": "USD",
-  "productUrl": "https://fahertybrand.com/products/faherty-essential-beanie-bruschetta?variant=43045734416453",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/FA25-FAHERTY-NonApparel-YC0161-615-FahertyEssentialBeanie-Bruschetta_FRONT_1_Web_89ae2390-693d-4374-b104-5e2dabe8b166.jpg?v=1755789043",
-  "details": "The perfect, everyday, no-frills beanie.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "beanie"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "red"
-  ],
-  "styles": [
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "faherty-faherty-essential-beanie-misty-rose",
   "gender": "unisex",
   "tier": "Quality",
@@ -26367,6 +26304,34 @@
    "brown"
   ],
   "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "faherty-womens-cashmere-beanie-black",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Faherty",
+  "name": "Women's Cashmere Beanie - Black",
+  "price": 118,
+  "currency": "USD",
+  "productUrl": "https://fahertybrand.com/products/womens-cashmere-beanie-black?variant=45409982316613",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/YC0390-001_Womens_Cashmere_Beanie_LD_FRONT_1_Web.jpg?v=1793393114",
+  "details": "A cold-weather staple made from a soft blend of wool and cashmere.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "beanie"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "polished",
    "understated"
   ],
   "feed": "shopify",
@@ -28333,6 +28298,34 @@
   "colours": [
    "olive",
    "green"
+  ],
+  "styles": [
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "outerknown-ok-knit-beanie-desert",
+  "gender": "unisex",
+  "tier": "Quality",
+  "brand": "Outerknown",
+  "name": "Ok Knit Beanie — Desert",
+  "price": 52,
+  "currency": "USD",
+  "productUrl": "https://www.outerknown.com/products/ok-knit-beanie-desert",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2445/4975/files/1940011_OKKnitBeanie_Desert_DSR_1902.jpg?v=1787681479",
+  "details": "A winter staple in classic colors to keep you feeling toasty all season long.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "beanie"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "brown",
+   "yellow"
   ],
   "styles": [
    "statement"
@@ -37815,6 +37808,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-a1229u-alo-malibu-low-boot-gravel",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "ALO Malibu Low Boot - Gravel",
+  "price": 275,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/a1229u-alo-malibu-low-boot-gravel",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1229U_05438_b1_s1_a1_dWT26_jpg.jpg?v=1792172122",
+  "details": "The ALO Malibu Low Boot brings cozy comfort to an easy, everyday style with a soft suede exterior and a plush wool-blend faux fur lining.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "boots"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "beige"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-a1272u-alo-malibu-tall-boot-black",
   "gender": "women",
   "tier": "High-end",
@@ -44229,6 +44251,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w9514r-airmesh-venus-bralette-soft-mulberry",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Airmesh Venus Bralette - Soft Mulberry",
+  "price": 28,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-soft-mulberry?variant=42542393393332",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573",
+  "details": "You’ll be wearing the Airmesh Venus Bralette on repeat.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "bra"
+  ],
+  "climates": [
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "purple"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w9557r-airlift-intrigue-bra-plum-kiss",
   "gender": "women",
   "tier": "High-end",
@@ -44289,6 +44340,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w9744r-alosoft-head-start-bra-athletic-heather-grey",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Alosoft Head Start Bra - Athletic Heather Grey",
+  "price": 40,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-athletic-heather-grey?variant=42865598595252",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_02910_b1_s1_a2_1_m184.jpg?v=1724271114",
+  "details": "Get an edge up on the competition in the Head Start Bra.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "bra"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "grey"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w9744r-alosoft-head-start-bra-toasted-almond",
   "gender": "women",
   "tier": "Quality",
@@ -44320,36 +44401,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w9772r-alosoft-highlight-bra-spearmint-heather",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Alosoft Highlight Bra - Spearmint Heather",
-  "price": 54,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w9772r-alosoft-highlight-bra-spearmint-heather?variant=50661374919015",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9772R_06337_b1_s1_a1_m91_cd438819-b865-479c-ad2a-eabf63ce5f4e.jpg?v=1748624808",
-  "details": "Consider the Highlight Bra a wardrobe staple.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "bra"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "green"
-  ],
-  "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-w9774r-alosoft-spotlight-bra-ballet-pink",
   "gender": "women",
   "tier": "Quality",
@@ -44375,38 +44426,6 @@
   ],
   "styles": [
    "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w9780r-airlift-suit-up-bra-spruce-green-white",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Airlift Suit Up Bra - Spruce Green/White",
-  "price": 61,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w9780r-airlift-suit-up-bra-spruce-green-white?variant=43774163845300",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9780R_06045_b1_s1_a1_1_m54.jpg?v=1739815731",
-  "details": "Ready for action.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "bra"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "white",
-   "green"
-  ],
-  "styles": [
-   "statement",
-   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -48965,33 +48984,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w4609r-glacier-puffer-black",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Glacier Puffer - Black",
-  "price": 288,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w4609r-glacier-puffer-black?variant=43591407599796",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4609R_01_b1_s1_a3_1_m206.jpg?v=1775150703",
-  "details": "Get a layered look without the extra layers.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "coat"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-w4609r-glacier-puffer-espresso",
   "gender": "women",
   "tier": "Quality",
@@ -49076,16 +49068,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w4701r-captivate-puffer-bone",
+  "id": "alo-w4670r-airlift-winter-warm-radiant-full-zip-jacket-navy",
   "gender": "women",
-  "tier": "Quality",
+  "tier": "Budget",
   "brand": "Alo",
-  "name": "Captivate Puffer - Bone",
-  "price": 248,
+  "name": "Airlift Winter Warm Radiant Full-Zip Jacket - Navy",
+  "price": 148,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w4701r-captivate-puffer-bone",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4701R_03040_b1_s1_a2_m207_6e74699e-4cf0-4e41-b107-603c69825b7d.jpg?v=1759785889",
-  "details": "The Captivate Puffer is designed to strike the perfect balance between weightless and warm.",
+  "productUrl": "https://www.aloyoga.com/products/w4670r-airlift-winter-warm-radiant-full-zip-jacket-navy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4670R_03842_b2_s1_a1_dWT26_m262.jpg?v=1797481815",
+  "details": "Consider this the layer you’ll live in.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "coat"
@@ -49094,7 +49086,35 @@
    "cold"
   ],
   "colours": [
-   "beige"
+   "navy",
+   "blue"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w4800r-faux-shearling-snowfall-cropped-jacket-java-brown",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Faux Shearling Snowfall Cropped Jacket - Java Brown",
+  "price": 268,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w4800r-faux-shearling-snowfall-cropped-jacket-java-brown",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4800R_08194_b1_s1_a20_dFA26_m143.jpg?v=1791398223",
+  "details": "The Faux Shearling Snowfall Cropped Jacket is a cropped layer with maximum impact.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "coat"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "brown"
   ],
   "styles": [
    "understated"
@@ -55393,6 +55413,35 @@
   "styles": [
    "polished",
    "relaxed"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "outerknown-the-woolaroo-cocoon-jacket-i1smkvjphk-resale",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Outerknown",
+  "name": "The Woolaroo Cocoon Jacket - Outerworn — Heather Olive",
+  "price": 275,
+  "currency": "USD",
+  "productUrl": "https://www.outerknown.com/products/the-woolaroo-cocoon-jacket-i1smkvjphk-resale?variant=55711837028536",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2445/4975/files/Outerknown_Woolaroo_Coccoon_Jacket_Heather_Olive_1_8bedcce3-be9d-4368-91d3-9e2cc4d64c9a.jpg?v=1798815254",
+  "details": "Cocoon in the warmth of real wool—then take flight, you beautiful butterfly, you… Indeed, wool fleece hits different.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "coat"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "olive",
+   "green"
+  ],
+  "styles": [
+   "polished",
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -63252,16 +63301,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w8332r-alo-softsculpt-halter-tennis-dress-candy-red-whit",
+  "id": "alo-w8338r-break-point-tennis-dress-candy-heart-pink",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "ALO Softsculpt Halter Tennis Dress - Candy Red/White",
-  "price": 96,
+  "name": "Alosoft Break Point Tennis Dress - Candy Heart Pink",
+  "price": 138,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w8332r-alo-softsculpt-halter-tennis-dress-candy-red-white?variant=50661372428647",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8332R_06335_b1_s1_a1_m161_c0d97cf2-a93c-4ed2-9f39-09f14908e304.jpg?v=1746114471",
-  "details": "Everything about ALO Softsculpt is just right.",
+  "productUrl": "https://www.aloyoga.com/products/w8338r-break-point-tennis-dress-candy-heart-pink",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8338R_06661_b1_s1_a1_m261.jpg?v=1768294896",
+  "details": "The Break Point Tennis Dress is a modern take on the classic active dress.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "dress"
@@ -63272,12 +63321,10 @@
    "unknown"
   ],
   "colours": [
-   "white",
-   "red"
+   "pink"
   ],
   "styles": [
-   "statement",
-   "understated"
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -64050,35 +64097,6 @@
   "styles": [
    "statement",
    "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "bluenotes-0532-62012609-button-front-mini-dress",
-  "gender": "women",
-  "tier": "Budget",
-  "brand": "Bluenotes",
-  "name": "Button-Front Mini Dress — Lt Pink",
-  "price": 5,
-  "currency": "CAD",
-  "productUrl": "https://www.bluenotes.com/products/0532-62012609-button-front-mini-dress?variant=46110632378565",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/053262012609-91.jpg?v=1776789109",
-  "details": "Woven.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "dress"
-  ],
-  "climates": [
-   "hot",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "pink"
-  ],
-  "styles": [
-   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -64995,6 +65013,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "everlane-f-drs-lxc-ls-mini-grey",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Everlane",
+  "name": "Open Back Mini Dress in Lush Cashmere | Sanderling Gray",
+  "price": 160,
+  "currency": "USD",
+  "productUrl": "https://www.everlane.com/products/f-drs-lxc-ls-mini-grey",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-06_F-DRS-LXC-LS-MINI-GREY_01.jpg?v=1795596263",
+  "details": "A back tie helps keep it in place, while loose sleeves gather at the wrists to balance the straight fit through the body.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "dress"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "grey"
+  ],
+  "styles": [
+   "polished",
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "everlane-f-drs-prb-cami-mini-blk",
   "gender": "women",
   "tier": "Quality",
@@ -65192,37 +65240,6 @@
   ],
   "styles": [
    "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "everlane-womens-viscose-knit-pleated-dress-dusty-rose",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Everlane",
-  "name": "The Knit Pleated Dress | Dusty Rose",
-  "price": 59,
-  "currency": "USD",
-  "productUrl": "https://www.everlane.com/products/womens-viscose-knit-pleated-dress-dusty-rose",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/5f7628d2_e94a.jpg?v=1753411714",
-  "details": "This fabric loosens up over time, we recommend sizing down for a more fitted look.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "dress"
-  ],
-  "climates": [
-   "hot",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "pink"
-  ],
-  "styles": [
-   "polished",
-   "relaxed",
-   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -72409,37 +72426,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "everlane-women-day-ballet-flat2-poppy",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Everlane",
-  "name": "The Day Ballet Flat | Poppy Red",
-  "price": 95,
-  "currency": "USD",
-  "productUrl": "https://www.everlane.com/products/women-day-ballet-flat2-poppy",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/234c9d41_a04f.jpg?v=1753411682",
-  "details": "Featuring a sculptural squarer toe and a higher throat line.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "dress-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "red"
-  ],
-  "styles": [
-   "polished",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "everlane-womens-gallery-pump-canvas",
   "gender": "women",
   "tier": "Quality",
@@ -72466,38 +72452,6 @@
   "styles": [
    "polished",
    "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "everlane-womens-gallery-sq-toe-flat-burgundy",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Everlane",
-  "name": "Gallery Square-Toe Flat | Burgundy",
-  "price": 107,
-  "currency": "USD",
-  "productUrl": "https://www.everlane.com/products/womens-gallery-sq-toe-flat-burgundy",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a4a18491_bdef.jpg?v=1775782808",
-  "details": "An easy soft square toe flat, it has a 0.5in heel, high coverage upper, and reconstituted Italian leather outsole.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "dress-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "red",
-   "burgundy"
-  ],
-  "styles": [
-   "polished",
-   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -74668,6 +74622,37 @@
   "maxAgeDays": 10
  },
  {
+  "id": "olukai-moku-pae-mens-shoes-black-rock",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Moku Pae - Black / Rock",
+  "price": 120,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/moku-pae-mens-shoes-black-rock",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10472-40RK-001.png?v=1797442276",
+  "details": "Named after the Hawaiian word for boat, the Moku Pae is built for ocean adventures.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "dress-shoes"
+  ],
+  "climates": [
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "polished",
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "olukai-moku-pae-mens-shoes-pavement-vintage-blue",
   "gender": "men",
   "tier": "Quality",
@@ -74723,39 +74708,6 @@
    "white",
    "blue",
    "grey"
-  ],
-  "styles": [
-   "polished",
-   "relaxed",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-nohea-moku-mens-sneakers-black",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "OluKai",
-  "name": "Nohea Moku - Black",
-  "price": 120,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/nohea-moku-mens-sneakers-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/products/10283_4040_001_M_NoheaMoku_BlkBlk.png?v=1762272335",
-  "details": "Named after the Hawaiian word for handsome, the Nohea Moku is designed to elevate the traditional boat shoe.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "dress-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black",
-   "sand"
   ],
   "styles": [
    "polished",
@@ -75309,16 +75261,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "rothy-s-womens-double-buckle-mary-jane-heel-black",
+  "id": "rothy-s-womens-block-heel-loafer-revelvet-dark-herringbone",
   "gender": "women",
   "tier": "Quality",
   "brand": "Rothy's",
-  "name": "The Double Buckle Mary Jane Heel - Black",
-  "price": 129,
+  "name": "The Block Heel Loafer - ReVelvet™ Dark Herringbone",
+  "price": 149,
   "currency": "USD",
-  "productUrl": "https://rothys.com/products/womens-double-buckle-mary-jane-heel-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0877/4986/files/431_DoubleBuckleMaryJaneHeel_Black_PrimaryOverhead_6557.jpg?v=1760981949",
-  "details": "The Double Buckle Mary Jane Heel in Black Soft, flexible upper in black knit with Rothy’s signature thread.",
+  "productUrl": "https://rothys.com/products/womens-block-heel-loafer-revelvet-dark-herringbone",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0877/4986/files/540_TheReVelvetBlockHeelLoafer_DarkHerringbone_PrimaryOverhead_5454.jpg?v=1790719710",
+  "details": "The Block Heel Loafer in ReVelvet™ Dark Herringbone Flexible upper in a dark brown herringbone pattern.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "dress-shoes"
@@ -75329,12 +75281,9 @@
    "hot",
    "unknown"
   ],
-  "colours": [
-   "black"
-  ],
+  "colours": [],
   "styles": [
-   "polished",
-   "understated"
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -87216,6 +87165,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-m3224r-scholar-crew-neck-sweater-bluestone",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Scholar Crew Neck Sweater - Bluestone",
+  "price": 198,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m3224r-scholar-crew-neck-sweater-bluestone?variant=42542418559156",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3224R_04352_b1_s3_a1_1_m93_70d81667-d8c1-42cd-ad91-bf594fa61658.jpg?v=1707779144",
+  "details": "Sweater weather, solved.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "knit"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "blue"
+  ],
+  "styles": [
+   "relaxed"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-m3224r-scholar-crew-neck-sweater-bluestone-womens",
   "gender": "unisex",
   "tier": "High-end",
@@ -87252,7 +87230,7 @@
   "name": "Scholar Cardigan Sweater - Black",
   "price": 138,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m3227r-scholar-cardigan-sweater-black-womens?variant=42545600430260",
+  "productUrl": "https://www.aloyoga.com/products/m3227r-scholar-cardigan-sweater-black-womens?variant=42545600561332",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3227R_01_b1_s1_a1_1_m54.jpg?v=1705981846",
   "details": "A classic piece you’ll wear constantly, the Scholar is knit from a soft, heavyweight cotton blend with just-right drape.",
   "checkedAt": "2027-01-01",
@@ -87285,6 +87263,36 @@
   "productUrl": "https://www.aloyoga.com/products/m3233r-mixmatch-rugby-sweatshirt-bone?variant=42542410662068",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3233R_03040_b1_s3_a1_1_m93.jpg?v=1707848382",
   "details": "Put your look in prep mode.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "knit"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "beige"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-m3233r-mixmatch-rugby-sweatshirt-bone-womens",
+  "gender": "unisex",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Mixmatch Rugby Sweatshirt - Bone",
+  "price": 108,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m3233r-mixmatch-rugby-sweatshirt-bone-womens?variant=42545596793012",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3233R_03040_b1_s1_a1_1_m125.jpg?v=1704951878",
+  "details": "Preppy in a cute way, the Mixmatch Rugby Sweatshirt has a sharp collar, a 3-button placket, dropped shoulders and ribbed cuffs.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "knit"
@@ -87452,64 +87460,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-u3031rg-accolade-crew-neck-pullover-azure-blue",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Accolade Crew Neck Pullover - Azure Blue",
-  "price": 138,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-azure-blue",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04830_b2_s1_a1_dSU26_m269.png?v=1781007239",
-  "details": "This best seller is cozy, comfortable, cute and done in classic neutrals and on-trend colors—each finished with a chrome ALO logo.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "knit"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "blue"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-u3031rg-accolade-crew-neck-pullover-azure-blue-mens",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Accolade Crew Neck Pullover - Azure Blue",
-  "price": 138,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-azure-blue-mens",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04830_b1_s1_a1_dSU26_m214.jpg?v=1780653411",
-  "details": "Cozy and comfortable with plenty of street cred, too, thanks to a chrome ALO logo on the chest and an on-trend offering of colors.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "knit"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "blue"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-u3031rg-accolade-crew-neck-pullover-paradise-pink",
   "gender": "unisex",
   "tier": "High-end",
@@ -87568,6 +87518,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w31047r-1-4-zip-go-time-pullover-white",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "1/4 Zip Go Time Pullover - White",
+  "price": 168,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w31047r-1-4-zip-go-time-pullover-white",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31047R_05594_b1_s1_a2_dSU26_m241.jpg?v=1780653877",
+  "details": "Lightweight, easy to wear, and endlessly versatile.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "knit"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "white"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w3295r-soho-pullover-athletic-heather-grey",
   "gender": "women",
   "tier": "Quality",
@@ -87597,15 +87576,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w3660r-cropped-1-4-zip-alumni-pullover-light-provence-bl",
+  "id": "alo-w3660r-cropped-1-4-zip-alumni-pullover-sunshine",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Cropped 1/4 Zip Alumni Pullover - Light Provence Blue",
+  "name": "Cropped 1/4 Zip Alumni Pullover - Sunshine",
   "price": 128,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3660r-cropped-1-4-zip-alumni-pullover-light-provence-blue",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3660R_0968_b1_s1_a1_dSP26_m18.jpg?v=1775047503",
+  "productUrl": "https://www.aloyoga.com/products/w3660r-cropped-1-4-zip-alumni-pullover-sunshine",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1406R_0967_b2_s1_a1_dSP26_m190_d872e057-34cd-4a16-9431-49c9778e542f.jpg?v=1773830842",
   "details": "Upgrade your coverup collection with the Cropped ¼ Zip Alumni Pullover, cut from cool crinkle woven fabric that’s perfect for to-and-from ye",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -87617,10 +87596,10 @@
    "unknown"
   ],
   "colours": [
-   "blue"
+   "yellow"
   ],
   "styles": [
-   "understated"
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -87684,16 +87663,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w3870r-ribbed-mesmerize-mock-neck-long-sleeve-ivory",
+  "id": "alo-w3847r-tennis-club-sweater-knit-cardigan-candy-red-white",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Ribbed Mesmerize Mock Neck Long Sleeve - Ivory",
-  "price": 88,
+  "name": "Tennis Club Sweater Knit Cardigan - Candy Red/White",
+  "price": 124,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3870r-ribbed-mesmerize-mock-neck-long-sleeve-ivory",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3870R_03299_b1_s1_a3_m207.jpg?v=1761865798",
-  "details": "Sporty meets chic with the Mesmerize Mock Neck Long Sleeve.",
+  "productUrl": "https://www.aloyoga.com/products/w3847r-tennis-club-sweater-knit-cardigan-candy-red-white?variant=50661343920487",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3847R_06335_b1_s1_a1_m91.jpg?v=1745838751",
+  "details": "This is not your grandpa’s cardigan: Cut to fit the female form with a roomy drape, it has dropped shoulders, a four-button front, ribbed cu",
   "checkedAt": "2027-01-01",
   "kinds": [
    "knit"
@@ -87705,9 +87684,11 @@
   ],
   "colours": [
    "white",
-   "cream"
+   "red"
   ],
   "styles": [
+   "relaxed",
+   "statement",
    "understated"
   ],
   "feed": "shopify",
@@ -87765,35 +87746,6 @@
   ],
   "colours": [
    "blue"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w3939r-washed-extreme-cropped-pullover-grey-sky-wash",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Washed Extreme Cropped Pullover - Grey Sky Wash",
-  "price": 68,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3939r-washed-extreme-cropped-pullover-grey-sky-wash?variant=43774118199476",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3939R_06024_b1_s1_a1_1_m230.jpg?v=1740505269",
-  "details": "Short, washed, and ultra-chic.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "knit"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "grey"
   ],
   "styles": [
    "understated"
@@ -102515,16 +102467,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "staud-linden-sweater-dino-fair-isle",
+  "id": "staud-giada-sweater-year-of-the-goat",
   "gender": "women",
   "tier": "High-end",
   "brand": "STAUD",
-  "name": "Linden Sweater | Dino Fair Isle",
-  "price": 395,
+  "name": "Giada Sweater | Year of the Goat",
+  "price": 450,
   "currency": "USD",
-  "productUrl": "https://staud.clothing/products/linden-sweater-dino-fair-isle?variant=47608334450861",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R3229WN-DIFI-XS_0762_web_bee7a908-8862-4d8c-b148-8467cb6d6b9a.jpg?v=1792458293",
-  "details": "The Linden Sweater showcases a playful Dino Fair Isle knit in a plush wool-nylon yarn, tailored with sporty raglan sleeves and a comfortable",
+  "productUrl": "https://staud.clothing/products/giada-sweater-year-of-the-goat?variant=47608583159981",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R3117WN-YOG-XS_0046_web.jpg?v=1797376202",
+  "details": "Playful and chic, the Giada Sweater features our Year of the Goat motif knitted in a cozy wool blend, finished with a classic crew neckline ",
   "checkedAt": "2027-01-01",
   "kinds": [
    "knit"
@@ -102534,7 +102486,9 @@
    "mild",
    "unknown"
   ],
-  "colours": [],
+  "colours": [
+   "black"
+  ],
   "styles": [
    "polished",
    "relaxed",
@@ -105050,7 +105004,7 @@
   "name": "Teddy Sweatshirt - Ecru",
   "price": 280,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/heavyweight-merino-wool-teddy-sweatshirt-ecru?variant=43869921771586",
+  "productUrl": "https://woolx.com/products/heavyweight-merino-wool-teddy-sweatshirt-ecru?variant=43869921869890",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/s1_eed3a962-e54f-4c61-960f-765c9b49b08d.jpg?v=1791977704",
   "details": "Heavyweight Warmth: Extra cozy merino wool fabric made for chilly days.",
   "checkedAt": "2027-01-01",
@@ -105234,7 +105188,7 @@
   "name": "Enzo 1/4 Zip - Duffel Bag",
   "price": 180,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/mens-relaxed-merino-enzo-1-4-zip-duffel-bag?variant=43869853941826",
+  "productUrl": "https://woolx.com/products/mens-relaxed-merino-enzo-1-4-zip-duffel-bag?variant=43869854072898",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/4_d535df46-7090-4388-bc01-38b865310635.jpg?v=1786548168",
   "details": "Refined comfort : Experience the unmatched softness of Merino Wool with a casual yet polished 1/4 zip style.",
   "checkedAt": "2027-01-01",
@@ -105410,7 +105364,7 @@
   "name": "Brooke 1/4 Zip - Purple Iris",
   "price": 155,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/womens-cold-weather-brooke-merino-1-4-zip-purple-iris?variant=43848532885570",
+  "productUrl": "https://woolx.com/products/womens-cold-weather-brooke-merino-1-4-zip-purple-iris?variant=43848532918338",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/small-2_17d206f9-e97c-4439-8019-85b5f5724beb.jpg?v=1787228445",
   "details": "Unmatched Warmth Without Bulk: Stay toasty on the slopes without feeling weighed down—perfect for layering under your ski jacket.",
   "checkedAt": "2027-01-01",
@@ -106926,16 +106880,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m4166r-vantage-nylon-ripstop-track-jacket-black",
+  "id": "alo-m3334r-takeaway-track-full-zip-jacket-rich-bordeaux",
   "gender": "men",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Vantage Nylon Ripstop Track Jacket - Black",
-  "price": 138,
+  "name": "Takeaway Track Full Zip Jacket - Rich Bordeaux",
+  "price": 188,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-black?variant=42865369448628",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_01_b1_s1_a1_1_m180.jpg?v=1736364034",
-  "details": "Light coverage and serious protection—that’s the Vantage Track Jacket.",
+  "productUrl": "https://www.aloyoga.com/products/m3334r-takeaway-track-full-zip-jacket-rich-bordeaux",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3334R_06547_b1_s1_a2_dFA26_m214_1.jpg?v=1791376059",
+  "details": "The Takeaway Track Full Zip Jacket is the style every closet needs.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "light-jacket"
@@ -106945,7 +106899,7 @@
    "unknown"
   ],
   "colours": [
-   "black"
+   "purple"
   ],
   "styles": [
    "understated"
@@ -107145,6 +107099,34 @@
   ],
   "styles": [
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-u4012r-sherpa-trench-chai-latte",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Oversized Sherpa Trench - Chai Latte",
+  "price": 298,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/u4012r-sherpa-trench-chai-latte",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_06660_b1_s1_a2_m242.jpg?v=1775148303",
+  "details": "The easiest way to elevate a simple winter outfit? Throw the Oversized Sherpa Trench on top.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "light-jacket"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "relaxed"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -107383,34 +107365,6 @@
   "currency": "USD",
   "productUrl": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone?variant=50661711511911",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627",
-  "details": "Done in sherpa with quilted patches at the pockets, elbows and back, this bomber jacket is, well, the bomb.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "light-jacket"
-  ],
-  "climates": [
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w4530r-sherpa-edge-bomber-java-brown",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Sherpa Edge Bomber - Java Brown",
-  "price": 228,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-java-brown",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_08194_b2_s1_a1_dFA26_m18_1.jpg?v=1791353713",
   "details": "Done in sherpa with quilted patches at the pockets, elbows and back, this bomber jacket is, well, the bomb.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -111921,7 +111875,7 @@
   "name": "Legend Sweater Overshirt - Rain Cloud Twill",
   "price": 149,
   "currency": "USD",
-  "productUrl": "https://fahertybrand.com/products/legend-sweater-overshirt-rain-cloud-twill?variant=44157258432581",
+  "productUrl": "https://fahertybrand.com/products/legend-sweater-overshirt-rain-cloud-twill?variant=44157258465349",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Womens-WKF2530-AIW-LegendSweaterOvershirt-RainCloudTwill_OM_ALT_2_Web.jpg?v=1769270884",
   "details": "Often imitated, never duplicated.",
   "checkedAt": "2027-01-01",
@@ -112209,7 +112163,7 @@
   "name": "Teton Valley Deck Jacket - Dark Steel Charcoal Herringbone",
   "price": 249,
   "currency": "USD",
-  "productUrl": "https://fahertybrand.com/products/teton-valley-deck-jacket-dark-steel-charcoal-herringbone?variant=43712311885893",
+  "productUrl": "https://fahertybrand.com/products/teton-valley-deck-jacket-dark-steel-charcoal-herringbone?variant=43712312016965",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/HO25-FAHERTY-Mens-MOH2534-DLH-TetonValleyDeckJacket-DarkSteelCharcoalHerringbone_OM_EDITORIAL_1_Web.jpg?v=1768243572",
   "details": "Originally designed to keep sailors warm against brutal winds on open seas, we’ve updated the classic with a durable outer shell, a warm lin",
   "checkedAt": "2027-01-01",
@@ -112395,6 +112349,32 @@
   "colours": [
    "cream"
   ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "frame-the-harrington-jacket-we26wja006-sgmt",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "FRAME",
+  "name": "The Harrington Jacket -- Sage Mist",
+  "price": 698,
+  "currency": "USD",
+  "productUrl": "https://frame-store.com/products/the-harrington-jacket-we26wja006-sgmt",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2259/1799/files/WE26WJA006_SGMT_PCK_Front.jpg?v=1795625533",
+  "details": "THE HARRINGTON JACKET",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "light-jacket"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [],
   "styles": [
    "understated"
   ],
@@ -112596,35 +112576,6 @@
   ],
   "styles": [
    "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "frame-the-teddy-bomber-camel",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "FRAME",
-  "name": "The Teddy Bomber -- Camel",
-  "price": 359,
-  "currency": "USD",
-  "productUrl": "https://frame-store.com/products/the-teddy-bomber-camel",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2259/1799/files/WP26WJA007-CAML_jacket-front-packshot-image.jpg?v=1762829055",
-  "details": "The Teddy Bomber is crafted from plush faux shearling, featuring a front zip, double pockets, and a fully lined design with a traditional fi",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "light-jacket"
-  ],
-  "climates": [
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "sand",
-   "brown"
-  ],
-  "styles": [
    "understated"
   ],
   "feed": "shopify",
@@ -119270,15 +119221,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "outerknown-the-woolaroo-jacket-heather-natural",
+  "id": "outerknown-the-woolaroo-jacket-na3efkdonm-resale",
   "gender": "men",
   "tier": "High-end",
   "brand": "Outerknown",
-  "name": "The Woolaroo Jacket — Heather Natural",
-  "price": 298,
+  "name": "The Woolaroo Jacket - Outerworn — Mid Heather Grey",
+  "price": 235,
   "currency": "USD",
-  "productUrl": "https://www.outerknown.com/products/the-woolaroo-jacket-heather-natural",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2445/4975/files/1510120_The_Wollaroo_Jacket_HTN_9837.jpg?v=1728322644",
+  "productUrl": "https://www.outerknown.com/products/the-woolaroo-jacket-na3efkdonm-resale?variant=55711836537016",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2445/4975/files/1510120_The_Woolaroo_Jacket_MHG_0696_43941981-7b9f-4a76-b064-8c5fb9f634b2.jpg?v=1798815249",
   "details": "The industry uses plastic, we use wool.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -119289,12 +119240,10 @@
    "unknown"
   ],
   "colours": [
-   "white",
    "grey"
   ],
   "styles": [
    "polished",
-   "relaxed",
    "understated"
   ],
   "feed": "shopify",
@@ -131840,7 +131789,7 @@
   "name": "Laguna Linen Relaxed Shirt - Blue Fog",
   "price": 114,
   "currency": "USD",
-  "productUrl": "https://fahertybrand.com/products/laguna-linen-relaxed-shirt-blue-fog?variant=42479627108421",
+  "productUrl": "https://fahertybrand.com/products/laguna-linen-relaxed-shirt-blue-fog?variant=42479627173957",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Womens-WWU2507-BFO-LagunaLinenRelaxedShirt-BlueFog_OM_EDITORIAL_2_Web.jpg?v=1769276728",
   "details": "Designed by master shirtmakers with a focus on effortless style, the Laguna Linen Shirt is lightweight, breathable, and built to last.",
   "checkedAt": "2027-01-01",
@@ -135888,16 +135837,46 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w31252r-semi-sheer-oasis-boxy-long-sleeve-java-brown-hea",
+  "id": "alo-w3601r-alosoft-crop-finesse-long-sleeve-olive-tree",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Semi-Sheer Oasis Boxy Long Sleeve - Java Brown Heather",
+  "name": "Alosoft Crop Finesse Long Sleeve - Olive Tree",
   "price": 78,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w31252r-semi-sheer-oasis-boxy-long-sleeve-java-brown-heather",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31252R_08197_b1_s1_a30_dFA26_m241.jpg?v=1789617446",
-  "details": "She's cool, she's chic, and she's a capsule closet favorite.",
+  "productUrl": "https://www.aloyoga.com/products/w3601r-alosoft-crop-finesse-long-sleeve-olive-tree",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3601R_05279_b2_s1_a1_dSP26_m262.jpg?v=1770192009",
+  "details": "From warm-up to workout to lounge, the Alosoft Crop Finesse Long Sleeve has your back.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "long-sleeve-top"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "olive",
+   "green"
+  ],
+  "styles": [
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w3742r-cashmere-plush-waffle-cropped-long-sleeve-espress",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Cashmere Plush Waffle Cropped Long Sleeve - Espresso",
+  "price": 298,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w3742r-cashmere-plush-waffle-cropped-long-sleeve-espresso?variant=43766284157108",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3742R_04064_b1_s1_a1_1_m54_3303fc66-2f27-4418-b2d1-c9736d2622bd.jpg?v=1738277539",
+  "details": "Movie marathons, grocery runs, road trips up the coast… It’s all cozier in this 100 percent cashmere waffle-knit top.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "long-sleeve-top"
@@ -135911,21 +135890,21 @@
    "brown"
   ],
   "styles": [
-   "relaxed"
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w3781r-ribbed-sea-coast-long-sleeve-black",
+  "id": "alo-w3781r-ribbed-sea-coast-long-sleeve-ivory",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Ribbed Sea Coast Long Sleeve - Black",
+  "name": "Ribbed Sea Coast Long Sleeve - Ivory",
   "price": 74,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_01_b1_s1_a1_dSU26_m54_d2d9f108-efaa-4292-a9db-d84c9bd4e60a.jpg?v=1772063194",
+  "productUrl": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-ivory",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_03299_b1_s1_a4_dWT26_m262.jpg?v=1792703383",
   "details": "There’s soft, and there’s Sea Coast—it’s our newest fabric, and it’s so soft it’s almost silky.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -135937,36 +135916,8 @@
    "unknown"
   ],
   "colours": [
-   "black"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w3781r-ribbed-sea-coast-long-sleeve-light-cocoa",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Ribbed Sea Coast Long Sleeve - Light Cocoa",
-  "price": 74,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-light-cocoa?variant=50661487870311",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_06206_b1_s1_a2_m18.jpg?v=1758528774",
-  "details": "There’s soft, and there’s Sea Coast—it’s our newest fabric, and it’s so soft it’s almost silky.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "long-sleeve-top"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "brown"
+   "white",
+   "cream"
   ],
   "styles": [
    "understated"
@@ -145969,7 +145920,8 @@
   ],
   "colours": [],
   "styles": [
-   "relaxed"
+   "relaxed",
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -148296,6 +148248,34 @@
   "maxAgeDays": 10
  },
  {
+  "id": "woolx-womens-all-season-long-sleeve-merino-millie-top",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Woolx",
+  "name": "Millie Long Sleeve - Duffel Bag",
+  "price": 110,
+  "currency": "USD",
+  "productUrl": "https://woolx.com/products/womens-all-season-long-sleeve-merino-millie-top?variant=43906294054978",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/s1_d9801a7f-5337-4f6d-aa9b-9cad53d832ab.jpg?v=1795464959",
+  "details": "Incredibly Soft Merino Wool – Buttery-smooth and breathable, this top feels amazing against your skin—never itchy, always cozy.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "long-sleeve-top"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "green"
+  ],
+  "styles": [
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "woolx-womens-best-merino-wool-long-sleeve-remi-top",
   "gender": "women",
   "tier": "High-end",
@@ -148344,36 +148324,6 @@
   ],
   "colours": [
    "green"
-  ],
-  "styles": [
-   "polished",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "woolx-womens-ribbed-henley-merino-reese-beet-red",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Woolx",
-  "name": "Reese Ribbed Henley - Beet Red",
-  "price": 140,
-  "currency": "USD",
-  "productUrl": "https://woolx.com/products/womens-ribbed-henley-merino-reese-beet-red?variant=43848536752194",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/small-1_72ddd90f-5e7e-4ded-98fc-28f57ea1831c.jpg?v=1786733170",
-  "details": "Merino Ribbed Henley for Women: Made from premium ribbed Merino wool for warmth and comfort.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "long-sleeve-top"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "red"
   ],
   "styles": [
    "polished",
@@ -148443,6 +148393,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w4939r-femme-alpha-shell-jacket-black",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Femme Alpha Shell Jacket - Black",
+  "price": 338,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w4939r-femme-alpha-shell-jacket-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4939R_01_b1_s1_a4_dWT26_m174.jpg?v=1791890199",
+  "details": "The Femme Alpha Shell Jacket pairs high-performance function with a relaxed, modern silhouette.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "rain-shell"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w4939r-femme-alpha-shell-jacket-espresso",
   "gender": "women",
   "tier": "High-end",
@@ -148465,6 +148445,67 @@
   ],
   "colours": [
    "brown"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w4939r-femme-alpha-shell-jacket-frosted-pearl",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Femme Alpha Shell Jacket - Frosted Pearl",
+  "price": 338,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w4939r-femme-alpha-shell-jacket-frosted-pearl",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4939R_06882_b2_s1_a1_dWT26_m18.jpg?v=1793001466",
+  "details": "The Femme Alpha Shell Jacket pairs high-performance function with a relaxed, modern silhouette.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "rain-shell"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "pink"
+  ],
+  "styles": [
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w4939r-femme-alpha-shell-jacket-navy",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Femme Alpha Shell Jacket - Navy",
+  "price": 338,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w4939r-femme-alpha-shell-jacket-navy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4939R_03842_b1_s1_a1_dWT26_m271.jpg?v=1791890396",
+  "details": "The Femme Alpha Shell Jacket pairs high-performance function with a relaxed, modern silhouette.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "rain-shell"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "navy",
+   "blue"
   ],
   "styles": [
    "understated"
@@ -154816,64 +154857,6 @@
   ]
  },
  {
-  "id": "olukai-hamani-hulu-mens-mule-slippers-dark-shadow",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Hāmani Hulu - Dark Shadow",
-  "price": 120,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/hamani-hulu-mens-mule-slippers-dark-shadow",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10542_6C6C_001_M_HAMANIHULU_DkShadowDkShadow.png?v=1754931965",
-  "details": "Find the perfect balance between the sophisticated style of a loafer and the wearable ease of a mule.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "mild"
-  ],
-  "colours": [
-   "green"
-  ],
-  "styles": [
-   "polished",
-   "relaxed",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-ho-opio-malua-womens-beach-sandals-pink-sand-pink-cop",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "OluKai",
-  "name": "Ho‘ōpio Mālua - Pink Sand / Pink Copper",
-  "price": 80,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/ho-opio-malua-womens-beach-sandals-pink-sand-pink-copper",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20560-ND6F-001.png?v=1787678898",
-  "details": "Beach day ready and everything in between, the Ho‘ōpio Mālua is a versatile sandal designed for comfort, style, and performance.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "sand",
-   "pink"
-  ],
-  "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "olukai-honu-womens-leather-beach-sandals-green-olive",
   "gender": "unisex",
   "tier": "High-end",
@@ -154906,16 +154889,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-imaka-eddie-mens-beach-sandals-navy-hawaiian-blue",
+  "id": "olukai-hoolu-mens-beach-sandals-black-black",
   "gender": "men",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "‘Imaka Eddie - Navy / Hawaiian Blue",
+  "name": "Ho‘olu - Black / Black",
   "price": 90,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/imaka-eddie-mens-beach-sandals-navy-hawaiian-blue",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10463_54HW_001_M_Imaka_TrenchBlueOceanBlue.png?v=1795640505",
-  "details": "Built for an active shore-to-street lifestyle, the ʻImaka combines athletic-inspired performance, durable construction, and lasting comfort.",
+  "productUrl": "https://olukai.com/products/hoolu-mens-beach-sandals-black-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10606-4040-001.png?v=1797876630",
+  "details": "Soft underfoot and tough on the ground, the Ho‘olu pairs plush cushioning with dependable traction in a classic three-point sandal.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
@@ -154925,8 +154908,7 @@
    "mild"
   ],
   "colours": [
-   "navy",
-   "blue"
+   "black"
   ],
   "styles": [
    "understated"
@@ -154935,16 +154917,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-imaka-eddie-womens-beach-sandals-navy-hawaiian-blue",
-  "gender": "women",
+  "id": "olukai-hoolu-mens-beach-sandals-brown-koa-brown-koa",
+  "gender": "men",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "‘Imaka Eddie - Navy / Hawaiian Blue",
+  "name": "Ho‘olu - Brown Koa / Brown Koa",
   "price": 90,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/imaka-eddie-womens-beach-sandals-navy-hawaiian-blue",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20439_54HW_001_W_Imaka_TrenchBlueOceanBlue_127496c1-fe08-4051-b35a-4e7841cd4492.png?v=1795640421",
-  "details": "Designed to keep pace with her shore-to-street lifestyle, the ʻImaka combines athletic-inspired performance, durable construction, and all-d",
+  "productUrl": "https://olukai.com/products/hoolu-mens-beach-sandals-brown-koa-brown-koa",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10606-BKBK-001.png?v=1797877242",
+  "details": "Soft underfoot and tough on the ground, the Ho‘olu pairs plush cushioning with dependable traction in a classic three-point sandal.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
@@ -154954,11 +154936,202 @@
    "mild"
   ],
   "colours": [
-   "navy",
-   "blue"
+   "brown"
   ],
   "styles": [
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-hoolu-slide-mens-slide-sandals-black-black",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ho‘olu Slide - Black / Black",
+  "price": 90,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/hoolu-slide-mens-slide-sandals-black-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10607-4040-001.png?v=1797878932",
+  "details": "Give your feet a break without losing your grip.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-hoolu-slide-mens-slide-sandals-tapa-tapa",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ho‘olu Slide - Tapa / Tapa",
+  "price": 90,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/hoolu-slide-mens-slide-sandals-tapa-tapa",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10607-2020-001.png?v=1797877331",
+  "details": "Give your feet a break without losing your grip.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-hoolu-slide-womens-slide-sandals-black-black",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ho‘olu Slide - Black / Black",
+  "price": 90,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/hoolu-slide-womens-slide-sandals-black-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20588-4040-001.png?v=1797881865",
+  "details": "Give your feet instant relief with the Ho‘olu Slide.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-hoolu-slide-womens-slide-sandals-tapa-tapa",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ho‘olu Slide - Tapa / Tapa",
+  "price": 90,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/hoolu-slide-womens-slide-sandals-tapa-tapa",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20588-2020-001.png?v=1797881579",
+  "details": "Give your feet instant relief with the Ho‘olu Slide.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-hoopio-malua-womens-beach-sandals-tapa-gold",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ho‘ōpio Maluā - Tapa / Gold",
+  "price": 80,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/hoopio-malua-womens-beach-sandals-tapa-gold",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20560-20GL-001.png?v=1797440896",
+  "details": "Beach day ready and everything in between, the Ho‘ōpio Mālua is a versatile sandal designed for comfort, style, and performance.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-kanani-vario-womens-sandals-bright-white-warm-sand",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "OluKai",
+  "name": "Kanani Vario - Bright White / Warm Sand",
+  "price": 140,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/kanani-vario-womens-sandals-bright-white-warm-sand",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20572_WBWV_001_W_KANANIVARIO_BrightWhiteWarmSand.png?v=1769718666",
+  "details": "From carefree mornings on the coast to evenings in the city, Kanani Vario delivers a polished aesthetic with everyday comfort.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "white",
+   "sand"
+  ],
+  "styles": [
+   "polished",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-kanani-vario-womens-sandals-sahara-warm-sand",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "OluKai",
+  "name": "Kanani Vario - Sahara / Warm Sand",
+  "price": 140,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/kanani-vario-womens-sandals-sahara-warm-sand",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20572_FMWV_001_W_KANANIVARIO_SaharaWarmSand.png?v=1769799679",
+  "details": "From carefree mornings on the coast to evenings in the city, Kanani Vario delivers a polished aesthetic with everyday comfort.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "sand"
+  ],
+  "styles": [
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -155068,16 +155241,44 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-lolii-mens-mule-slippers-black-dark-java",
+  "id": "olukai-mea-ola-lauhala-mens-leather-sandals-toffee",
   "gender": "men",
   "tier": "High-end",
   "brand": "OluKai",
-  "name": "Lōli‘i - Black / Dk Java",
-  "price": 140,
+  "name": "Mea Ola Lauhala - Toffee / Toffee",
+  "price": 150,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/lolii-mens-mule-slippers-black-dark-java",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10563_4048_001_M_Loli_i_BlackDarkJava.png?v=1790090822",
-  "details": "Lōli‘i puts a refined spin on laid-back comfort.",
+  "productUrl": "https://olukai.com/products/mea-ola-lauhala-mens-leather-sandals-toffee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10602_3333_001_M_MEAOLALAUHALA_ToffeeToffee.png?v=1777494012",
+  "details": "The Mea Ola Lauhala places a premium on craftsmanship.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "polished"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-ohana-mens-beach-sandals-raw-clay-black",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "‘Ohana - Raw Clay / Black",
+  "price": 80,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/ohana-mens-beach-sandals-raw-clay-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10110_RC40_001_M__OHANA_RawClayBlack.png?v=1798583555",
+  "details": "In Hawai‘i, 'ohana means more than just immediate family.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
@@ -155090,93 +155291,6 @@
    "black"
   ],
   "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-lolii-mens-mule-slippers-clay-tan",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Lōli‘i - Clay / Tan",
-  "price": 140,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/lolii-mens-mule-slippers-clay-tan",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10563_1034_001_M_LOLII_ClayTan.png?v=1785358405",
-  "details": "Lōli‘i puts a refined spin on laid-back comfort.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "mild"
-  ],
-  "colours": [
-   "sand"
-  ],
-  "styles": [
-   "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-mea-ola-mano-mens-leather-beach-sandals-mustang-tan",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Mea Ola Mano - Mustang / Tan",
-  "price": 140,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/mea-ola-mano-mens-leather-beach-sandals-mustang-tan",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10575_1334_001_M_MeaOlaMano_MustangTan_816c30fa-603a-4322-87e5-8559c0f8a1d6.png?v=1758929357",
-  "details": "Designed for those who value true craftsmanship, the Mea Ola Mano features hand-woven leather detailing inspired by Polynesian canoe lashing",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "sand"
-  ],
-  "styles": [
-   "polished",
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-mea-ola-mens-leather-beach-sandals-black",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Mea Ola - Black",
-  "price": 140,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/mea-ola-mens-leather-beach-sandals-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/products/10138_4040_001_M_MeaOla_BlkBlk.png?v=1762272245",
-  "details": "The Mea Ola sandal draws inspiration from the rich heritage of Polynesian navigators, paying homage to their sophisticated canoe-building te",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "black",
-   "sand"
-  ],
-  "styles": [
-   "polished",
    "relaxed",
    "understated"
   ],
@@ -155212,15 +155326,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-ohana-womens-beach-sandals-white-island-chain",
+  "id": "olukai-ohana-womens-beach-sandals-black-pua",
   "gender": "women",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "‘Ohana - White / Island Chain",
+  "name": "‘Ohana - Black / Pua",
   "price": 80,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/ohana-womens-beach-sandals-white-island-chain",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20110_4RJC_001_W_Ohana_WhiteIslandChain.png?v=1782723633",
+  "productUrl": "https://olukai.com/products/ohana-womens-beach-sandals-black-pua",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20110_40ZA_001_W__OHANA_BlackPua.png?v=1798584688",
   "details": "In Hawai‘i, 'ohana means more than just immediate family.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -155231,7 +155345,7 @@
    "mild"
   ],
   "colours": [
-   "white"
+   "black"
   ],
   "styles": [
    "relaxed",
@@ -155241,68 +155355,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-pupu-mua-womens-leather-mule-slippers-tapa",
+  "id": "olukai-ohana-womens-beach-sandals-blue-spruce-black",
   "gender": "women",
-  "tier": "High-end",
+  "tier": "Quality",
   "brand": "OluKai",
-  "name": "Pūpū Mua - Tapa",
-  "price": 130,
+  "name": "‘Ohana - Blue Spruce / Black",
+  "price": 80,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/pupu-mua-womens-leather-mule-slippers-tapa",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/products/20476_2020_001_W_PupuMua_TapTap.png?v=1762282185",
-  "details": "Sliding into our Pūpū Mua slipper feels like wrapping yourself in your coziest throw blanket.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "mild"
-  ],
-  "colours": [],
-  "styles": [
-   "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-pupu-mua-womens-leather-mule-walnut-tan",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Pūpū Mua - Walnut / Tan",
-  "price": 130,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/pupu-mua-womens-leather-mule-walnut-tan",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/SKU-COLORCODE-002.png?v=1790791635",
-  "details": "Sliding into our Pūpū Mua scuff slipper feels a lot like sliding under your coziest throw blanket.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "mild"
-  ],
-  "colours": [
-   "sand"
-  ],
-  "styles": [
-   "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-southshore-eddie-womens-leather-beach-sandals-navy-to",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Southshore Eddie - Navy / Toffee",
-  "price": 100,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/southshore-eddie-womens-leather-beach-sandals-navy-toffee",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/SKU-COLORCODE-001_e51f6a67-ba4a-44af-a2a3-9b981846757d.png?v=1793625766",
-  "details": "The bestselling Southshore combines premium waterproof leather, all-day comfort, and dependable wet-dry traction in a styl that looks as goo",
+  "productUrl": "https://olukai.com/products/ohana-womens-beach-sandals-blue-spruce-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20110_GQ40_001_W__OHANA_BlueSpruceBlack.png?v=1798580750",
+  "details": "In Hawai‘i, 'ohana means more than just immediate family.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
@@ -155312,52 +155374,26 @@
    "mild"
   ],
   "colours": [
-   "navy",
+   "black",
    "blue"
   ],
   "styles": [
-   "polished",
+   "relaxed",
    "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-uiki-womens-beach-sandals-light-cosmo-palm",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "OluKai",
-  "name": "‘Uiki - Light Cosmo / Palm",
-  "price": 75,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/uiki-womens-beach-sandals-light-cosmo-palm",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20537-17ER-001.png?v=1787680262",
-  "details": "The ‘Uiki sandal is made for fun in the sun.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-ulele-mens-beach-sandals-onyx-onyx",
+  "id": "olukai-ulele-mens-beach-sandals-hana-blue-hana-blue",
   "gender": "men",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "Ulele - Onyx / Onyx",
+  "name": "Ulele - Hana Blue / Hana Blue",
   "price": 90,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/ulele-mens-beach-sandals-onyx-onyx",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10435_OXOX_001_M_ULELE_OnyxOnyx.png?v=1787675575",
+  "productUrl": "https://olukai.com/products/ulele-mens-beach-sandals-hana-blue-hana-blue",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10435_HNHN_001_M_ULELE_HanaBlueHanaBlue.png?v=1798580621",
   "details": "The Ulele knows versatility.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -155367,7 +155403,9 @@
    "hot",
    "mild"
   ],
-  "colours": [],
+  "colours": [
+   "blue"
+  ],
   "styles": [
    "relaxed"
   ],
@@ -155375,16 +155413,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-ulele-mens-beach-sandals-shadow-green-shadow-green",
+  "id": "olukai-ulele-slide-mens-slide-sandals-brown-koa-brown-koa",
   "gender": "men",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "Ulele - Shadow Green / Shadow Green",
+  "name": "Ulele Slide - Brown Koa / Brown Koa",
   "price": 90,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/ulele-mens-beach-sandals-shadow-green-shadow-green",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10435_GVGV_001_M_ULELE_ShadowGreenShadowGreen.png?v=1787675329",
-  "details": "The Ulele knows versatility.",
+  "productUrl": "https://olukai.com/products/ulele-slide-mens-slide-sandals-brown-koa-brown-koa",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10573_BKBK_001_M_ULELESLIDE_BrownKoaBrownKoa.png?v=1798583836",
+  "details": "The Ulele Slide is made for everyday adventures, big and small.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
@@ -155394,35 +155432,7 @@
    "mild"
   ],
   "colours": [
-   "green"
-  ],
-  "styles": [
-   "relaxed",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-ulele-womens-beach-sandals-black-hla",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "OluKai",
-  "name": "Ulele - Black / HLA",
-  "price": 90,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/ulele-womens-beach-sandals-black-hla",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20562_40HL_001_W_ULELE_BlackHLA_V3.png?v=1767224455",
-  "details": "Ulele brings a light, breezy feeling to hot days on the coast.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sandals"
-  ],
-  "climates": [
-   "mild"
-  ],
-  "colours": [
-   "black"
+   "brown"
   ],
   "styles": [
    "understated"
@@ -155459,24 +155469,56 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-ulele-womens-beach-sandals-lanai-breeze-ocean-fog",
+  "id": "olukai-ulele-womens-beach-sandals-bright-white-warm-sand",
   "gender": "unisex",
   "tier": "Quality",
   "brand": "OluKai",
-  "name": "Ulele - Lanai Breeze / Ocean Fog",
+  "name": "Ulele - Bright White / Warm Sand",
   "price": 90,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/ulele-womens-beach-sandals-lanai-breeze-ocean-fog",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20562_NBFN_001_W_ULELE_LanaiBreezeOceanFog.png?v=1765215828",
+  "productUrl": "https://olukai.com/products/ulele-womens-beach-sandals-bright-white-warm-sand",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20562-WBWV-001.png?v=1797873472",
   "details": "Ulele brings a light, breezy feeling to hot days on the coast.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "sandals"
   ],
   "climates": [
+   "hot",
    "mild"
   ],
-  "colours": [],
+  "colours": [
+   "white",
+   "sand"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-ulele-womens-beach-sandals-mirror-mint-mineral-blue",
+  "gender": "unisex",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Ulele - Mirror Mint / Mineral Blue",
+  "price": 90,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/ulele-womens-beach-sandals-mirror-mint-mineral-blue",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20562-MMYM-001.png?v=1797443101",
+  "details": "Ulele brings a light, breezy feeling to hot days on the coast.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sandals"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "blue"
+  ],
   "styles": [
    "understated"
   ],
@@ -164168,35 +164210,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "brixton-grace-long-sleeve-button-down-shirt-off-white-wild-g",
-  "gender": "women",
-  "tier": "Budget",
-  "brand": "Brixton",
-  "name": "Grace Button Down Shirt - Off White/Wild Ginger",
-  "price": 39.95,
-  "currency": "USD",
-  "productUrl": "https://www.brixton.com/products/grace-long-sleeve-button-down-shirt-off-white-wild-ginger",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0415/3819/1512/files/rugqudrae0nkovwtujgp.jpg?v=1790734742",
-  "details": "The Grace Button Down Shirt is cut from a soft stretch knit for easy movement and a clean, standard fit.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shirt"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "white"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "brixton-journey-lightweight-long-sleeve-shirt-brown-sand",
   "gender": "men",
   "tier": "Quality",
@@ -164464,6 +164477,34 @@
   ],
   "styles": [
    "polished",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "brixton-the-alice-button-down-short-sleeve-shirt-whitecap",
+  "gender": "women",
+  "tier": "Budget",
+  "brand": "Brixton",
+  "name": "The Alice Button Down Short Sleeve Shirt - Whitecap",
+  "price": 24.95,
+  "currency": "USD",
+  "productUrl": "https://www.brixton.com/products/the-alice-button-down-short-sleeve-shirt-whitecap",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0415/3819/1512/files/u8hwwxoculg3uc2qqeko.jpg?v=1776996967",
+  "details": "The Alice Button Down Short Sleeve Shirt offers a clean, minimalist look with a flattering slim fit.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "shirt"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [],
+  "styles": [
+   "relaxed",
    "understated"
   ],
   "feed": "shopify",
@@ -177498,35 +177539,6 @@
   ]
  },
  {
-  "id": "woolx-button-up-long-sleeve-lorelai-merino-shirt",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Woolx",
-  "name": "Lorelai Button Up - Eggshell",
-  "price": 175,
-  "currency": "USD",
-  "productUrl": "https://woolx.com/products/button-up-long-sleeve-lorelai-merino-shirt?variant=44143339339842",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/small-2_0e1aad09-1147-4f0c-acee-dcf36fe59bc1.jpg?v=1789739850",
-  "details": "Temperature Regulating: Merino adapts to your body temperature, helping keep you warm when it’s cool and comfortable when things heat up.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shirt"
-  ],
-  "climates": [
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "white"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "woolx-classic-merino-wool-mens-boucle-shirt-jac-green",
   "gender": "men",
   "tier": "High-end",
@@ -178546,38 +178558,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m6114r-5-revival-2-in-1-short-burgundy-truffle-black",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
-  "price": 68,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-burgundy-truffle-black?variant=43591320797364",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_05838_b1_s1_a1_1_m226.jpg?v=1734454904",
-  "details": "The 5” Revival 2-in-1 Short does double duty from practice to pavement.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shorts"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "black",
-   "red",
-   "burgundy"
-  ],
-  "styles": [
-   "relaxed",
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-m6122r-chill-short-italian-plum",
   "gender": "men",
   "tier": "Quality",
@@ -178741,6 +178721,35 @@
   ],
   "colours": [
    "black"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-m6143r-7-double-take-short-monument",
+  "gender": "men",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "7\" Double Take Short - Monument",
+  "price": 88,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m6143r-7-double-take-short-monument",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6143R_03497_b2_s1_a1_dFA26_m257.jpg?v=1785279391",
+  "details": "The wait is over—your favorite fabric now comes in a must-have short.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "shorts"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "grey"
   ],
   "styles": [
    "relaxed",
@@ -178948,63 +178957,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m6174r-7-repetition-pro-short-black",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "7\" Repetition Pro Short - Black",
-  "price": 98,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m6174r-7-repetition-pro-short-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6174R_01_b1_s1_a2_m180_626c4b92-c698-46aa-afa5-91360a3e15ce.jpg?v=1754698197",
-  "details": "The 7” Repetition Pro Short has moisture-wicking performance fabric, zippered pockets to secure your gear, and bonded seams for a clean look",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shorts"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "relaxed",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w6295r-5-airlift-energy-short-rich-bordeaux",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "5\" Airlift Energy Short - Rich Bordeaux",
-  "price": 88,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w6295r-5-airlift-energy-short-rich-bordeaux",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6295R_06547_b2_s1_a1_dFA26_m210.jpg?v=1791352671",
-  "details": "Found: the perfect pair of biker shorts.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shorts"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "purple"
-  ],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-w6400r-3-seamless-ribbed-shimmer-short-gravel",
   "gender": "women",
   "tier": "High-end",
@@ -179201,6 +179153,35 @@
   "colours": [
    "black",
    "white"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w6740r-alo-softsculpt-define-short-blackberry",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "ALO Softsculpt Define Short - Blackberry",
+  "price": 84,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w6740r-alo-softsculpt-define-short-blackberry",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6740R_06885_b1_s1_a2_dWT26_m161.jpg?v=1797318873",
+  "details": "Consider this your shortcut to a sculpted look.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "shorts"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "purple"
   ],
   "styles": [
    "relaxed",
@@ -180208,6 +180189,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "bluenotes-0634-39662662-multi-striped-textured-knit-shorts",
+  "gender": "men",
+  "tier": "Budget",
+  "brand": "Bluenotes",
+  "name": "Multi-Striped Textured Knit Shorts — Tan",
+  "price": 4,
+  "currency": "CAD",
+  "productUrl": "https://www.bluenotes.com/products/0634-39662662-multi-striped-textured-knit-shorts?variant=46088833106117",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/063439662662-24-0.jpg?v=1776263486",
+  "details": "Textured knit.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "shorts"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [
+   "sand"
+  ],
+  "styles": [
+   "relaxed",
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "bluenotes-0634-39662664-textured-geometric-shorts",
   "gender": "men",
   "tier": "Budget",
@@ -180266,36 +180276,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "bluenotes-0634-39662666-textured-multi-colour-striped-shorts",
-  "gender": "men",
-  "tier": "Budget",
-  "brand": "Bluenotes",
-  "name": "Textured Multi-Colour Striped Shorts — Off White",
-  "price": 4,
-  "currency": "CAD",
-  "productUrl": "https://www.bluenotes.com/products/0634-39662666-textured-multi-colour-striped-shorts?variant=46214491668677",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/063439662666-11-0.jpg?v=1778618991",
-  "details": "Textured weave.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shorts"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "white"
-  ],
-  "styles": [
-   "relaxed",
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "bluenotes-0634-39662667-textured-pinstriped-shorts",
   "gender": "men",
   "tier": "Budget",
@@ -180306,6 +180286,33 @@
   "productUrl": "https://www.bluenotes.com/products/0634-39662667-textured-pinstriped-shorts?variant=46095296331973",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/063439662667-14.jpg?v=1776448181",
   "details": "Textured knit.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "shorts"
+  ],
+  "climates": [
+   "hot",
+   "mild"
+  ],
+  "colours": [],
+  "styles": [
+   "relaxed",
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "bluenotes-0634-63632653-linen-blend-floral-shorts",
+  "gender": "men",
+  "tier": "Budget",
+  "brand": "Bluenotes",
+  "name": "Linen-Blend Floral Shorts — Ruby",
+  "price": 4,
+  "currency": "CAD",
+  "productUrl": "https://www.bluenotes.com/products/0634-63632653-linen-blend-floral-shorts?variant=46095195242693",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/063463632653-61-0.jpg?v=1776439776",
+  "details": "Woven.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "shorts"
@@ -180342,35 +180349,6 @@
   ],
   "colours": [
    "black"
-  ],
-  "styles": [
-   "relaxed",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "bluenotes-1034-63632603-textured-melange-shorts",
-  "gender": "men",
-  "tier": "Budget",
-  "brand": "Bluenotes",
-  "name": "Textured Melange Shorts — Navy",
-  "price": 4,
-  "currency": "CAD",
-  "productUrl": "https://www.bluenotes.com/products/1034-63632603-textured-melange-shorts?variant=46214493864133",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/103463632603-41.jpg?v=1778619038",
-  "details": "Textured weave.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "shorts"
-  ],
-  "climates": [
-   "hot",
-   "mild"
-  ],
-  "colours": [
-   "navy"
   ],
   "styles": [
    "relaxed",
@@ -181562,7 +181540,7 @@
   "name": "Coraje Tech Short - Men's — Reishi",
   "price": 32,
   "currency": "USD",
-  "productUrl": "https://www.cotopaxi.com/products/coraje-tech-short-men?variant=43020671352893",
+  "productUrl": "https://www.cotopaxi.com/products/coraje-tech-short-men?variant=43020671516733",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0281/7544/files/1200x1200png-S25MCorajeTechShortReishi_02.png?v=1733961384",
   "details": "Whether you’re scoping out a ridgeline scramble or meandering through slot canyons, the stretch and breathability of the Coraje Tech Short l",
   "checkedAt": "2027-01-01",
@@ -192506,35 +192484,6 @@
   ]
  },
  {
-  "id": "alo-w6240r-match-point-tennis-skirt-dune-grass",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Match Point Tennis Skirt - Dune Grass",
-  "price": 78,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-dune-grass",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_07947_b2_s1_a2_dSU26_m18.jpg?v=1784743970",
-  "details": "Take your look from the court to post-practice plans in the Match Point Tennis Skirt.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "skirt"
-  ],
-  "climates": [
-   "hot",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "green"
-  ],
-  "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-w6240r-match-point-tennis-skirt-light-provence-blue",
   "gender": "women",
   "tier": "Quality",
@@ -192625,6 +192574,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w6484r-alosoft-serve-it-up-skirt-white",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Alosoft Serve It Up Skirt - White",
+  "price": 70,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w6484r-alosoft-serve-it-up-skirt-white",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6484R_00_b1_s1_a1_m161.jpg?v=1749641796",
+  "details": "The Alosoft Serve It Up Skirt is the style of the season that’s sure to make courtside your best side.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "skirt"
+  ],
+  "climates": [
+   "hot",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "white"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w6557r-airbrush-better-together-tennis-skirt-paradise-pi",
   "gender": "women",
   "tier": "Quality",
@@ -192656,45 +192634,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w6604r-alo-softsculpt-amp-it-up-tennis-skirt-emerald-isl",
+  "id": "alo-w6558r-rally-tennis-skirt-black",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "ALO Softsculpt Amp It Up Tennis Skirt - Emerald Isle",
-  "price": 98,
+  "name": "Rally Tennis Skirt - Black",
+  "price": 88,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w6604r-alo-softsculpt-amp-it-up-tennis-skirt-emerald-isle",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6604R_07951_b2_s1_a2_dSU26_m191.jpg?v=1783017423",
-  "details": "Perfect your backswing in the ALO Softsculpt Amp It Up Tennis Skirt.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "skirt"
-  ],
-  "climates": [
-   "hot",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "green"
-  ],
-  "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w6636p-silk-blend-low-rise-radiance-long-skirt-black",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Silk Blend Low-Rise Radiance Long Skirt - Black",
-  "price": 298,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w6636p-silk-blend-low-rise-radiance-long-skirt-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6636P_01_b2_s1_a3_dSU26_m277.jpg?v=1780944383",
-  "details": "Made for balmy nights along the Riviera, the Low-Rise Radiance Long Skirt is cut from a silky, light-catching blend that drapes effortlessly",
+  "productUrl": "https://www.aloyoga.com/products/w6558r-rally-tennis-skirt-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6558R_01_b1_s1_a3_dSP26_m191.jpg?v=1775105166",
+  "details": "Game, set, match.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "skirt"
@@ -192706,6 +192655,35 @@
   ],
   "colours": [
    "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w6638p-cotton-cashmere-high-waist-my-serve-tennis-skirt-",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Cotton Cashmere High-Waist My Serve Tennis Skirt - Sandy Beige/White",
+  "price": 198,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w6638p-cotton-cashmere-high-waist-my-serve-tennis-skirt-sandy-beige-white",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6638P_08248_b1_s1_a1_dSU26_m18.jpg?v=1780409842",
+  "details": "Cut from the softest cotton-cashmere blend, the My Serve Tennis Skirt features a soft feel, all-around pleating, and built-in shorts for eff",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "skirt"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "white",
+   "beige"
   ],
   "styles": [
    "polished",
@@ -200923,34 +200901,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "eberjey-gisele-printed-tencel-modal-long-pj-set-ski-chalet-i",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Eberjey",
-  "name": "Gisele Printed TENCEL™ Modal Long PJ Set",
-  "price": 158,
-  "currency": "USD",
-  "productUrl": "https://www.eberjey.com/products/gisele-printed-tencel-modal-long-pj-set-ski-chalet-ivory-pine",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0564/0598/3384/files/PJ1141-SKIVP_F_cd75eb3c-ea34-4e1a-8a29-0a412dfa30d6.jpg?v=1758719738",
-  "details": "The PJ that started it all.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sleepwear"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [],
-  "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "eberjey-gisele-printed-tencel-modal-relaxed-short-pj-set-for",
   "gender": "women",
   "tier": "High-end",
@@ -200975,6 +200925,35 @@
   "styles": [
    "relaxed",
    "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "eberjey-gisele-tencel-modal-slouchy-pj-set-ice-blue-ice-blue",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Eberjey",
+  "name": "Gisele TENCEL™ Modal Slouchy PJ Set",
+  "price": 148,
+  "currency": "USD",
+  "productUrl": "https://www.eberjey.com/products/gisele-tencel-modal-slouchy-pj-set-ice-blue-ice-blue",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0564/0598/3384/files/Low_Res-TZ1018LC-ICIC_F.jpg?v=1749567288",
+  "details": "In the mid-2000s, we set out to create the world’s softest pajamas for a beautiful night’s rest.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sleepwear"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [],
+  "styles": [
+   "relaxed",
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -205657,7 +205636,7 @@
   "price": 58.8,
   "currency": "USD",
   "productUrl": "https://www.yourparade.com/products/organic-womens-pajamas?variant=44135214972951",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0045/4757/5842/files/FW24_JAMMIES_WOMEN_SET_palms_d9606a53-a2a5-4756-b9d3-122753ac16b0.jpg?v=1798793539",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0045/4757/5842/files/FW24_JAMMIES_WOMEN_SET_palms_d9606a53-a2a5-4756-b9d3-122753ac16b0.jpg?v=1798821053",
   "details": "Made from the same luxuriously soft, GOTS-certified organic cotton as our fan-favorite kids’ jammies, these women’s pajamas are all about co",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -206910,8 +206889,7 @@
   ],
   "colours": [],
   "styles": [
-   "statement",
-   "understated"
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -206938,7 +206916,36 @@
   ],
   "colours": [],
   "styles": [
-   "statement"
+   "statement",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "skims-jersey-sleep-mens-sleep-set-brick-frosty-cabin",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "SKIMS",
+  "name": "JERSEY SLEEP MENS SLEEP SET | BRICK FROSTY CABIN",
+  "price": 76,
+  "currency": "USD",
+  "productUrl": "https://www.skims.com/products/jersey-sleep-mens-sleep-set-brick-frosty-cabin",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SHR-6192M-BKFN-COMPOSITE-FLT.jpg?v=1793657606",
+  "details": "You’ll be dreaming before your head hits the pillow.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sleepwear"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [],
+  "styles": [
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -208311,7 +208318,7 @@
   "name": "Women's Micro Rib Lounge Short — Rain Washed",
   "price": 20.8,
   "currency": "USD",
-  "productUrl": "https://tommyjohn.com/products/womens-micro-rib-lounge-short-1?variant=67587762552877",
+  "productUrl": "https://tommyjohn.com/products/womens-micro-rib-lounge-short-1?variant=67587762618413",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2964/7474/files/1004524_401814_Ecomm_Front_W_A_SSMR_SHORT_1.8.26.jpg?v=1767807446",
   "details": "Non-Pilling Silky Soft Lightweight Refined & Modern: Fits your body, not a box.",
   "checkedAt": "2027-01-01",
@@ -208480,7 +208487,7 @@
   "name": "Harper FeatherTouch® Pajama Set - Blue Haze Stripe",
   "price": 220,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/best-merino-wool-travel-pajama-set-for-women?variant=43872024068162",
+  "productUrl": "https://woolx.com/products/best-merino-wool-travel-pajama-set-for-women?variant=43872024100930",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/s3_a21eb7ed-14dc-4215-8b4f-f8583fa6f4ff.jpg?v=1793652239",
   "details": "Ultra-Soft Merino Wool: Made from ultra-soft, lightweight Merino wool for superior comfort and breathability.",
   "checkedAt": "2027-01-01",
@@ -208952,77 +208959,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-a0068m-performance-tab-sock-white-dove-grey",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Men's Performance Tab Sock - White/Dove Grey",
-  "price": 18,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/a0068m-performance-tab-sock-white-dove-grey?variant=39334467797172",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0068M_02925-b1_a1.jpg?v=1625080834",
-  "details": "The Men’s Performance Tab Sock stays comfortable and odor-free, with silver ion threads, and a compressive fit for athletic performance.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "socks"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "white",
-   "grey"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
+  "id": "alo-a0411w-womens-strpy-siren-grip-sock-burgundy",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Women's Strappy Siren Grip Sock - Soft Mulberry",
-  "price": 28,
+  "name": "Women's Strappy Siren Grip Sock - Burgundy",
+  "price": 38,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry?variant=42542433304756",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1_242e3eb2-bf1b-45de-91fd-550eba7d780a.jpg?v=1705688067",
+  "productUrl": "https://www.aloyoga.com/products/a0411w-womens-strpy-siren-grip-sock-burgundy?variant=50661449302375",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385",
   "details": "A studio class essential, this crew-length barre sock features cushioned soles with no-slip silicone grips, elastic cross-strap details and ",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "socks"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "purple"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-a0429w-plush-lush-sock-burgundy",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Women's Plush Lush Sock - Burgundy",
-  "price": 25,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy?variant=50661452710247",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978",
-  "details": "Fleecy-soft and ultra-comfy.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "socks"
@@ -209344,6 +209290,34 @@
   ],
   "styles": [
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-a0930u-cashmere-mesh-sock-java-brown",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Cashmere Mesh Sock - Java Brown",
+  "price": 68,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/a0930u-cashmere-mesh-sock-java-brown",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0930U_08194_b1_s1_a1_dFA26_1.jpg?v=1791354404",
+  "details": "The Cashmere Mesh Sock is a finishing touch that changes your whole look.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "socks"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -217181,7 +217155,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE DRESS SOCK | Black",
-  "price": 17,
+  "price": 18.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-dress-sock-black",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/Gemini_Generated_Image_x7do99x7do99x7do.jpg?v=1794946568",
@@ -217211,7 +217185,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE DRESS SOCK | Brown",
-  "price": 17,
+  "price": 18.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-dress-sock-brown",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheSock-1_brown.png?v=1792362186",
@@ -217241,7 +217215,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE DRESS SOCK | Cream",
-  "price": 17,
+  "price": 18.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-dress-sock-cream",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/Gemini_Generated_Image_1yoqwp1yoqwp1yoq.jpg?v=1794946626",
@@ -217271,7 +217245,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE DRESS SOCK | Red",
-  "price": 17,
+  "price": 18.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-dress-sock-red",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheSock-1_red.png?v=1792362114",
@@ -217301,7 +217275,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE RECYCLABLE SOCK | Burgundy",
-  "price": 13.5,
+  "price": 14.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-recyclable-sock-burgundy",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/PDP1.png?v=1763589047",
@@ -217331,7 +217305,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE RECYCLABLE SOCK | Grey",
-  "price": 13.5,
+  "price": 14.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-recyclable-sock-grey",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheGreySock-1.png?v=1773775582",
@@ -217361,7 +217335,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE RECYCLABLE SOCK | Navy",
-  "price": 13.5,
+  "price": 14.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-recyclable-sock-navy",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheBlueSock-1.png?v=1773775675",
@@ -217391,7 +217365,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "THE RECYCLABLE SOCK | Lavender",
-  "price": 13.5,
+  "price": 14.4,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-recyclable-sock-purple",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/ThePurpleSock-1.png?v=1773775480",
@@ -218857,6 +218831,34 @@
   "maxAgeDays": 10
  },
  {
+  "id": "woolx-womens-best-everyday-sock-made-of-merino-wool",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Woolx",
+  "name": "Womens Everyday Crew Socks - Buttercream Stripe",
+  "price": 28,
+  "currency": "USD",
+  "productUrl": "https://woolx.com/products/womens-best-everyday-sock-made-of-merino-wool?variant=42333289644098",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/X395-70.jpg?v=1787745365",
+  "details": "Plush Cushioning for Superior Comfort : Extra cushioning along the footbed ensures that every step is soft and supported, whether you're exp",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "socks"
+  ],
+  "climates": [
+   "mild",
+   "unknown"
+  ],
+  "colours": [],
+  "styles": [
+   "polished",
+   "statement",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "woolx-womens-core-crew-socks-full-cushion-natural",
   "gender": "unisex",
   "tier": "High-end",
@@ -218995,36 +218997,6 @@
   "colours": [],
   "styles": [
    "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "woolx-womens-light-cushion-breathable-stripe-socks",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Woolx",
-  "name": "Womens Everyday Crew Socks - Light Grey Stripe",
-  "price": 28,
-  "currency": "USD",
-  "productUrl": "https://woolx.com/products/womens-light-cushion-breathable-stripe-socks?variant=42333260349506",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/X395-108.jpg?v=1787700293",
-  "details": "Plush Cushioning for Superior Comfort : Extra cushioning along the footbed ensures that every step is soft and supported, whether you're exp",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "socks"
-  ],
-  "climates": [
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "grey"
-  ],
-  "styles": [
-   "polished",
-   "statement",
-   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -221138,37 +221110,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-a0637u-satin-off-duty-cap-olive-tree",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Satin Off-Duty Cap - Olive Tree",
-  "price": 98,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-olive-tree",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_05279_b1_s1_a3_dSP26.jpg?v=1770232294",
-  "details": "Get the quiet luxury look in this new satin take on our classic Off Duty hat.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "sun-hat"
-  ],
-  "climates": [
-   "hot",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "olive",
-   "green"
-  ],
-  "styles": [
-   "polished",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-a0648u-off-duty-cap-candy-heart-pink",
   "gender": "unisex",
   "tier": "Quality",
@@ -221222,6 +221163,35 @@
   ],
   "styles": [
    "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-a0648u-off-duty-cap-sun-kissed-brown",
+  "gender": "unisex",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Off-Duty Cap - Sun Kissed Brown",
+  "price": 64,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/a0648u-off-duty-cap-sun-kissed-brown",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_07953_b1_s1_a4_dSU26.jpg?v=1778655518",
+  "details": "Top off your look with ALO's limited edition, fresh take on the classic dad cap.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "sun-hat"
+  ],
+  "climates": [
+   "hot",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -227926,7 +227896,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "Las Vegas Recycling Club Hat | Black",
-  "price": 34,
+  "price": 36,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/las-vegas-recycling-club-hat-black",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/LVHat-Black-1.png?v=1778697967",
@@ -227955,7 +227925,7 @@
   "tier": "Quality",
   "brand": "Thousand Fell",
   "name": "Las Vegas Recycling Club Hat | White",
-  "price": 34,
+  "price": 36,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/las-vegas-recycling-club-hat-white",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/LVHat-White-1.png?v=1778697878",
@@ -232904,6 +232874,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w8433p-faux-fur-snow-angel-ski-suit-ivory",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Faux Fur Snow Angel Ski Suit - Ivory",
+  "price": 1600,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w8433p-faux-fur-snow-angel-ski-suit-ivory",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8433P_03299_b2_s1_a1_dWT26_m18.jpg?v=1795155856",
+  "details": "A nod to the golden age of alpine style.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "swim"
+  ],
+  "climates": [
+   "hot",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "white",
+   "cream"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w8442p-cashmere-fair-isle-alpine-babe-onesie-ivory-multi",
   "gender": "women",
   "tier": "High-end",
@@ -232924,36 +232924,6 @@
   ],
   "colours": [
    "white",
-   "cream"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w8442p-cashmere-fair-isle-alpine-babe-onesie-oat-heather",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Cashmere Fair Isle Alpine Babe Onesie - Oat Heather Multi",
-  "price": 598,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w8442p-cashmere-fair-isle-alpine-babe-onesie-oat-heather-multi",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8442P_07391_b2_s1_a2_dWT26_m291.jpg?v=1796335772",
-  "details": "A nod to the golden age of alpine glamour.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "swim"
-  ],
-  "climates": [
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "beige",
    "cream"
   ],
   "styles": [
@@ -240098,66 +240068,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m1224r-double-take-short-sleeve-brownstone",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Double Take Short Sleeve - Brownstone",
-  "price": 70,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone?variant=50661762662759",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b2_s1_a1_m243.jpg?v=1763420794",
-  "details": "Think of the Double Take as a thicker, more substantial version of your favorite tee.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-m1224r-double-take-short-sleeve-brownstone-womens",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Double Take Short Sleeve - Brownstone",
-  "price": 70,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone-womens?variant=50661767151975",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b1_s1_a3_m261.jpg?v=1763486065",
-  "details": "Think of the Double Take as a thicker, more substantial version of your favorite tee.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-m1257r-triumph-tee-steel-grey",
   "gender": "unisex",
   "tier": "High-end",
@@ -240181,6 +240091,38 @@
   "colours": [
    "blue",
    "grey"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-m1258r-essential-short-sleeve-street-tee-navy",
+  "gender": "men",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Street Essential Tee - Navy",
+  "price": 68,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m1258r-essential-short-sleeve-street-tee-navy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1258R_03842_b2_s1_a1_dSP26_m257.jpg?v=1775587826",
+  "details": "The Street Essential Tee was built for everyday wear.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "tee"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "navy",
+   "blue"
   ],
   "styles": [
    "relaxed",
@@ -240528,47 +240470,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w1492r-alosoft-back-for-more-tee-bright-red",
+  "id": "alo-w1492r-alosoft-back-for-more-tee-brownstone",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Alosoft Back For More Tee - Bright Red",
+  "name": "Alosoft Back For More Tee - Brownstone",
   "price": 54,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red?variant=50661729468775",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013",
+  "productUrl": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone?variant=50661729272167",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435",
   "details": "Meet your new go-to.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "red"
-  ],
-  "styles": [
-   "relaxed",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w1511r-cropped-timeless-tee-espresso",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Cropped Timeless Tee - Espresso",
-  "price": 64,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w1511r-cropped-timeless-tee-espresso",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1511R_04064_b1_s1_a4_dFA26_m143.jpg?v=1786956463",
-  "details": "The Cropped Timeless Tee is a must-have wardrobe staple.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "tee"
@@ -240619,6 +240530,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-w2741r-seamless-chosen-tank-black",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Seamless Chosen Tank - Black",
+  "price": 54,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w2741r-seamless-chosen-tank-black?variant=42218588209332",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2741R_01_b1_s1_a4_1_m18.jpg?v=1717193619",
+  "details": "Lite it up in the feather-light, subtly ribbed Seamless Chosen Tank — a soft, breathable tank with deep scoop front and back neckline.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "tee"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-w2757r-ribbed-sea-coast-scoop-neck-tank-black",
   "gender": "women",
   "tier": "Quality",
@@ -240649,16 +240590,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w2856r-alosoft-finesse-cami-tank-black",
+  "id": "alo-w2759r-wellness-rib-flaunt-tank-black",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Alosoft Finesse Cami Tank - Black",
-  "price": 58,
+  "name": "Wellness Rib Flaunt Tank - Black",
+  "price": 64,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w2856r-alosoft-finesse-cami-tank-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2856R_01_b1_s1_a1_dFA26_m161.jpg?v=1784875372",
-  "details": "The Alosoft Finesse Cami Tank is a classic silhouette that every outfit rotation needs.",
+  "productUrl": "https://www.aloyoga.com/products/w2759r-wellness-rib-flaunt-tank-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2759R_01_b1_s1_a5_dSP26_m191.jpg?v=1771612116",
+  "details": "Designed with intentionally hanging garter straps at the hem, the Flaunt Tank brings the edge factor to your outfit.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "tee"
@@ -240679,16 +240620,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w9768r-doubles-only-bra-tank-ivory",
+  "id": "alo-w8257r-ribbed-half-court-bodysuit-black",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Doubles Only Bra Tank - Ivory",
-  "price": 58,
+  "name": "Ribbed Half-Court Bodysuit - Black",
+  "price": 108,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory?variant=42865599447220",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350",
-  "details": "Bring your A-game in this court-to-coffee icon.",
+  "productUrl": "https://www.aloyoga.com/products/w8257r-ribbed-half-court-bodysuit-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8257R_01_b1_s1_a1_1_m18_2d57fafb-b6aa-4d9d-8dac-18bc62ad577b.jpg?v=1718319054",
+  "details": "A standout in a sea of basic bodysuits, the Half-Court is classic from the front (thin straps plus a gentle scoop neck) but even better from",
   "checkedAt": "2027-01-01",
   "kinds": [
    "tee"
@@ -240700,8 +240641,7 @@
    "unknown"
   ],
   "colours": [
-   "white",
-   "cream"
+   "black"
   ],
   "styles": [
    "understated"
@@ -258907,34 +258847,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "skims-jersey-lounge-mens-oversized-t-shirt-dark-roast",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "SKIMS",
-  "name": "JERSEY LOUNGE MENS OVERSIZED T-SHIRT | DARK ROAST",
-  "price": 32,
-  "currency": "USD",
-  "productUrl": "https://www.skims.com/products/jersey-lounge-mens-oversized-t-shirt-dark-roast",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-JERSEY_LOUNGE-TP-TSH-5322M-DRT-FLT.jpg?v=1790713391",
-  "details": "The only lounge tee you'll wear.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "skims-skims-body-scoop-neck-tank-cocoa",
   "gender": "women",
   "tier": "High-end",
@@ -260583,6 +260495,38 @@
   "maxAgeDays": 10
  },
  {
+  "id": "tentree-evergreen-floral-t-shirt-cider-meteorite-black",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "tentree",
+  "name": "Evergreen Floral T-Shirt — CIDER METEORITE BLACK",
+  "price": 36,
+  "currency": "CAD",
+  "productUrl": "https://tentree.ca/products/evergreen-floral-t-shirt-cider-meteorite-black?variant=46235056046266",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Yellow-Women_s-Graphic-T-Shirt-TCW6613-6573_3.png?v=1785365357",
+  "details": "Made from an ultra-soft blend of recycled and organic materials, this everyday graphic tee feels good to wear — and plants 10 trees with eve",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "tee"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "relaxed",
+   "statement",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "tentree-have-you-seen-him-t-shirt-meteorite-black-heather-pi",
   "gender": "men",
   "tier": "Quality",
@@ -260844,39 +260788,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "tentree-sasquatch-sends-it-t-shirt-shadow-paloma-grey",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "tentree",
-  "name": "Sasquatch Sends It T-Shirt — SHADOW PALOMA GREY",
-  "price": 45,
-  "currency": "CAD",
-  "productUrl": "https://tentree.ca/products/sasquatch-sends-it-t-shirt-shadow-paloma-grey?variant=46195158155450",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Purple-Printed-Graphic-TreeBlend-T-Shirt-TCM6285-6551_2_resized.jpg?v=1784936081",
-  "details": "Sasquatch spotted: mid-send.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black",
-   "grey"
-  ],
-  "styles": [
-   "relaxed",
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "tentree-sasquatch-t-shirt-graphite-heather-floatie",
   "gender": "men",
   "tier": "Quality",
@@ -260901,39 +260812,6 @@
    "black"
   ],
   "styles": [
-   "statement",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "tentree-seaforestation-t-shirt-oasis-sea-blue",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "tentree",
-  "name": "Seaforestation T-Shirt — OASIS SEA BLUE",
-  "price": 31.5,
-  "currency": "CAD",
-  "productUrl": "https://tentree.ca/products/seaforestation-t-shirt-oasis-sea-blue?variant=44740204101818",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Green-Relax-Fit-Printed-Graphic-T-shirt-TCW6208-5425_1.jpg?v=1743119785",
-  "details": "Keep it coastal in the Seaforestation T-Shirt.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black",
-   "blue"
-  ],
-  "styles": [
-   "relaxed",
    "statement",
    "understated"
   ],
@@ -260972,16 +260850,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "tentree-tentree-clifftop-t-shirt-blue-haze-meteorite-black",
+  "id": "tentree-treeblend-brackley-t-shirt-cider-heather",
   "gender": "women",
   "tier": "Quality",
   "brand": "tentree",
-  "name": "Tentree Clifftop T-Shirt — BLUE HAZE METEORITE BLACK",
-  "price": 31.5,
+  "name": "TreeBlend Brackley T-Shirt — CIDER HEATHER",
+  "price": 36,
   "currency": "CAD",
-  "productUrl": "https://tentree.ca/products/tentree-clifftop-t-shirt-blue-haze-meteorite-black?variant=44488270086330",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Blue-Crew-Neck-Graphic-Shortsleeve-T-Shirt-TCW6162-5468_2.jpg?v=1735993799",
-  "details": "Unwind amidst the cliffs, in the treetops, or at the lakeside.",
+  "productUrl": "https://tentree.ca/products/treeblend-brackley-t-shirt-cider-heather?variant=46235015053498",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Yellow-TreeBlend-V-Neck-T-Shirt-TCW2456-6308_2.png?v=1785365311",
+  "details": "What can we say about this earth-friendly tee that it doesn't already say itself? This classic, straightforward piece is a sustainable stapl",
   "checkedAt": "2027-01-01",
   "kinds": [
    "tee"
@@ -260993,13 +260871,9 @@
    "unknown"
   ],
   "colours": [
-   "black",
-   "blue",
-   "green"
+   "black"
   ],
   "styles": [
-   "relaxed",
-   "statement",
    "understated"
   ],
   "feed": "shopify",
@@ -261047,6 +260921,39 @@
   "currency": "CAD",
   "productUrl": "https://tentree.ca/products/weekend-wave-tank-nightfall-heather-clay?variant=45724492038330",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Blue-Treeblend-Graphic-Crew-Neck-Tank-TCM6519-6200_2.jpg?v=1781120853",
+  "details": "Specially made from a blend of recycled materials and our super-soft TreeBlend fabric, this tank is made for true comfort.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "tee"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "black",
+   "orange"
+  ],
+  "styles": [
+   "relaxed",
+   "statement",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "tentree-weekend-wave-tank-orange-sherbet-heather-nightfall",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "tentree",
+  "name": "Weekend Wave Tank — ORANGE SHERBET HEATHER NIGHTFALL",
+  "price": 32,
+  "currency": "CAD",
+  "productUrl": "https://tentree.ca/products/weekend-wave-tank-orange-sherbet-heather-nightfall?variant=45724492366010",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Orange-Treeblend-Graphic-Crew-Neck-Tank-TCM6519-6199_2.jpg?v=1774030362",
   "details": "Specially made from a blend of recycled materials and our super-soft TreeBlend fabric, this tank is made for true comfort.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -262799,36 +262706,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "woolx-blair-merino-wool-breathable-petite-tunic-beet-red",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Woolx",
-  "name": "Blair Petite Tunic - Beet Red",
-  "price": 155,
-  "currency": "USD",
-  "productUrl": "https://woolx.com/products/blair-merino-wool-breathable-petite-tunic-beet-red?variant=43848480161858",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/2_d97964f9-1859-40c4-8985-f2dee3793ce9.jpg?v=1787314130",
-  "details": "Warmth Without Bulk: Stay cozy without feeling weighed down.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "tee"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "red"
-  ],
-  "styles": [
-   "polished",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "woolx-blair-womens-merino-wool-tunic-purple-iris",
   "gender": "women",
   "tier": "High-end",
@@ -263042,7 +262919,7 @@
   "name": "Essential Tee - Stormlake",
   "price": 110,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/moisture-wicking-merino-mens-essential-long-sleeve?variant=43906821423170",
+  "productUrl": "https://woolx.com/products/moisture-wicking-merino-mens-essential-long-sleeve?variant=43906821521474",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/1_95b3c91d-8701-4561-8e28-c6ffbed87132.jpg?v=1796402741",
   "details": "The ultimate performance long sleeve, designed to endure as long as you do.",
   "checkedAt": "2027-01-01",
@@ -263120,6 +262997,35 @@
    "polished",
    "relaxed",
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "woolx-soft-and-breathable-merino-junie-tee",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Woolx",
+  "name": "Junie V Neck - Electric Blue",
+  "price": 100,
+  "currency": "USD",
+  "productUrl": "https://woolx.com/products/soft-and-breathable-merino-junie-tee?variant=43906731868226",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/s2_046f5d6a-a8ed-4b13-b574-f8ef9006ac32.jpg?v=1796131426",
+  "details": "Relaxed Fit, Flattering Feel – The Junie is the ultimate women’s relaxed fit Merino wool tee—easygoing and effortlessly polished, with just ",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "tee"
+  ],
+  "climates": [
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "blue"
+  ],
+  "styles": [
+   "relaxed"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -264245,34 +264151,6 @@
   ]
  },
  {
-  "id": "mother-lil-mid-rise-hiker-hover-fight-for-your-right",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "MOTHER",
-  "name": "PETITES The Lil Mid Rise Hiker Hover - Fight For Your Right",
-  "price": 129,
-  "currency": "USD",
-  "productUrl": "https://www.motherdenim.com/products/lil-mid-rise-hiker-hover-fight-for-your-right",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2094/5935/files/P0714-1728-FFY_VW-A-FullBodyFront_60034.jpg?v=1791479073",
-  "details": "Good things come in small packages.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trail-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "mother-the-lace-up-zip-hiker-hover-black",
   "gender": "women",
   "tier": "High-end",
@@ -264989,7 +264867,7 @@
   "tier": "Budget",
   "brand": "Thousand Fell",
   "name": "THE HIKER LACE | Blue",
-  "price": 7.5,
+  "price": 8,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-hiker-lace-baby-blue",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheHiker-1_edited.png?v=1792357003",
@@ -265019,7 +264897,7 @@
   "tier": "Budget",
   "brand": "Thousand Fell",
   "name": "THE HIKER LACE | Red",
-  "price": 7.5,
+  "price": 8,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-hiker-lace-red",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheHiker-1_red.png?v=1792357119",
@@ -265049,7 +264927,7 @@
   "tier": "Budget",
   "brand": "Thousand Fell",
   "name": "THE HIKER LACE | Yellow-Green",
-  "price": 7.5,
+  "price": 8,
   "currency": "USD",
   "productUrl": "https://www.thousandfell.com/products/the-hiker-lace-yellow-green",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheHiker-1_yellow.png?v=1792358686",
@@ -265070,36 +264948,6 @@
   ],
   "styles": [
    "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "thousand-fell-the-recyclable-lace-hiker",
-  "gender": "unisex",
-  "tier": "Budget",
-  "brand": "Thousand Fell",
-  "name": "THE HIKER LACE | Navy",
-  "price": 7.5,
-  "currency": "USD",
-  "productUrl": "https://www.thousandfell.com/products/the-recyclable-lace-hiker",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0026/5302/8425/files/TheHiker-1.png?v=1773261609",
-  "details": "",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trail-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "navy"
-  ],
-  "styles": [
-   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -266638,6 +266486,37 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-u5023r-pinstripe-straight-leg-sweatpant-black-pinstripe",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Pinstripe Straight Leg Sweatpant - Black Pinstripe",
+  "price": 148,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/u5023r-pinstripe-straight-leg-sweatpant-black-pinstripe?variant=50661755191655",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5023R_07787_b1_s1_a2_m161.jpg?v=1762938017",
+  "details": "Streamlined and softly structured.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "trousers"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "relaxed",
+   "statement",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-u5023r-pinstripe-straight-leg-sweatpant-black-pinstripe-",
   "gender": "unisex",
   "tier": "High-end",
@@ -266645,7 +266524,7 @@
   "name": "Pinstripe Straight Leg Sweatpant - Black Pinstripe",
   "price": 148,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/u5023r-pinstripe-straight-leg-sweatpant-black-pinstripe-mens?variant=50661766168935",
+  "productUrl": "https://www.aloyoga.com/products/u5023r-pinstripe-straight-leg-sweatpant-black-pinstripe-mens?variant=50661766234471",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5023R_07787_b2_s1_a1_m243.jpg?v=1763420850",
   "details": "Pinstripe, meet performance.",
   "checkedAt": "2027-01-01",
@@ -266727,96 +266606,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w51342r-road-trip-trouser-black",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Road Trip Trouser - Black",
-  "price": 148,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w51342r-road-trip-trouser-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51342R_01_b1_s1_a1_1_m125.jpg?v=1706211513",
-  "details": "Good news: Baggy is back.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trousers"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w51346r-high-waist-pursuit-trouser-long-gravel",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "High-Waist Pursuit Trouser (Long) - Gravel",
-  "price": 148,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w51346r-high-waist-pursuit-trouser-long-gravel",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51346R_05438_b1_s1_a1_1_m134.jpg?v=1773439747",
-  "details": "The Pursuit Trouser is the ultimate closet staple.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trousers"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "beige"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Serenity Wide Leg Sweatpant - Oatmeal Heather",
-  "price": 128,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04357_b2_s1_a1_dSP26_m54.jpg?v=1772526507",
-  "details": "Elevate your post-workout look with the Serenity Wide Leg Sweatpant.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trousers"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "beige"
-  ],
-  "styles": [
-   "relaxed",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-w54163r-breezy-wide-leg-pant-spruce-green",
   "gender": "women",
   "tier": "Quality",
@@ -266840,6 +266629,38 @@
    "green"
   ],
   "styles": [
+   "relaxed",
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w54186r-high-waist-show-off-cargo-wide-leg-trouser-regul",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "Show Off Cargo Wide Leg Trouser (Regular) - Burgundy Truffle",
+  "price": 110,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w54186r-high-waist-show-off-cargo-wide-leg-trouser-regular-burgundy-truffle?variant=43721271214260",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54186R_05815_b1_s1_a1_m54.jpg?v=1731713855",
+  "details": "The Show Off Cargo Trouser does everything its name implies.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "trousers"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "red",
+   "burgundy"
+  ],
+  "styles": [
+   "polished",
    "relaxed",
    "statement"
   ],
@@ -266877,16 +266698,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w54530r-airlift-polka-dot-high-waist-iconic-90s-capri-es",
+  "id": "alo-w54321r-high-road-straight-leg-pant-white",
   "gender": "women",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Airlift Polka Dot High-Waist Iconic 90's Capri - Espresso/White",
-  "price": 128,
+  "name": "High Road Straight Leg Pant - White",
+  "price": 158,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w54530r-airlift-polka-dot-high-waist-iconic-90s-capri-espresso-white",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54530R_04259_b1_s1_a2_dFA26_m18.jpg?v=1786957793",
-  "details": "The Airlift Polka Dot Iconic 90's Capri is a sleek style that was made for making a statement.",
+  "productUrl": "https://www.aloyoga.com/products/w54321r-high-road-straight-leg-pant-white",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54321R_05594_b1_s1_a4_dSP26_m54.jpg?v=1773825341",
+  "details": "The High Road Straight Leg Pant is a modern take on everyday dressing.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "trousers"
@@ -266897,11 +266718,39 @@
    "unknown"
   ],
   "colours": [
-   "white",
-   "brown"
+   "white"
   ],
   "styles": [
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-w54385r-16-high-waist-airbrush-capri-emerald-isle",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Alo",
+  "name": "16\" High-Waist Airbrush Capri - Emerald Isle",
+  "price": 108,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/w54385r-16-high-waist-airbrush-capri-emerald-isle",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54385R_07951_b2_s1_a2_dSU26_m143.jpg?v=1783018124",
+  "details": "Classic, cute, and in your favorite fabric.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "trousers"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "green"
+  ],
+  "styles": [
+   "statement"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -268177,7 +268026,7 @@
   "name": "Barrel Leg Sweatpants — Grey",
   "price": 17.99,
   "currency": "CAD",
-  "productUrl": "https://www.bluenotes.com/products/0507-48282703-barrel-leg-sweatpants?variant=51042686304453",
+  "productUrl": "https://www.bluenotes.com/products/0507-48282703-barrel-leg-sweatpants?variant=51042686337221",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/050748282703-04.jpg?v=1795788672",
   "details": "Knit fleece.",
   "checkedAt": "2027-01-01",
@@ -271218,6 +271067,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "everlane-f-btm-csu-crop-trsr-coco",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Everlane",
+  "name": "Cropped Trouser in Everyday Crepe | Cocoa",
+  "price": 148,
+  "currency": "USD",
+  "productUrl": "https://www.everlane.com/products/f-btm-csu-crop-trsr-coco",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-08_F-BTM-CSU-CROP-TRSR-COCO_01.jpg?v=1797441436",
+  "details": "This low-rise trouser features a straight-leg silhouette designed to hit right at the ankle.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "trousers"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "polished"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "everlane-f-btm-csu-stove-trsr-tnvy",
   "gender": "women",
   "tier": "High-end",
@@ -271662,36 +271540,6 @@
    "khaki"
   ],
   "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "everlane-womens-easy-cargo-pant-black",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Everlane",
-  "name": "The Easy Cargo Pant | Black",
-  "price": 44,
-  "currency": "USD",
-  "productUrl": "https://www.everlane.com/products/womens-easy-cargo-pant-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3c34f54b_4846.jpg?v=1753411951",
-  "details": "Crafted from premium organic cotton with a touch of stretch, these relaxed, wide-leg pants offer a full-length fit with an elastic waist and",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trousers"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "relaxed",
    "understated"
   ],
   "feed": "shopify",
@@ -283376,6 +283224,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "tentree-flint-pant-meteorite-black",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "tentree",
+  "name": "Flint Pant — METEORITE BLACK",
+  "price": 118,
+  "currency": "CAD",
+  "productUrl": "https://tentree.ca/products/flint-pant-meteorite-black?variant=46195163037882",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Black-Women_s-Wide-Leg-High-rise-Pant-TCW6649-0164_4.png?v=1784936131",
+  "details": "Comfort first, plans second.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "trousers"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "unknown"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "tentree-rogers-sweatpant-dark-forest-green",
   "gender": "men",
   "tier": "Quality",
@@ -283530,43 +283408,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "tentree-treefleece-atlas-sweatpant-ashwood",
+  "id": "tentree-terrace-pant-meteorite-black",
   "gender": "men",
   "tier": "Quality",
   "brand": "tentree",
-  "name": "TreeFleece Atlas Sweatpant — ASHWOOD",
-  "price": 62.4,
+  "name": "Terrace Pant — METEORITE BLACK",
+  "price": 76.8,
   "currency": "CAD",
-  "productUrl": "https://tentree.ca/products/treefleece-atlas-sweatpant-ashwood?variant=46195132137658",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Brown-Treefleece-Regular-Tapered-Jogger-TCM3121-6303_4.jpg?v=1784935813",
-  "details": "These sustainable sweats blend lyocell, organic cotton, and recycled polyester to create a fabric that feels incredibly soft from the moment",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "trousers"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [],
-  "styles": [
-   "relaxed"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "tentree-treefleece-bamone-sweatpant-pacific-teal",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "tentree",
-  "name": "TreeFleece Bamone Sweatpant — PACIFIC TEAL",
-  "price": 62.4,
-  "currency": "CAD",
-  "productUrl": "https://tentree.ca/products/treefleece-bamone-sweatpant-pacific-teal?variant=46234963280058",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Green-Treefleece-Regular-Elastic-Waist-Jogger-TCW3173-6309_4.png?v=1785365285",
-  "details": "Our bestselling Bamone Sweatpants are one of our most popular pieces for a reason.",
+  "productUrl": "https://tentree.ca/products/terrace-pant-meteorite-black?variant=45564664316090",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2404/6643/files/Black-Water-Resistant-Straight-Carpenter-Pant-TCM6552-0164_3.jpg?v=1770338550",
+  "details": "No such thing as too many pockets! Inspired by vintage utility pants and updated using stretch water-repellent organic cotton, these elastic",
   "checkedAt": "2027-01-01",
   "kinds": [
    "trousers"
@@ -283577,7 +283428,8 @@
    "unknown"
   ],
   "colours": [
-   "black"
+   "black",
+   "olive"
   ],
   "styles": [
    "relaxed",
@@ -295797,7 +295649,7 @@
   "name": "ALO Runner (Unisex) - Navy",
   "price": 195,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/a0590u-alo-runner-navy?variant=50661320753511",
+  "productUrl": "https://www.aloyoga.com/products/a0590u-alo-runner-navy?variant=50661321081191",
   "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0590U_03842_b1_s1_a2.jpg?v=1765923900",
   "details": "The ALO Runner was engineered to support your body from the ground up, wherever your moving meditation takes you.",
   "checkedAt": "2027-01-01",
@@ -299657,39 +299509,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-ahi-mens-sneakers-shoes-taupe-grey-brown-koa",
-  "gender": "men",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "ʻAhi - Taupe Grey / Brown Koa",
-  "price": 150,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/ahi-mens-sneakers-shoes-taupe-grey-brown-koa",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10554_TGBK_001_M__AHI_TaupeGreyBrownKoa.png?v=1790013571",
-  "details": "The ‘Ahi is designed for the waterman in your life.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "walking-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "grey",
-   "brown",
-   "sand"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "olukai-ahi-womens-sneakers-blue-lagoon-puka",
   "gender": "women",
   "tier": "High-end",
@@ -299814,62 +299633,29 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-koke-mens-sneakers-white-sand-grey-fog",
+  "id": "olukai-kakaha-lauhala-mens-leather-slipon-shoes-toffee",
   "gender": "men",
   "tier": "High-end",
   "brand": "OluKai",
-  "name": "Koke - White Sand / Grey Fog",
+  "name": "Kakaha Lauhala - Toffee / Toffee",
   "price": 150,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/koke-mens-sneakers-white-sand-grey-fog",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10593_WSGF_001_M_KOKE_WhiteSandGreyFog.png?v=1790014442",
-  "details": "Drawing inspiration from the vintage running sneakers of the '70s, Koke is designed to deliver elevated style and enhanced comfort in every ",
+  "productUrl": "https://olukai.com/products/kakaha-lauhala-mens-leather-slipon-shoes-toffee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10603_3333_001_M_KakahaLauhala_ToffeeToffee.png?v=1778599183",
+  "details": "A refined take on a classic loafer, the Kākaha Lauhala brings texture and depth through a debossed pattern inspired by traditional lauhala w",
   "checkedAt": "2027-01-01",
   "kinds": [
    "walking-shoes"
   ],
   "climates": [
+   "cold",
    "mild",
    "hot",
    "unknown"
   ],
-  "colours": [
-   "white",
-   "grey",
-   "sand"
-  ],
+  "colours": [],
   "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-koke-womens-sneakers-bright-white-sterling",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "OluKai",
-  "name": "Koke - Bright White / Sterling",
-  "price": 150,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/koke-womens-sneakers-bright-white-sterling",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20577_WB6L_001_M_KOKE_BrightWhiteSterling.png?v=1782851430",
-  "details": "Drawing inspiration from the vintage running sneakers of the '70s, Koke is designed to deliver elevated style and enhanced comfort in every ",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "walking-shoes"
-  ],
-  "climates": [
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "white"
-  ],
-  "styles": [
-   "polished",
-   "understated"
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -299904,46 +299690,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-kou-lace-up-mens-leather-sneakers-black-black",
+  "id": "olukai-laeahi-li-lauhala-mens-sneakers-toffee",
   "gender": "men",
   "tier": "High-end",
   "brand": "OluKai",
-  "name": "Kou Lace Up - Black / Black",
+  "name": "Laeʻahi Lī Lauhala - Toffee / Toffee",
   "price": 160,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/kou-lace-up-mens-leather-sneakers-black-black",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/SKU-COLORCODE-001_6801e082-2021-4837-8916-749bbf89d96d.png?v=1793294786",
-  "details": "The Kou Lace-Up brings a fresh perspective to the everyday leather sneaker.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "walking-shoes"
-  ],
-  "climates": [
-   "mild",
-   "hot",
-   "unknown"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "polished",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "olukai-lae-ahi-kapa-mens-sneakers-slip-on-shoes-camo-dark-ja",
-  "gender": "men",
-  "tier": "Quality",
-  "brand": "OluKai",
-  "name": "Lae'ahi Kapa - Camo / Dark Java",
-  "price": 130,
-  "currency": "USD",
-  "productUrl": "https://olukai.com/products/lae-ahi-kapa-mens-sneakers-slip-on-shoes-camo-dark-java",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10446_CX48_001_M_Lae_ahiKapa_CamoDarkJava.png?v=1790014896",
-  "details": "Casual enough for a morning stroll to the cafe yet elevated enough for sunset cocktails in town, the Lae'ahi Kapa effortlessly combines styl",
+  "productUrl": "https://olukai.com/products/laeahi-li-lauhala-mens-sneakers-toffee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10600_3333_001_M_LAE_AHILILAUHALA_ToffeeToffee.png?v=1777485814",
+  "details": "A refined take on your go-to daily sneaker, the Lae‘ahi Lī Lauhala layers in subtle texture, rich styling, and lauhala-inspired detailing.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "walking-shoes"
@@ -299951,14 +299707,12 @@
   "climates": [
    "cold",
    "mild",
+   "hot",
    "unknown"
   ],
-  "colours": [
-   "grey"
-  ],
+  "colours": [],
   "styles": [
-   "polished",
-   "understated"
+   "polished"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -299996,15 +299750,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "olukai-makiki-mens-sneakers-shoes-camo-dark-java",
+  "id": "olukai-makiki-mens-sneakers-lava-rock-lava-rock",
   "gender": "men",
   "tier": "High-end",
   "brand": "OluKai",
-  "name": "Makiki - Camo / Dark Java",
+  "name": "Makiki - Lava Rock / Lava Rock",
   "price": 150,
   "currency": "USD",
-  "productUrl": "https://olukai.com/products/makiki-mens-sneakers-shoes-camo-dark-java",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10567_CX48_001_M_Makiki_CamoDarkJava.png?v=1790013992",
+  "productUrl": "https://olukai.com/products/makiki-mens-sneakers-lava-rock-lava-rock",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10567_LRLR_001_M_Makiki_LavaRockLavaRock.png?v=1798574483",
   "details": "The Makiki is built for the path ahead, wherever it leads.",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -300016,9 +299770,95 @@
    "hot",
    "unknown"
   ],
+  "colours": [],
+  "styles": [
+   "polished"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-makiki-womens-sneakers-mineral-blue-balsam",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "OluKai",
+  "name": "Makiki - Mineral Blue / Balsam",
+  "price": 150,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/makiki-womens-sneakers-mineral-blue-balsam",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/20549_YMBL_001_W_MAKIKI_MineralBlueBalsam.png?v=1798581142",
+  "details": "The Makiki is built for the path ahead, wherever it leads.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "walking-shoes"
+  ],
+  "climates": [
+   "mild",
+   "hot",
+   "unknown"
+  ],
   "colours": [
    "blue"
   ],
+  "styles": [
+   "polished"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-moku-slip-on-mens-slip-on-shoes-mustang-shadow-green",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Moku Slip On - Mustang / Shadow Green",
+  "price": 100,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/moku-slip-on-mens-slip-on-shoes-mustang-shadow-green",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10578-13GV-001.png?v=1797442360",
+  "details": "Bringing the trusted performance of the Moku Pae into a casual silhouette, the Moku Slip-On is made for life near the water.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "walking-shoes"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [
+   "green"
+  ],
+  "styles": [
+   "polished",
+   "statement"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "olukai-moku-slip-on-mens-slip-on-shoes-rock-deep-water",
+  "gender": "men",
+  "tier": "Quality",
+  "brand": "OluKai",
+  "name": "Moku Slip On - Rock / Deep Water",
+  "price": 100,
+  "currency": "USD",
+  "productUrl": "https://olukai.com/products/moku-slip-on-mens-slip-on-shoes-rock-deep-water",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0015/9229/5523/files/10578-RK8F-001.png?v=1797442397",
+  "details": "Bringing the trusted performance of the Moku Pae into a casual silhouette, the Moku Slip-On is made for life near the water.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "walking-shoes"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [],
   "styles": [
    "polished"
   ],
@@ -301837,6 +301677,34 @@
   "maxAgeDays": 10
  },
  {
+  "id": "staud-annabelle-dorsay-latte",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "STAUD",
+  "name": "Annabelle D'Orsay | Latte",
+  "price": 395,
+  "currency": "USD",
+  "productUrl": "https://staud.clothing/products/annabelle-dorsay-latte?variant=47608472174765",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/F27R5051ST-LATE-36_1.jpg?v=1792458186",
+  "details": "The Annabelle D’Orsay is a sophisticated open-toe heel crafted in latte with a flattering curved side profile.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "walking-shoes"
+  ],
+  "climates": [
+   "cold",
+   "mild",
+   "hot",
+   "unknown"
+  ],
+  "colours": [],
+  "styles": [
+   "polished"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "staud-brigitte-high-wedge-still-life",
   "gender": "women",
   "tier": "High-end",
@@ -301980,35 +301848,6 @@
   ],
   "styles": [
    "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "staud-loma-shearling-suede-black",
-  "gender": "women",
-  "tier": "High-end",
-  "brand": "STAUD",
-  "name": "Birkenstock Loma Shearling Suede | Black",
-  "price": 180,
-  "currency": "USD",
-  "productUrl": "https://staud.clothing/products/loma-shearling-suede-black?variant=47200056901805",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1689/2633/files/1032451_1.jpg?v=1792620782",
-  "details": "Designed to wrap you in complete comfort, the Loma clog takes its inspiration from our iconic Boston silhouette.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "walking-shoes"
-  ],
-  "climates": [
-   "cold",
-   "mild",
-   "unknown"
-  ],
-  "colours": [
-   "black"
-  ],
-  "styles": [
-   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -304138,60 +303977,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m3214r-renown-heavy-weight-1-4-zip-espresso",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Renown Heavy Weight 1/4 Zip - Espresso",
-  "price": 118,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m3214r-renown-heavy-weight-1-4-zip-espresso?variant=42337310277812",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3214R_04064_b1_s3_a1_1_m154.jpg?v=1696615861",
-  "details": "Put it on and never take it off.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-knit"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-m3214r-renown-heavy-weight-1-4-zip-espresso-womens",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Renown Heavy Weight 1/4 Zip - Espresso",
-  "price": 118,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m3214r-renown-heavy-weight-1-4-zip-espresso-womens?variant=42403242639540",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3214R_04064_b1_s1_a1_1_m89.jpg?v=1697083565",
-  "details": "Put it on and never take it off.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-knit"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "alo-m3216r-renown-sleeveless-hoodie-steel-grey",
   "gender": "unisex",
   "tier": "Quality",
@@ -304247,15 +304032,15 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-m3245r-double-take-hoodie-dune-grass",
+  "id": "alo-m3245r-double-take-hoodie-gravel-womens",
   "gender": "unisex",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Double Take Hoodie - Dune Grass",
+  "name": "Double Take Hoodie - Gravel",
   "price": 128,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-dune-grass",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_07947_b1_s1_a1_dSU26_m245_1.jpg?v=1784540088",
+  "productUrl": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-gravel-womens",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_05438_b1_s1_a3_dSP26_m241.jpg?v=1769502095",
   "details": "Meet our new Double Take Hoodie: The fabric is lighter than our heavyweight Renown, more polished than street-smart Accolade, and has a soft",
   "checkedAt": "2027-01-01",
   "kinds": [
@@ -304265,37 +304050,10 @@
    "cold"
   ],
   "colours": [
-   "green"
+   "beige"
   ],
   "styles": [
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-m3245r-double-take-hoodie-dune-grass-womens",
-  "gender": "unisex",
-  "tier": "Quality",
-  "brand": "Alo",
-  "name": "Double Take Hoodie - Dune Grass",
-  "price": 128,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-dune-grass-womens",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_07947_b1_s1_a4_dSU26_m246_1.jpg?v=1784540157",
-  "details": "Meet our new Double Take Hoodie: The fabric is lighter than our heavyweight Renown, more polished than street-smart Accolade, and has a soft",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-knit"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "green"
-  ],
-  "styles": [
-   "statement"
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -304383,6 +304141,60 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-m3349r-waffle-chenille-edition-hoodie-black",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Waffle Chenille Edition Hoodie - Black",
+  "price": 188,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m3349r-waffle-chenille-edition-hoodie-black",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3349R_01_b1_s1_a1_dFA26_m245.jpg?v=1788855347",
+  "details": "The Waffle Chenille Edition Hoodie is a soft style every off-duty look needs.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "black"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-m3349r-waffle-chenille-edition-hoodie-gravel",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Waffle Chenille Edition Hoodie - Gravel",
+  "price": 188,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/m3349r-waffle-chenille-edition-hoodie-gravel",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3349R_05438_b2_s1_a1_dFA26_m243.jpg?v=1789112319",
+  "details": "The Waffle Chenille Edition Hoodie is a soft style every off-duty look needs.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "beige"
+  ],
+  "styles": [
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-m3367r-cotton-cashmere-ever-soft-hoodie-black",
   "gender": "men",
   "tier": "High-end",
@@ -304440,6 +304252,60 @@
   "maxAgeDays": 10
  },
  {
+  "id": "alo-u3026r-scholar-hooded-sweater-light-cocoa",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Scholar Hooded Sweater - Light Cocoa",
+  "price": 218,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/u3026r-scholar-hooded-sweater-light-cocoa",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3026R_06206_b1_s1_a2_m240.jpg?v=1758557432",
+  "details": "Softest.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "relaxed"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "alo-u3026r-scholar-hooded-sweater-light-cocoa-mens",
+  "gender": "unisex",
+  "tier": "High-end",
+  "brand": "Alo",
+  "name": "Scholar Hooded Sweater - Light Cocoa",
+  "price": 218,
+  "currency": "USD",
+  "productUrl": "https://www.aloyoga.com/products/u3026r-scholar-hooded-sweater-light-cocoa-mens?variant=50661647319399",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3026R_06206_b2_s1_a1_m217.jpg?v=1757967014",
+  "details": "Softest.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "brown"
+  ],
+  "styles": [
+   "relaxed"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "alo-u3046r-wool-cashmere-new-class-full-zip-hoodie-white-hea",
   "gender": "unisex",
   "tier": "High-end",
@@ -304468,16 +304334,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-u3047r-wool-cashmere-new-class-hoodie-java-brown",
+  "id": "alo-u3056r-wool-cashmere-new-class-1-4-zip-pullover-oatmeal-",
   "gender": "unisex",
   "tier": "High-end",
   "brand": "Alo",
-  "name": "Wool Cashmere New Class Hoodie - Java Brown",
-  "price": 348,
+  "name": "Wool Cashmere New Class 1/4 Zip Pullover - Oatmeal Heather",
+  "price": 388,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/u3047r-wool-cashmere-new-class-hoodie-java-brown",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3047R_08194_b1_s1_a10_dFA26_m143_854e557a-18b5-44b9-97e6-89f9fe71e8a9.jpg?v=1790897917",
-  "details": "Comfortable, relaxed, and ultra-soft.",
+  "productUrl": "https://www.aloyoga.com/products/u3056r-wool-cashmere-new-class-1-4-zip-pullover-oatmeal-heather-mens",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3056R_04357_b1_s1_a2_dSP26_m257.jpg?v=1774261606",
+  "details": "The definition of refined ease.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "warm-knit"
@@ -304486,37 +304352,12 @@
    "cold"
   ],
   "colours": [
-   "brown"
+   "beige"
   ],
   "styles": [
-   "polished"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "alo-u3047r-wool-cashmere-new-class-hoodie-java-brown-mens",
-  "gender": "unisex",
-  "tier": "High-end",
-  "brand": "Alo",
-  "name": "Wool Cashmere New Class Hoodie - Java Brown",
-  "price": 348,
-  "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/u3047r-wool-cashmere-new-class-hoodie-java-brown-mens",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3047R_08194_b1_s1_a40_dFA26_m243.jpg?v=1790887016",
-  "details": "Comfortable, relaxed, and ultra-soft.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-knit"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "polished"
+   "polished",
+   "relaxed",
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -304754,16 +304595,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "alo-w3438r-muse-hoodie-white-heather",
+  "id": "alo-w3980r-sway-full-zip-hoodie-java-brown",
   "gender": "women",
   "tier": "Quality",
   "brand": "Alo",
-  "name": "Muse Hoodie - White Heather",
-  "price": 118,
+  "name": "Sway Full Zip Hoodie - Java Brown",
+  "price": 128,
   "currency": "USD",
-  "productUrl": "https://www.aloyoga.com/products/w3438r-muse-hoodie-white-heather?variant=43774111318196",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3438R_0060_b1_s1_a3_1_m230.jpg?v=1747165801",
-  "details": "Stay seriously comfy from studio to street to lounge.",
+  "productUrl": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-java-brown",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_08194_b2_s1_a1_dFA26_m18_1.jpg?v=1791353654",
+  "details": "The Sway Full-Zip Hoodie has a kind of softness that makes you slow down.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "warm-knit"
@@ -304772,7 +304613,7 @@
    "cold"
   ],
   "colours": [
-   "white"
+   "brown"
   ],
   "styles": [
    "understated"
@@ -309620,6 +309461,35 @@
   "maxAgeDays": 10
  },
  {
+  "id": "faherty-fireside-fleece-full-zip-navy",
+  "gender": "women",
+  "tier": "High-end",
+  "brand": "Faherty",
+  "name": "Fireside Fleece Full Zip - Navy",
+  "price": 268,
+  "currency": "USD",
+  "productUrl": "https://fahertybrand.com/products/fireside-fleece-full-zip-navy?variant=44876047974469",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WOH2613-NVY_Fireside_Fleece_Full_Zip_OM_FRONT_CROP_1_Web.jpg?v=1791812249",
+  "details": "Made from 100% recycled fleece, this jacket has a center front zipper and a zippered chest pocket for anything you want to keep secure.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "navy",
+   "blue"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "faherty-fireside-fleece-pullover-campfire-sunrise",
   "gender": "women",
   "tier": "High-end",
@@ -309860,34 +309730,6 @@
   ],
   "colours": [
    "blue"
-  ],
-  "styles": [
-   "relaxed",
-   "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "faherty-sunwashed-slub-hoodie-nostalgia-rose",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "Faherty",
-  "name": "Sunwashed Organic Hoodie - Nostalgia Rose",
-  "price": 74,
-  "currency": "USD",
-  "productUrl": "https://fahertybrand.com/products/sunwashed-slub-hoodie-nostalgia-rose?variant=44875970117701",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0359/8357/files/WKS2414-OGA_Sunwashed_Slub_Hoodie_WS_FRONT_CROP_1_Web.jpg?v=1794520639",
-  "details": "Made from 100% organic cotton, this hoodie has a soft, comfortable feel with a relaxed fit that’s easy to wear.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-knit"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "pink"
   ],
   "styles": [
    "relaxed",
@@ -317268,6 +317110,36 @@
   "maxAgeDays": 10
  },
  {
+  "id": "outerknown-stowaway-hooded-sweater-iyikzaw0es-resale",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Outerknown",
+  "name": "Stowaway Hooded Sweater - Outerworn — Heather Camel",
+  "price": 160,
+  "currency": "USD",
+  "productUrl": "https://www.outerknown.com/products/stowaway-hooded-sweater-iyikzaw0es-resale?variant=55711791612088",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2445/4975/files/2430010_Stowaway_Sweater_HCM_3573_deef9216-fa2d-4e1f-bc61-a16984cafb01.jpg?v=1798814765",
+  "details": "Like the name implies: stow it away, throw it on, adventure in style, and stow it again.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-knit"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "beige",
+   "sand",
+   "brown"
+  ],
+  "styles": [
+   "relaxed",
+   "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "outerknown-the-woolaroo-hoodie-carob",
   "gender": "unisex",
   "tier": "High-end",
@@ -322912,16 +322784,16 @@
   "maxAgeDays": 10
  },
  {
-  "id": "woolx-womens-ribbed-merino-sage-turtleneck-top-purple-iris",
+  "id": "woolx-womens-genevieve-merino-wool-hooded-sweatshirt",
   "gender": "women",
-  "tier": "Quality",
+  "tier": "High-end",
   "brand": "Woolx",
-  "name": "Sage Ribbed Turtleneck - Purple Iris",
-  "price": 150,
+  "name": "Genevieve Hoodie — Maraschino Cherry",
+  "price": 210,
   "currency": "USD",
-  "productUrl": "https://woolx.com/products/womens-ribbed-merino-sage-turtleneck-top-purple-iris?variant=43848747352130",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/small-2_062afe69-ac54-4645-a762-01c6b8564f55.jpg?v=1787573187",
-  "details": "Classic Wool Turtle Neck Sweater: Made from premium ribbed Merino wool for a chic, comfortable fit.",
+  "productUrl": "https://woolx.com/products/womens-genevieve-merino-wool-hooded-sweatshirt?variant=43865330057282",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1494/1276/files/small-1_020f8983-8037-4367-9306-208e7ad8c6c4.jpg?v=1792169807",
+  "details": "Ultra-Soft Merino Blend: Cozy comfort you'll want to live in.",
   "checkedAt": "2027-01-01",
   "kinds": [
    "warm-knit"
@@ -322929,11 +322801,9 @@
   "climates": [
    "cold"
   ],
-  "colours": [
-   "purple"
-  ],
+  "colours": [],
   "styles": [
-   "polished"
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -324494,7 +324364,7 @@
   "name": "AERO Cloud Soft Fleece Cargo Wide Leg Sweatpants — Dk Brown",
   "price": 23.99,
   "currency": "CAD",
-  "productUrl": "https://www.bluenotes.com/products/6507-30722703-aero-cloud-soft-fleece-cargo-wide-leg-sweatpants?variant=51123320291525",
+  "productUrl": "https://www.bluenotes.com/products/6507-30722703-aero-cloud-soft-fleece-cargo-wide-leg-sweatpants?variant=51123320324293",
   "imageUrl": "https://cdn.shopify.com/s/files/1/1981/3329/files/650730722703-21-0.jpg?v=1795797192",
   "details": "Knit fleece.",
   "checkedAt": "2027-01-01",
@@ -324893,6 +324763,34 @@
    "polished",
    "relaxed",
    "understated"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
+  "id": "everlane-f-btm-flc-wide-swtpnt-choc",
+  "gender": "women",
+  "tier": "Quality",
+  "brand": "Everlane",
+  "name": "Luxe Fleece Wide-Leg Sweatpant | Deep Taupe",
+  "price": 78,
+  "currency": "USD",
+  "productUrl": "https://www.everlane.com/products/f-btm-flc-wide-swtpnt-choc",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-10-25_F-BTM-FLC-WIDE-SWTPNT-CHOC_01.jpg?v=1791237890",
+  "details": "Trade your trousers for this sweatpant on your off days while still looking pulled together.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-trousers"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [
+   "brown",
+   "sand"
+  ],
+  "styles": [
+   "relaxed"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -325398,33 +325296,6 @@
   "styles": [
    "polished",
    "statement"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
-  "id": "everlane-womens-luxe-fleece-wide-leg-sweatpant-dark-chocolat",
-  "gender": "women",
-  "tier": "Budget",
-  "brand": "Everlane",
-  "name": "Luxe Fleece Wide-Leg Sweatpant | Dark Chocolate",
-  "price": 31,
-  "currency": "USD",
-  "productUrl": "https://www.everlane.com/products/womens-luxe-fleece-wide-leg-sweatpant-dark-chocolate",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e79005a7_b9ac.jpg?v=1757439192",
-  "details": "Trade your trousers for this sweatpant on your off days while still looking pulled together.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-trousers"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [
-   "brown"
-  ],
-  "styles": [
-   "relaxed"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -328063,32 +327934,6 @@
   "maxAgeDays": 10
  },
  {
-  "id": "skims-cotton-fleece-logo-jogger-amethyst",
-  "gender": "women",
-  "tier": "Quality",
-  "brand": "SKIMS",
-  "name": "COTTON FLEECE LOGO JOGGER | AMETHYST",
-  "price": 88,
-  "currency": "USD",
-  "productUrl": "https://www.skims.com/products/cotton-fleece-logo-jogger-amethyst",
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14072W-AME-FLT.jpg?v=1796256343",
-  "details": "Soft, comfy, irresistible.",
-  "checkedAt": "2027-01-01",
-  "kinds": [
-   "warm-trousers"
-  ],
-  "climates": [
-   "cold"
-  ],
-  "colours": [],
-  "styles": [
-   "relaxed",
-   "understated"
-  ],
-  "feed": "shopify",
-  "maxAgeDays": 10
- },
- {
   "id": "skims-cotton-fleece-logo-jogger-onyx",
   "gender": "women",
   "tier": "Budget",
@@ -328247,6 +328092,31 @@
   "maxAgeDays": 10
  },
  {
+  "id": "skims-cotton-fleece-logo-straight-leg-pant-onyx",
+  "gender": "women",
+  "tier": "Budget",
+  "brand": "SKIMS",
+  "name": "COTTON FLEECE LOGO STRAIGHT LEG PANT | ONYX",
+  "price": 52,
+  "currency": "USD",
+  "productUrl": "https://www.skims.com/products/cotton-fleece-logo-straight-leg-pant-onyx",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-ONX-FLT.jpg?v=1789604683",
+  "details": "Your off-duty days just got a lot comfier.",
+  "checkedAt": "2027-01-01",
+  "kinds": [
+   "warm-trousers"
+  ],
+  "climates": [
+   "cold"
+  ],
+  "colours": [],
+  "styles": [
+   "relaxed"
+  ],
+  "feed": "shopify",
+  "maxAgeDays": 10
+ },
+ {
   "id": "skims-fleece-lounge-mens-classic-straight-leg-pant-dark-roas",
   "gender": "men",
   "tier": "Quality",
@@ -328372,7 +328242,8 @@
   ],
   "colours": [],
   "styles": [
-   "relaxed"
+   "relaxed",
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
@@ -328449,7 +328320,8 @@
   ],
   "colours": [],
   "styles": [
-   "relaxed"
+   "relaxed",
+   "understated"
   ],
   "feed": "shopify",
   "maxAgeDays": 10
